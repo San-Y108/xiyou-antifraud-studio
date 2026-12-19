@@ -1,0 +1,376 @@
+{
+  "SHOT-EP012-001": {
+    "key": "012-001",
+    "shot": "SHOT-EP012-001",
+    "role": "红孩儿",
+    "voice_id": "试声04-HHA_红孩儿",
+    "original_text": "救命啊！山贼抢完包袱把俺吊树上，脚都摔崴啦！",
+    "wav": "干声/SHOT-EP012-001.wav",
+    "json": "干声/SHOT-EP012-001.json",
+    "asr": "配音记录/口述定位/SHOT-EP012-001.json",
+    "voice_check": "配音记录/声纹比对/SHOT-EP012-001.json",
+    "sha256": "c3f2000c1e42d702f6ee3f33148c9a81f3d913e8a2a85eec3222403b27471081",
+    "driver": "干声/SHOT-EP012-001.wav",
+    "driver_sha256": "c3f2000c1e42d702f6ee3f33148c9a81f3d913e8a2a85eec3222403b27471081",
+    "start_ms": 40,
+    "end_ms": 4230,
+    "pauses_ms": [
+      [
+        730,
+        820
+      ],
+      [
+        2160,
+        2250
+      ],
+      [
+        3130,
+        3240
+      ]
+    ],
+    "duration_ms": 4303.0,
+    "reason": "采用已选短句或完全相同的原句定声试读，已核哈希与时长"
+  },
+  "SHOT-EP012-003": {
+    "key": "012-003",
+    "shot": "SHOT-EP012-003",
+    "role": "红孩儿",
+    "voice_id": "试声04-HHA_红孩儿",
+    "original_text": "家里急等足金救命，藏茶盒怕再遇贼！您接单钱秒到，给六百佣金！",
+    "wav": "干声/SHOT-EP012-003.wav",
+    "json": "干声/SHOT-EP012-003.json",
+    "asr": "配音记录/口述定位/SHOT-EP012-003.json",
+    "voice_check": "配音记录/声纹比对/SHOT-EP012-003.json",
+    "sha256": "9c378b133db80913a85b122d23d074a522e8d629a584866c34ed5a03a76dcc16",
+    "driver": "干声/SHOT-EP012-003.wav",
+    "driver_sha256": "9c378b133db80913a85b122d23d074a522e8d629a584866c34ed5a03a76dcc16",
+    "start_ms": 40,
+    "end_ms": 5710,
+    "pauses_ms": [
+      [
+        1660,
+        1770
+      ],
+      [
+        3280,
+        3410
+      ],
+      [
+        4630,
+        4720
+      ]
+    ],
+    "duration_ms": 5783.0,
+    "reason": "按原话复听表演与轻重音、末字收口，已核定声 ID"
+  },
+  "SHOT-EP012-004": {
+    "key": "012-004",
+    "shot": "SHOT-EP012-004",
+    "role": "悟空",
+    "voice_id": "选角01-02B",
+    "original_text": "荒山孤童买足金，还藏茶盒、不随车寄荒岭？有诈！",
+    "wav": "干声/SHOT-EP012-004.wav",
+    "json": "干声/SHOT-EP012-004.json",
+    "asr": "配音记录/口述定位/SHOT-EP012-004.json",
+    "voice_check": "配音记录/声纹比对/SHOT-EP012-004.json",
+    "sha256": "00ecdd53e9987731d7f89586a0f321701ebfb34e39b4b9689d18efaeecfe74ea",
+    "driver": "干声/SHOT-EP012-004.wav",
+    "driver_sha256": "00ecdd53e9987731d7f89586a0f321701ebfb34e39b4b9689d18efaeecfe74ea",
+    "start_ms": 40,
+    "end_ms": 4310,
+    "pauses_ms": [],
+    "duration_ms": 4373.0,
+    "reason": "原句整录，减长停顿，复听足金与荒岭"
+  },
+  "SHOT-EP012-005": {
+    "key": "012-005",
+    "shot": "SHOT-EP012-005",
+    "role": "八戒",
+    "voice_id": "复试02-01D_八戒",
+    "original_text": "背娃下坡就办！又没借收款码，跑腿买金犯啥事？",
+    "wav": "干声/SHOT-EP012-005.wav",
+    "json": "干声/SHOT-EP012-005.json",
+    "asr": "配音记录/口述定位/SHOT-EP012-005.json",
+    "voice_check": "配音记录/声纹比对/SHOT-EP012-005.json",
+    "sha256": "dfa13e2aefce2d497ab039c88ba48525217660e163425caf48ee85c83a67e47d",
+    "driver": "干声/SHOT-EP012-005.wav",
+    "driver_sha256": "dfa13e2aefce2d497ab039c88ba48525217660e163425caf48ee85c83a67e47d",
+    "start_ms": 50,
+    "end_ms": 4950,
+    "pauses_ms": [
+      [
+        500,
+        650
+      ],
+      [
+        1560,
+        1710
+      ],
+      [
+        3010,
+        3160
+      ],
+      [
+        4230,
+        4380
+      ]
+    ],
+    "duration_ms": 5023.0,
+    "reason": "采用已选短句或完全相同的原句定声试读，已核哈希与时长"
+  },
+  "SHOT-EP012-008": {
+    "key": "012-008",
+    "shot": "SHOT-EP012-008",
+    "role": "红孩儿",
+    "voice_id": "试声04-HHA_红孩儿",
+    "original_text": "快交车夫！别拆盒、别多嘴！",
+    "wav": "干声/SHOT-EP012-008.wav",
+    "json": "干声/SHOT-EP012-008.json",
+    "asr": "配音记录/口述定位/SHOT-EP012-008.json",
+    "voice_check": "配音记录/声纹比对/SHOT-EP012-008.json",
+    "sha256": "92dda4f039bbc439c578fd70416d7dc4201b2f0823e28466a3a38bd6e54be49e",
+    "driver": "干声/SHOT-EP012-008.wav",
+    "driver_sha256": "92dda4f039bbc439c578fd70416d7dc4201b2f0823e28466a3a38bd6e54be49e",
+    "start_ms": 40,
+    "end_ms": 2450,
+    "pauses_ms": [
+      [
+        790,
+        1000
+      ],
+      [
+        1640,
+        1860
+      ]
+    ],
+    "duration_ms": 2513.0,
+    "reason": "按原话复听表演与轻重音、末字收口，已核定声 ID"
+  },
+  "SHOT-EP012-021": {
+    "key": "012-021",
+    "shot": "SHOT-EP012-021",
+    "role": "飞舆车夫",
+    "voice_id": "试声04-CFA_飞舆车夫",
+    "original_text": "慢着！一盒茶叶坠底发沉，还不随车去荒岭——开箱验视，我已报官！",
+    "wav": "干声/SHOT-EP012-021.wav",
+    "json": "干声/SHOT-EP012-021.json",
+    "asr": "配音记录/口述定位/SHOT-EP012-021.json",
+    "voice_check": "配音记录/声纹比对/SHOT-EP012-021.json",
+    "sha256": "3ccec934eb6d1a1fab9cd0cd120c1a81706b1f079aae8ad60354a9ab8f492877",
+    "driver": "干声/SHOT-EP012-021.wav",
+    "driver_sha256": "3ccec934eb6d1a1fab9cd0cd120c1a81706b1f079aae8ad60354a9ab8f492877",
+    "start_ms": 30,
+    "end_ms": 4730,
+    "pauses_ms": [
+      [
+        340,
+        480
+      ],
+      [
+        1710,
+        1850
+      ],
+      [
+        2850,
+        2970
+      ],
+      [
+        3970,
+        4130
+      ]
+    ],
+    "duration_ms": 4813.0,
+    "reason": "采用已选短句或完全相同的原句定声试读，已核哈希与时长"
+  },
+  "SHOT-EP012-010": {
+    "key": "012-010",
+    "shot": "SHOT-EP012-010",
+    "role": "八戒",
+    "voice_id": "复试02-01D_八戒",
+    "original_text": "别呀，俺拆给你看……",
+    "wav": "干声/SHOT-EP012-010.wav",
+    "json": "干声/SHOT-EP012-010.json",
+    "asr": "配音记录/口述定位/SHOT-EP012-010.json",
+    "voice_check": "配音记录/声纹比对/SHOT-EP012-010.json",
+    "sha256": "3a1a1b86de6a0ffbd3e1251cedc0575d47bdf3ed66a307285c900c2f447fe8d4",
+    "driver": "干声/SHOT-EP012-010.wav",
+    "driver_sha256": "3a1a1b86de6a0ffbd3e1251cedc0575d47bdf3ed66a307285c900c2f447fe8d4",
+    "start_ms": 30,
+    "end_ms": 1920,
+    "pauses_ms": [
+      [
+        540,
+        780
+      ]
+    ],
+    "duration_ms": 1982.96,
+    "reason": "听比较五条重录，卷舌“拆”音较清楚及止手前急促语气。"
+  },
+  "SHOT-EP012-011": {
+    "key": "012-011",
+    "shot": "SHOT-EP012-011",
+    "role": "八戒",
+    "voice_id": "复试02-01D_八戒",
+    "original_text": "哎哟！咋重如泰山，甩都甩不掉！",
+    "wav": "干声/SHOT-EP012-011.wav",
+    "json": "干声/SHOT-EP012-011.json",
+    "asr": "配音记录/口述定位/SHOT-EP012-011.json",
+    "voice_check": "配音记录/声纹比对/SHOT-EP012-011.json",
+    "sha256": "8f25fd3380b67efe13ae3ed7e586c6a57b3103c3d0b0bb76b9caf33a2949185d",
+    "driver": "干声/SHOT-EP012-011.wav",
+    "driver_sha256": "8f25fd3380b67efe13ae3ed7e586c6a57b3103c3d0b0bb76b9caf33a2949185d",
+    "start_ms": 40,
+    "end_ms": 3430,
+    "pauses_ms": [
+      [
+        540,
+        690
+      ],
+      [
+        2010,
+        2170
+      ]
+    ],
+    "duration_ms": 3493.0,
+    "reason": "按原话复听表演与轻重音、末字收口，已核定声 ID"
+  },
+  "SHOT-EP012-022": {
+    "key": "012-022",
+    "shot": "SHOT-EP012-022",
+    "role": "红孩儿",
+    "voice_id": "试声04-HHA_红孩儿",
+    "original_text": "拿了佣金上了贼船，还想脱身？赃款换足金，官府也查不着！",
+    "wav": "干声/SHOT-EP012-022.wav",
+    "json": "干声/SHOT-EP012-022.json",
+    "asr": "配音记录/口述定位/SHOT-EP012-022.json",
+    "voice_check": "配音记录/声纹比对/SHOT-EP012-022.json",
+    "sha256": "227c298b0d31db8ed86a12949582d4ae6f264fcf8096bee491764a24c1ef3691",
+    "driver": "干声/SHOT-EP012-022.wav",
+    "driver_sha256": "227c298b0d31db8ed86a12949582d4ae6f264fcf8096bee491764a24c1ef3691",
+    "start_ms": 40,
+    "end_ms": 5040,
+    "pauses_ms": [
+      [
+        1630,
+        1720
+      ],
+      [
+        2420,
+        2530
+      ],
+      [
+        3890,
+        3990
+      ]
+    ],
+    "duration_ms": 5112.96,
+    "reason": "采用已选短句或完全相同的原句定声试读，已核哈希与时长"
+  },
+  "SHOT-EP012-014": {
+    "key": "012-014",
+    "shot": "SHOT-EP012-014",
+    "role": "悟空",
+    "voice_id": "选角01-02B",
+    "original_text": "好妖童！重身法坑呆子，还喷真火抢赃！",
+    "wav": "配音记录/采用版/SHOT-EP012-014.wav",
+    "json": "配音记录/采用版/SHOT-EP012-014.json",
+    "asr": "配音记录/采用版/口述定位/SHOT-EP012-014.json",
+    "voice_check": "配音记录/声纹比对/SHOT-EP012-014_q6.json",
+    "sha256": "268828cf7e48b06ebcc3d604c39e270b6146d9797aa740f8283027dc6cba7cd3",
+    "driver": "干声/SHOT-EP012-014.wav",
+    "driver_sha256": "c3249d2703b1898731eb5fbcb36de5aabfbdd6fa211f9a480d16c765aa1990a7",
+    "start_ms": 40,
+    "end_ms": 3890,
+    "pauses_ms": [
+      [
+        1120,
+        1260
+      ],
+      [
+        2660,
+        2790
+      ]
+    ],
+    "duration_ms": 3953.0,
+    "reason": "悟空 B 勘验开口后，重录为有声 3850ms。重身法读 zhòng，用众拟音，字幕用原文。"
+  },
+  "SHOT-EP012-016": {
+    "key": "012-016",
+    "shot": "SHOT-EP012-016",
+    "role": "观音",
+    "voice_id": "试声04-GYB_观音",
+    "original_text": "妖邪改诱人买金寄送！帮转涉诈黄金，涉嫌掩饰、隐瞒犯罪所得罪！",
+    "wav": "干声/SHOT-EP012-016.wav",
+    "json": "干声/SHOT-EP012-016.json",
+    "asr": "配音记录/口述定位/SHOT-EP012-016.json",
+    "voice_check": "配音记录/声纹比对/SHOT-EP012-016.json",
+    "sha256": "18ac021ce6b8d7084d43b878df1bf092be8467b26514026da9865f1da7c4be88",
+    "driver": "干声/SHOT-EP012-016.wav",
+    "driver_sha256": "18ac021ce6b8d7084d43b878df1bf092be8467b26514026da9865f1da7c4be88",
+    "start_ms": 40,
+    "end_ms": 6020,
+    "pauses_ms": [
+      [
+        1680,
+        1830
+      ],
+      [
+        3030,
+        3210
+      ],
+      [
+        4250,
+        4420
+      ]
+    ],
+    "duration_ms": 6103.0,
+    "reason": "采用已选短句或完全相同的原句定声试读，已核哈希与时长"
+  },
+  "SHOT-EP012-017": {
+    "key": "012-017",
+    "shot": "SHOT-EP012-017",
+    "role": "八戒",
+    "voice_id": "复试02-01D_八戒",
+    "original_text": "膝盖还软呢！六百太烫手，俺留流水配合查，打死不代买黄金！",
+    "wav": "干声/SHOT-EP012-017.wav",
+    "json": "干声/SHOT-EP012-017.json",
+    "asr": "配音记录/口述定位/SHOT-EP012-017.json",
+    "voice_check": "配音记录/声纹比对/SHOT-EP012-017.json",
+    "sha256": "a297651b6e7422f5c291dcb7ae2aec5f8469d6c55c66e94a143693e7fc4d7a7e",
+    "driver": "干声/SHOT-EP012-017.wav",
+    "driver_sha256": "a297651b6e7422f5c291dcb7ae2aec5f8469d6c55c66e94a143693e7fc4d7a7e",
+    "start_ms": 40,
+    "end_ms": 5330,
+    "pauses_ms": [],
+    "duration_ms": 5393.0,
+    "reason": "采用已选短句或完全相同的原句定声试读，已核哈希与时长"
+  },
+  "SHOT-EP012-018": {
+    "key": "012-018",
+    "shot": "SHOT-EP012-018",
+    "role": "悟空",
+    "voice_id": "选角01-02B",
+    "original_text": "多亏车夫哥慧眼拦下！遇寄现金黄金，立刻停手报官！",
+    "wav": "配音记录/采用版/SHOT-EP012-018.wav",
+    "json": "配音记录/采用版/SHOT-EP012-018.json",
+    "asr": "配音记录/采用版/口述定位/SHOT-EP012-018.json",
+    "voice_check": "配音记录/声纹比对/SHOT-EP012-018_balanced.json",
+    "sha256": "26e6d1f8492e8776201f403c626009a3598304607ee5205452b4937e8e605dff",
+    "driver": "干声/SHOT-EP012-018.wav",
+    "driver_sha256": "bd3325fc518ac5ad4cb0a107c2c7992105d47401a63cca64d4b09fda15df532d",
+    "start_ms": 40,
+    "end_ms": 4250,
+    "pauses_ms": [
+      [
+        1590,
+        1840
+      ],
+      [
+        2990,
+        3200
+      ]
+    ],
+    "duration_ms": 4333.0,
+    "reason": "悟空 B 按驱动声分段核对立刻停手报官，弱化与天兵相似的重音。"
+  }
+}

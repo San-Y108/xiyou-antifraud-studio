@@ -1,0 +1,57 @@
+{
+  "shot": "SHOT-EP011-002",
+  "key": "011-002",
+  "role": "白衣女子",
+  "original_text": "恩公叫什么？",
+  "voice_id": "复试02-12E_白衣女子",
+  "voice_revision": "9170b99452acadc41847abc00eae417ac1659dffb37188661790e739256740d2",
+  "cast_code": "E",
+  "model": "Qwen3-TTS-12Hz-1.7B-Base-4bit-37e955a1de",
+  "reference_sha256": "b3db17684a45a03050cfe2af23600221246d8d8b409193272a265bf650b89889",
+  "mix": null,
+  "pitch": 0,
+  "seed": 806,
+  "spoken": "对白",
+  "source_file": "剧集/第八十一回_无底洞杀猪盘/制作/v01/定声制作/配音记录/录音/SHOT-EP011-002_1.wav",
+  "source_sha256": "1a59abddac0f3eb07b66b7adc8293494102fe7bd44edb3530aa398b7da79de09",
+  "take": "fit1",
+  "tempo": 0.9576,
+  "cut_silence_seconds": [
+    [
+      0.608,
+      0.833
+    ]
+  ],
+  "duration_ms": 1303.0,
+  "start_ms": 40,
+  "end_ms": 1230,
+  "pauses_ms": [
+    [
+      510,
+      740
+    ]
+  ],
+  "sample_rate": 24000,
+  "channels": 1,
+  "lufs": -18.3,
+  "dBTP": -5.7,
+  "sha256": "cb69725652dde33bb63598d05dc4470f7c6765771bc89c403e1903c6fe8b1853",
+  "target_ms": 1200,
+  "shot_ms": 3800,
+  "legacy_group": "36",
+  "target_source": "EP008/定声制作/剪辑记录/定声时长需求.csv",
+  "target_clip": {
+    "id": "36",
+    "shot": "SHOT-EP011-002",
+    "name": "白衣女子",
+    "line": "恩公叫什么？",
+    "when": "画内",
+    "target_ms": "1200",
+    "s": "78",
+    "e": "114",
+    "voice_ms": "860",
+    "ratio": "0.717"
+  },
+  "active_delta_ms": -10,
+  "selection": "按可见口型时窗校时，已复听及核对原句。"
+}

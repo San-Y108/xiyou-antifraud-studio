@@ -1,0 +1,43 @@
+{
+  "shot": "SHOT-EP012-010",
+  "key": "012-010",
+  "role": "八戒",
+  "original_text": "别呀，俺拆给你看……",
+  "voice_id": "复试02-01D_八戒",
+  "voice_revision": "9170b99452acadc41847abc00eae417ac1659dffb37188661790e739256740d2",
+  "cast_code": "D",
+  "model": "Qwen3-TTS-12Hz-1.7B-Base-4bit-37e955a1de",
+  "reference_sha256": "6ac65baccd9b1e2b781bf218c56206e668fc972b9ca94fd64df9480077135141",
+  "mix": null,
+  "pitch": 0,
+  "seed": 950,
+  "spoken": "对白",
+  "source_file": "剧集/第四十回_枯松涧代寄黄金/制作/v01/定声制作/配音记录/录音/SHOT-EP012-010_3.wav",
+  "source_sha256": "aba729ce366633386c8d6182a61b5198521749f142669e3e7cb50b48c11579fb",
+  "take": "3",
+  "tempo": 1.0,
+  "cut_silence_seconds": [
+    [
+      0.69,
+      0.88
+    ]
+  ],
+  "duration_ms": 1982.96,
+  "start_ms": 30,
+  "end_ms": 1920,
+  "pauses_ms": [
+    [
+      540,
+      780
+    ]
+  ],
+  "sample_rate": 24000,
+  "channels": 1,
+  "lufs": -18.3,
+  "dBTP": -2.0,
+  "sha256": "3a1a1b86de6a0ffbd3e1251cedc0575d47bdf3ed66a307285c900c2f447fe8d4",
+  "target_ms": 2270,
+  "shot_ms": 2400,
+  "legacy_group": null,
+  "selection": "听比较五条重录，卷舌“拆”音较清楚及止手前急促语气。"
+}

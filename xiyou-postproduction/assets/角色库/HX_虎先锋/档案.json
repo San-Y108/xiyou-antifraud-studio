@@ -1,0 +1,102 @@
+{
+  "id": "HX",
+  "role": "虎先锋",
+  "alias": [
+    "虎先锋（锦袍掌柜化身）",
+    "虎先锋（假道士化身）"
+  ],
+  "group": "前集角色",
+  "art": "已审",
+  "look": "黄黑虎纹，虎形与伪装分开取材。",
+  "direct": "粗声有命令感，变身前后不得误换别人的音色。",
+  "images": [
+    {
+      "path": "剧集/第二十回_黄风岭帮信罪/制作/v01/声线修订/选声剧照/虎先锋.jpg",
+      "purpose": "选声剧照，仅供识别",
+      "approvedSha256": "7faad788b5faa6c95b60072f2f6871b7ed57f6c0a1f34ddaa55438194723b9fd",
+      "sha256": "7faad788b5faa6c95b60072f2f6871b7ed57f6c0a1f34ddaa55438194723b9fd"
+    },
+    {
+      "path": "剧集/第二十回_黄风岭帮信罪/制作/v01/角色/虎先锋四形.png",
+      "purpose": "已审合板，从左至右为持机虎身、被缚虎身、灰袍假道士、锦袍掌柜",
+      "approvedSha256": "062207144236da216771de5e7b1fe2a5992b105312a4fbf6198078f92d4a4b9a",
+      "sha256": "062207144236da216771de5e7b1fe2a5992b105312a4fbf6198078f92d4a4b9a"
+    },
+    {
+      "path": "剧集/第二十回_黄风岭帮信罪/制作/v01/角色/虎先锋_虎形.png",
+      "purpose": "独立虎形",
+      "approvedSha256": "5c744259639c8ccda7f9b81ada5e2c876fae0bd7858442e96d8dd9a1aa01b457",
+      "sha256": "5c744259639c8ccda7f9b81ada5e2c876fae0bd7858442e96d8dd9a1aa01b457"
+    }
+  ],
+  "appears": [
+    "EP008"
+  ],
+  "voicestatus": "已选",
+  "lines": [
+    {
+      "集": "EP008",
+      "镜号": "SHOT-EP008-016",
+      "声源": "对白",
+      "角色": "虎先锋",
+      "原署名": "虎先锋",
+      "原句": "货款限额，拉熟人借码过账，一单两百灵石！",
+      "声线ID": "复试02-06E_虎先锋",
+      "状态": "成片已采用并复核",
+      "制片表": "剧集/第二十回_黄风岭帮信罪/制作/v01/对白与浮窗表.csv"
+    }
+  ],
+  "samples": [
+    {
+      "path": "xiyou-postproduction/assets/声线库/复试02/试听/06E_虎先锋_拉拢.wav",
+      "sha256": "574788d46219cb537fe7c2d1ce6958168bbee32f33e7c187b97554a081928f0e",
+      "text": "货款限额，拉熟人借码过账，一单两百灵石！",
+      "emotion": "拉拢"
+    }
+  ],
+  "voice_id": "复试02-06E_虎先锋",
+  "description": "粗声发令",
+  "code": "E",
+  "model": "Qwen3-TTS-12Hz-1.7B-Base-4bit-37e955a1de",
+  "pitch": -1.6,
+  "params": {
+    "seed": 119,
+    "temperature": 0.72,
+    "top_p": 0.93,
+    "top_k": 45,
+    "repetition_penalty": 1.5
+  },
+  "confirmedAt": "2026-12-19T03:16:20.317111+08:00",
+  "voicefile": "xiyou-postproduction/assets/声线库/已确认.json",
+  "reference": {
+    "path": "xiyou-postproduction/assets/声线库/复试02/定音/06E_虎先锋.wav",
+    "sha256": "e8425fdbc3e60227c9140d4435fc89a7f7e81c62e32f58fdef488361a7f96e41",
+    "text": "货款限额，拉熟人借码过账，一单两百灵石！",
+    "source": "13_虎_119.wav",
+    "sourceMeta": {
+      "model": "Qwen3-TTS-12Hz-1.7B-VoiceDesign-4bit-5c390979e4",
+      "source": {
+        "ref": "虎",
+        "seed": 119,
+        "n": 13,
+        "prompt": "专业的中国动画电影角色对白，标准普通话。男性，阴险凶狠的山妖，猛虎化身，沙哑低沉，喉音粗粝像低声咆哮，压低声音快速吩咐手下。",
+        "temp": 0.78
+      },
+      "params": {
+        "text": "货款限额，拉熟人借码过账，一单两百灵石！",
+        "temperature": 0.78,
+        "top_k": 45,
+        "top_p": 0.93,
+        "repetition_penalty": 1.08,
+        "max_tokens": 152,
+        "verbose": false,
+        "instruct": "专业的中国动画电影角色对白，标准普通话。男性，阴险凶狠的山妖，猛虎化身，沙哑低沉，喉音粗粝像低声咆哮，压低声音快速吩咐手下。",
+        "language": "chinese"
+      },
+      "role": "虎先锋",
+      "text": "货款限额，拉熟人借码过账，一单两百灵石！",
+      "secs": 7.52
+    }
+  },
+  "roleDir": "xiyou-postproduction/assets/角色库/HX_虎先锋"
+}

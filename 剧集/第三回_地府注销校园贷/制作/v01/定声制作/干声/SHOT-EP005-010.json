@@ -1,0 +1,47 @@
+{
+  "shot": "SHOT-EP005-010",
+  "key": "005-010",
+  "role": "唐僧",
+  "original_text": "借三万六真债填假账，这叫销贷还是现借现送？",
+  "voice_id": "复试02-03D_唐僧",
+  "voice_revision": "9170b99452acadc41847abc00eae417ac1659dffb37188661790e739256740d2",
+  "cast_code": "D",
+  "model": "Qwen3-TTS-12Hz-1.7B-Base-4bit-37e955a1de",
+  "reference_sha256": "f012da32f503c3c772c6244476a8be4db5f305c2f28a77445ea63020d206a641",
+  "mix": null,
+  "pitch": 0,
+  "seed": null,
+  "spoken": "对白",
+  "source_file": "剧集/第三回_地府注销校园贷/制作/v01/制片记录/试读复核/SHOT-EP005-010-校时.wav",
+  "source_sha256": "9b8b7fafc4596c2569c32e388997ecb17501a7cf12b8bbb0a366fd8645558de8",
+  "take": "picked",
+  "tempo": 1.0,
+  "cut_silence_seconds": [
+    [
+      1.71,
+      1.93
+    ]
+  ],
+  "duration_ms": 3683.0,
+  "start_ms": 40,
+  "end_ms": 3610,
+  "pauses_ms": [
+    [
+      1610,
+      1840
+    ],
+    [
+      2550,
+      2680
+    ]
+  ],
+  "sample_rate": 24000,
+  "channels": 1,
+  "lufs": -18.3,
+  "dBTP": -2.8,
+  "sha256": "d2bdb9b454fe4b82adcbafa556e34358d474941ab110ec3cc2b895a9ff98d7f9",
+  "target_ms": 5070,
+  "shot_ms": 5200,
+  "legacy_group": null,
+  "selection": "采用已选短句或完全相同的原句定声试读，已核哈希与时长"
+}

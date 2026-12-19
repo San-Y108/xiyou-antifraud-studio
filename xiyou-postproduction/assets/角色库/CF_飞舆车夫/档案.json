@@ -1,0 +1,164 @@
+{
+  "id": "CF",
+  "role": "飞舆车夫",
+  "alias": [
+    "车夫"
+  ],
+  "group": "第四十回",
+  "art": "已审",
+  "look": "精干成年男子，青灰短打、深色绑带与腰袋。",
+  "direct": "021 喝停。护物时左臂抱盒，右手持机，不额外抱拳。",
+  "images": [
+    {
+      "path": "剧集/第四十回_枯松涧代寄黄金/制作/v01/角色/飞舆车夫.png",
+      "purpose": "单人定型",
+      "approvedSha256": "7722da1b5c65add42203d04d55ef3aecf0ab0b9659a9c366ac4c499b2fbd0dc0",
+      "sha256": "7722da1b5c65add42203d04d55ef3aecf0ab0b9659a9c366ac4c499b2fbd0dc0"
+    }
+  ],
+  "appears": [
+    "EP012"
+  ],
+  "artRecord": "剧集/第四十回_枯松涧代寄黄金/制作/v01/制片记录/本批批复.json",
+  "voicestatus": "已选",
+  "lines": [
+    {
+      "集": "EP012",
+      "镜号": "SHOT-EP012-021",
+      "声源": "对白",
+      "角色": "飞舆车夫",
+      "原署名": "飞舆车夫",
+      "原句": "慢着！一盒茶叶坠底发沉，还不随车去荒岭——开箱验视，我已报官！",
+      "声线ID": "试声04-CFA_飞舆车夫",
+      "状态": "成片已采用并复核",
+      "制片表": "剧集/第四十回_枯松涧代寄黄金/制作/v01/对白与浮窗表.csv"
+    }
+  ],
+  "samples": [
+    {
+      "path": "xiyou-postproduction/assets/声线库/试声04/试听/CF_飞舆车夫_A_021_喝停.wav",
+      "sha256": "3ccec934eb6d1a1fab9cd0cd120c1a81706b1f079aae8ad60354a9ab8f492877",
+      "text": "慢着！一盒茶叶坠底发沉，还不随车去荒岭——开箱验视，我已报官！",
+      "emotion": "喝停"
+    }
+  ],
+  "auditionPage": "真假西游记_四人试声.html#CF",
+  "options": [
+    {
+      "id": "试声04-CFA_飞舆车夫",
+      "code": "A",
+      "description": "利落喝停",
+      "actingNote": "青年口吻。“慢着”先拦人，后半句直截了当。",
+      "reference": {
+        "path": "xiyou-postproduction/assets/声线库/试声04/定音/CF_飞舆车夫_A.wav",
+        "sha256": "2bc64dcadac55a2d11b60838c6b4d7d182e1c35b925f65f17a6a0a1a201077b8",
+        "text": "慢着！一盒茶叶坠底发沉，还不随车去荒岭——开箱验视，我已报官！",
+        "shot": null,
+        "emotion": "定音参考"
+      },
+      "samples": [
+        {
+          "path": "xiyou-postproduction/assets/声线库/试声04/试听/CF_飞舆车夫_A_021_喝停.wav",
+          "sha256": "3ccec934eb6d1a1fab9cd0cd120c1a81706b1f079aae8ad60354a9ab8f492877",
+          "text": "慢着！一盒茶叶坠底发沉，还不随车去荒岭——开箱验视，我已报官！",
+          "shot": "SHOT-EP012-021",
+          "emotion": "喝停"
+        }
+      ]
+    },
+    {
+      "id": "试声04-CFB_飞舆车夫",
+      "code": "B",
+      "description": "沉稳查验",
+      "actingNote": "声音偏低，先掂量再断定，把分量落在“报官”。",
+      "reference": {
+        "path": "xiyou-postproduction/assets/声线库/试声04/定音/CF_飞舆车夫_B.wav",
+        "sha256": "afa42a231c4542f6ee6e59274229d28d4cab2cabc7928c2b697fb0cde14e7b69",
+        "text": "慢着！一盒茶叶坠底发沉，还不随车去荒岭——开箱验视，我已报官！",
+        "shot": null,
+        "emotion": "定音参考"
+      },
+      "samples": [
+        {
+          "path": "xiyou-postproduction/assets/声线库/试声04/试听/CF_飞舆车夫_B_021_喝停.wav",
+          "sha256": "b3c619633add39d26243675e059b6c38fe1073efa20d48dbb1397fbe7370da86",
+          "text": "慢着！一盒茶叶坠底发沉，还不随车去荒岭——开箱验视，我已报官！",
+          "shot": "SHOT-EP012-021",
+          "emotion": "喝停"
+        }
+      ]
+    },
+    {
+      "id": "试声04-CFC_飞舆车夫",
+      "code": "C",
+      "description": "老练警觉",
+      "actingNote": "略带沙感，像跑惯了山路的车把式。",
+      "reference": {
+        "path": "xiyou-postproduction/assets/声线库/试声04/定音/CF_飞舆车夫_C.wav",
+        "sha256": "74645f2708554d3152094b6250bc9068b83121e6f5ba28fd69cacafb585641e2",
+        "text": "慢着！一盒茶叶坠底发沉，还不随车去荒岭——开箱验视，我已报官！",
+        "shot": null,
+        "emotion": "定音参考"
+      },
+      "samples": [
+        {
+          "path": "xiyou-postproduction/assets/声线库/试声04/试听/CF_飞舆车夫_C_021_喝停.wav",
+          "sha256": "2915ccc59a3cad6009c42fe57362919b7a6c5e87ca7fdff78904294c00fc0c83",
+          "text": "慢着！一盒茶叶坠底发沉，还不随车去荒岭——开箱验视，我已报官！",
+          "shot": "SHOT-EP012-021",
+          "emotion": "喝停"
+        }
+      ]
+    }
+  ],
+  "voice_id": "试声04-CFA_飞舆车夫",
+  "description": "利落喝停",
+  "code": "A",
+  "model": "Qwen3-TTS-12Hz-1.7B-Base-4bit-37e955a1de",
+  "pitch": -1.5,
+  "params": {
+    "seed": 2431,
+    "temperature": 0.72,
+    "top_p": 0.93,
+    "top_k": 45,
+    "repetition_penalty": 1.5
+  },
+  "confirmedAt": "2026-12-19T15:56:09.457075+08:00",
+  "voicefile": "xiyou-postproduction/assets/声线库/已确认.json",
+  "reference": {
+    "path": "xiyou-postproduction/assets/声线库/试声04/定音/CF_飞舆车夫_A.wav",
+    "sha256": "2bc64dcadac55a2d11b60838c6b4d7d182e1c35b925f65f17a6a0a1a201077b8",
+    "text": "慢着！一盒茶叶坠底发沉，还不随车去荒岭——开箱验视，我已报官！",
+    "source": "CF1",
+    "sourceMeta": {
+      "role": "CF",
+      "name": "飞舆车夫",
+      "model": "Qwen3-TTS-12Hz-1.7B-VoiceDesign-4bit-5c390979e4",
+      "seed": 1127,
+      "text": "慢着！一盒茶叶坠底发沉，还不随车去荒岭——开箱验视，我已报官！",
+      "shot": "SHOT-EP012-021",
+      "note": "警惕",
+      "secs": 6.16,
+      "job": {
+        "role": "CF",
+        "tag": "CF1",
+        "shot": "021",
+        "seed": 1127,
+        "prompt": "二十八岁的年轻赶车人，明亮开阔的青年男中音。开头大声叫住人，沉着细查，几处短停顿，最后一句果断说出已经报官。说话利索，正气十足。标准普通话，国风三维动画电影角色现场对白。干净人声，无混响，无背景音。语速稍快。"
+      },
+      "params": {
+        "text": "慢着！一盒茶叶坠底发沉，还不随车去荒岭——开箱验视，我已报官！",
+        "temperature": 0.78,
+        "top_k": 45,
+        "top_p": 0.93,
+        "repetition_penalty": 1.08,
+        "max_tokens": 248,
+        "verbose": false,
+        "instruct": "二十八岁的年轻赶车人，明亮开阔的青年男中音。开头大声叫住人，沉着细查，几处短停顿，最后一句果断说出已经报官。说话利索，正气十足。标准普通话，国风三维动画电影角色现场对白。干净人声，无混响，无背景音。语速稍快。",
+        "language": "chinese"
+      },
+      "sha256": "2ed3393dd9457aadd28c41e94abfc0a9cb4398207d6425c10cd116303276f2a9"
+    }
+  },
+  "roleDir": "xiyou-postproduction/assets/角色库/CF_飞舆车夫"
+}

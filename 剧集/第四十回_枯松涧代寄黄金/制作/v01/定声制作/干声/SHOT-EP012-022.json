@@ -1,0 +1,46 @@
+{
+  "shot": "SHOT-EP012-022",
+  "key": "012-022",
+  "role": "红孩儿",
+  "original_text": "拿了佣金上了贼船，还想脱身？赃款换足金，官府也查不着！",
+  "voice_id": "试声04-HHA_红孩儿",
+  "voice_revision": "9170b99452acadc41847abc00eae417ac1659dffb37188661790e739256740d2",
+  "cast_code": "A",
+  "model": "Qwen3-TTS-12Hz-1.7B-Base-4bit-37e955a1de",
+  "reference_sha256": "d1602e3f2d104891bba1be49068edb7e54d12e2b7d3b609374ac033eb7604533",
+  "mix": null,
+  "pitch": -1.4,
+  "seed": 317,
+  "spoken": "对白",
+  "source_file": "xiyou-postproduction/assets/声线库/试声04/试听/HH_红孩儿_A_022_翻脸.wav",
+  "source_sha256": "227c298b0d31db8ed86a12949582d4ae6f264fcf8096bee491764a24c1ef3691",
+  "take": "picked",
+  "tempo": 1.0,
+  "cut_silence_seconds": [],
+  "duration_ms": 5112.96,
+  "start_ms": 40,
+  "end_ms": 5040,
+  "pauses_ms": [
+    [
+      1630,
+      1720
+    ],
+    [
+      2420,
+      2530
+    ],
+    [
+      3890,
+      3990
+    ]
+  ],
+  "sample_rate": 24000,
+  "channels": 1,
+  "lufs": -18.3,
+  "dBTP": -3.3,
+  "sha256": "227c298b0d31db8ed86a12949582d4ae6f264fcf8096bee491764a24c1ef3691",
+  "target_ms": 5070,
+  "shot_ms": 5200,
+  "legacy_group": null,
+  "selection": "采用已选短句或完全相同的原句定声试读，已核哈希与时长"
+}

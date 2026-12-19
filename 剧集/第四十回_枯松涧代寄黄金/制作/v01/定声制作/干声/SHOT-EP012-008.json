@@ -1,0 +1,51 @@
+{
+  "shot": "SHOT-EP012-008",
+  "key": "012-008",
+  "role": "红孩儿",
+  "original_text": "快交车夫！别拆盒、别多嘴！",
+  "voice_id": "试声04-HHA_红孩儿",
+  "voice_revision": "9170b99452acadc41847abc00eae417ac1659dffb37188661790e739256740d2",
+  "cast_code": "A",
+  "model": "Qwen3-TTS-12Hz-1.7B-Base-4bit-37e955a1de",
+  "reference_sha256": "d1602e3f2d104891bba1be49068edb7e54d12e2b7d3b609374ac033eb7604533",
+  "mix": null,
+  "pitch": -1.4,
+  "seed": 2646,
+  "spoken": "画外音",
+  "source_file": "剧集/第四十回_枯松涧代寄黄金/制作/v01/定声制作/配音记录/录音/SHOT-EP012-008_1.wav",
+  "source_sha256": "9d4e8cee12629271d370abdeb48c06421e0609a31687bb67f9ae41100280a45f",
+  "take": "1",
+  "tempo": 1.0,
+  "cut_silence_seconds": [
+    [
+      0.89,
+      1.11
+    ],
+    [
+      1.97,
+      2.21
+    ]
+  ],
+  "duration_ms": 2513.0,
+  "start_ms": 40,
+  "end_ms": 2450,
+  "pauses_ms": [
+    [
+      790,
+      1000
+    ],
+    [
+      1640,
+      1860
+    ]
+  ],
+  "sample_rate": 24000,
+  "channels": 1,
+  "lufs": -18.3,
+  "dBTP": -2.8,
+  "sha256": "92dda4f039bbc439c578fd70416d7dc4201b2f0823e28466a3a38bd6e54be49e",
+  "target_ms": 3270,
+  "shot_ms": 3400,
+  "legacy_group": null,
+  "selection": "按原话复听表演与轻重音、末字收口，已核定声 ID"
+}

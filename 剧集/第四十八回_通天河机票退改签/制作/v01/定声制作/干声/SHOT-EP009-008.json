@@ -1,0 +1,65 @@
+{
+  "shot": "SHOT-EP009-008",
+  "key": "009-008",
+  "role": "八戒",
+  "original_text": "冰硬得很！横好锡杖，掉坑能架住！",
+  "voice_id": "复试02-01D_八戒",
+  "voice_revision": "9170b99452acadc41847abc00eae417ac1659dffb37188661790e739256740d2",
+  "cast_code": "D",
+  "model": "Qwen3-TTS-12Hz-1.7B-Base-4bit-37e955a1de",
+  "reference_sha256": "6ac65baccd9b1e2b781bf218c56206e668fc972b9ca94fd64df9480077135141",
+  "mix": null,
+  "pitch": 0,
+  "seed": 1829,
+  "spoken": "对白",
+  "source_file": "剧集/第四十八回_通天河机票退改签/制作/v01/定声制作/配音记录/录音/SHOT-EP009-008_6.wav",
+  "source_sha256": "adc7babe9a1d86faa2ac74630f424a7b5d0cb2d6c5f47c0d6ed34cfec7838a2a",
+  "take": "fit6",
+  "tempo": 1.046,
+  "cut_silence_seconds": [
+    [
+      1.117,
+      1.192
+    ],
+    [
+      2.607,
+      2.752
+    ]
+  ],
+  "duration_ms": 3723.0,
+  "start_ms": 40,
+  "end_ms": 3660,
+  "pauses_ms": [
+    [
+      970,
+      1170
+    ],
+    [
+      2330,
+      2540
+    ]
+  ],
+  "sample_rate": 24000,
+  "channels": 1,
+  "lufs": -18.3,
+  "dBTP": -2.4,
+  "sha256": "685c17ba9c270e4cd34fa129776b24eb40baacd1a17d760130260d77a39a721b",
+  "target_ms": 3633,
+  "shot_ms": 5000,
+  "legacy_group": "26",
+  "target_source": "EP008/定声制作/剪辑记录/定声时长需求.csv",
+  "target_clip": {
+    "id": "26",
+    "shot": "SHOT-EP009-008",
+    "name": "八戒",
+    "line": "冰硬得很！横好锡杖，掉坑能架住！",
+    "when": "画内",
+    "target_ms": "3633",
+    "s": "41",
+    "e": "150",
+    "voice_ms": "3620",
+    "ratio": "0.996"
+  },
+  "active_delta_ms": -13,
+  "selection": "横好锡杖配合动作留停顿，原字复听，拟音识别可能误成西藏。"
+}

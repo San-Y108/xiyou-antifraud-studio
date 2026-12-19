@@ -1,0 +1,52 @@
+{
+  "shot": "SHOT-EP008-001",
+  "key": "008-001",
+  "role": "八戒",
+  "original_text": "猴哥让让，头功归俺！",
+  "voice_id": "复试02-01D_八戒",
+  "voice_revision": "9170b99452acadc41847abc00eae417ac1659dffb37188661790e739256740d2",
+  "cast_code": "D",
+  "model": "Qwen3-TTS-12Hz-1.7B-Base-4bit-37e955a1de",
+  "reference_sha256": "6ac65baccd9b1e2b781bf218c56206e668fc972b9ca94fd64df9480077135141",
+  "mix": null,
+  "pitch": 0,
+  "seed": 71,
+  "spoken": "对白",
+  "source_file": "xiyou-postproduction/assets/声线库/复试02/试听/01D_八戒_抢功.wav",
+  "source_sha256": "e0175821eff39e3d95c99b9d767ff8b537d03795012761b08981a9b944856002",
+  "take": "fit",
+  "tempo": 1.0869,
+  "cut_silence_seconds": [],
+  "duration_ms": 2253.0,
+  "start_ms": 60,
+  "end_ms": 2180,
+  "pauses_ms": [
+    [
+      870,
+      1040
+    ]
+  ],
+  "sample_rate": 24000,
+  "channels": 1,
+  "lufs": -18.3,
+  "dBTP": -3.1,
+  "sha256": "6705d1524f0ba157184ef8ed8f25e613475d0f0712d630b9fa8abbf4a47bb033",
+  "target_ms": 2133,
+  "shot_ms": 2500,
+  "legacy_group": "01",
+  "target_source": "EP008/定声制作/剪辑记录/定声时长需求.csv",
+  "target_clip": {
+    "id": "01",
+    "shot": "SHOT-EP008-001",
+    "name": "八戒",
+    "line": "猴哥让让，头功归俺！",
+    "when": "画内",
+    "target_ms": "2133",
+    "s": "10",
+    "e": "74",
+    "voice_ms": "2010",
+    "ratio": "0.942"
+  },
+  "active_delta_ms": -13,
+  "selection": "按可见口型时窗调速，已复听及核对原句。"
+}

@@ -1,0 +1,97 @@
+{
+  "id": "TB",
+  "role": "天兵",
+  "alias": [],
+  "group": "前集角色",
+  "art": "已审",
+  "look": "红缨盔、甲胄，金光侧逆照。",
+  "direct": "年轻干脆，不借天官声。",
+  "images": [
+    {
+      "path": "剧集/第二十回_黄风岭帮信罪/制作/v01/声线修订/选声剧照/天兵.jpg",
+      "purpose": "选声剧照，仅供识别",
+      "approvedSha256": "63badb340416e961fb6924f814c47d79a7c182d12d03b285c8479022509d755f",
+      "sha256": "63badb340416e961fb6924f814c47d79a7c182d12d03b285c8479022509d755f"
+    },
+    {
+      "path": "剧集/第二十回_黄风岭帮信罪/制作/v01/角色/公堂与白龙马.png",
+      "purpose": "已审合板，天兵在左三",
+      "approvedSha256": "579906a118cd600147102531383b7a10c10d5d3ba065f36f221e88a1e02b8a42",
+      "sha256": "579906a118cd600147102531383b7a10c10d5d3ba065f36f221e88a1e02b8a42"
+    }
+  ],
+  "appears": [
+    "EP008"
+  ],
+  "voicestatus": "已选",
+  "lines": [
+    {
+      "集": "EP008",
+      "镜号": "SHOT-EP008-002",
+      "声源": "对白",
+      "角色": "天兵",
+      "原署名": "天兵",
+      "原句": "猪悟能！收款码涉诈，上天庭受审！",
+      "声线ID": "复试02-08E_天兵",
+      "状态": "成片已采用并复核",
+      "制片表": "剧集/第二十回_黄风岭帮信罪/制作/v01/对白与浮窗表.csv"
+    }
+  ],
+  "samples": [
+    {
+      "path": "xiyou-postproduction/assets/声线库/复试02/试听/08E_天兵_拘捕.wav",
+      "sha256": "01a424020efc0a67c992e67675f56bdaa3b8faaf1685292fc51bf2f61bfb5aed",
+      "text": "猪悟能！收款码涉诈，上天庭受审！",
+      "emotion": "拘捕"
+    }
+  ],
+  "voice_id": "复试02-08E_天兵",
+  "description": "年轻果断",
+  "code": "E",
+  "model": "Qwen3-TTS-12Hz-1.7B-Base-4bit-37e955a1de",
+  "pitch": -1.0,
+  "params": {
+    "seed": 98,
+    "temperature": 0.72,
+    "top_p": 0.93,
+    "top_k": 45,
+    "repetition_penalty": 1.5
+  },
+  "confirmedAt": "2026-12-19T03:16:20.317111+08:00",
+  "voicefile": "xiyou-postproduction/assets/声线库/已确认.json",
+  "reference": {
+    "path": "xiyou-postproduction/assets/声线库/复试02/定音/08E_天兵.wav",
+    "sha256": "f9c7d44a3797d2d4d705f9dd61828a899bc4036246c1b15bf70313dd26da1974",
+    "text": "猪悟能！收款码涉诈，上天庭受审！",
+    "source": "兵.wav",
+    "sourceMeta": {
+      "text": "猪悟能！收款码涉诈，上天庭受审！",
+      "origin": "02_天_298.wav",
+      "meta": {
+        "model": "Qwen3-TTS-12Hz-1.7B-VoiceDesign-4bit-5c390979e4",
+        "source": {
+          "ref": "天",
+          "seed": 298,
+          "n": 2,
+          "prompt": "专业的中国动画电影角色对白，标准普通话。年轻的男性天将，铠甲武士，雄健洪亮，简短地冲对面的人发号施令，气势逼人，语速快，一口气说完。",
+          "temp": 0.78
+        },
+        "params": {
+          "text": "猪悟能！收款码涉诈，上天庭受审！",
+          "temperature": 0.78,
+          "top_k": 45,
+          "top_p": 0.93,
+          "repetition_penalty": 1.08,
+          "max_tokens": 122,
+          "verbose": false,
+          "instruct": "专业的中国动画电影角色对白，标准普通话。年轻的男性天将，铠甲武士，雄健洪亮，简短地冲对面的人发号施令，气势逼人，语速快，一口气说完。",
+          "language": "chinese"
+        },
+        "role": "天兵",
+        "text": "猪悟能！收款码涉诈，上天庭受审！",
+        "secs": 3.84
+      }
+    }
+  },
+  "roleDir": "xiyou-postproduction/assets/角色库/TB_天兵"
+}

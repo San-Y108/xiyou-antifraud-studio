@@ -1,0 +1,52 @@
+{
+  "shot": "SHOT-EP011-008",
+  "key": "011-008_02",
+  "role": "八戒",
+  "original_text": "俺那点私房，只够买扇门。",
+  "voice_id": "复试02-01D_八戒",
+  "voice_revision": "9170b99452acadc41847abc00eae417ac1659dffb37188661790e739256740d2",
+  "cast_code": "D",
+  "model": "Qwen3-TTS-12Hz-1.7B-Base-4bit-37e955a1de",
+  "reference_sha256": "6ac65baccd9b1e2b781bf218c56206e668fc972b9ca94fd64df9480077135141",
+  "mix": null,
+  "pitch": 0,
+  "seed": 71,
+  "spoken": "对白",
+  "source_file": "剧集/第八十一回_无底洞杀猪盘/制作/v01/定声制作/配音记录/录音/SHOT-EP011-008_02_0.wav",
+  "source_sha256": "8e9416b699681f9cfd15675a923ba61883b8bced1b9b5c307e2ee01dc9f7c046",
+  "take": "fit",
+  "tempo": 1.0496,
+  "cut_silence_seconds": [],
+  "duration_ms": 2933.0,
+  "start_ms": 40,
+  "end_ms": 2870,
+  "pauses_ms": [
+    [
+      1240,
+      1510
+    ]
+  ],
+  "sample_rate": 24000,
+  "channels": 1,
+  "lufs": -18.3,
+  "dBTP": -2.6,
+  "sha256": "38dcd4fa0fd84240a2749bf5321e4ea4ed2bb561d8e69c4657c1366576ead2e9",
+  "target_ms": 2833,
+  "shot_ms": 6000,
+  "legacy_group": "44",
+  "target_source": "EP008/定声制作/剪辑记录/定声时长需求.csv",
+  "target_clip": {
+    "id": "44",
+    "shot": "SHOT-EP011-008_02",
+    "name": "八戒",
+    "line": "俺那点私房，只够买扇门。",
+    "when": "画内",
+    "target_ms": "2833",
+    "s": "95",
+    "e": "180",
+    "voice_ms": "2440",
+    "ratio": "0.861"
+  },
+  "active_delta_ms": -3,
+  "selection": "按可见口型时窗校时，已复听及核对原句。"
+}

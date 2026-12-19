@@ -1,0 +1,90 @@
+{
+  "id": "LG",
+  "role": "灵感大王",
+  "alias": [],
+  "group": "前集角色",
+  "art": "已审",
+  "look": "鱼鳍、金冠、暗青甲与水府王座。",
+  "direct": "怒喝要稳，和鳜婆交替检查声源。",
+  "images": [
+    {
+      "path": "剧集/第二十回_黄风岭帮信罪/制作/v01/声线修订/选声剧照/灵感大王.jpg",
+      "purpose": "选声剧照，仅供识别",
+      "approvedSha256": "aa0a4d897ae75a8200953e7975738651da801e7e66dfd78d4f5eb853665bb0bb",
+      "sha256": "aa0a4d897ae75a8200953e7975738651da801e7e66dfd78d4f5eb853665bb0bb"
+    },
+    {
+      "path": "剧集/第四十八回_通天河机票退改签/制作/v01/角色/通天河水府.png",
+      "purpose": "已审合板，灵感大王在左一",
+      "approvedSha256": "96109b76c5fcada28167a95ae4d23969a6495fa77967d92f84fb31a69918934a",
+      "sha256": "96109b76c5fcada28167a95ae4d23969a6495fa77967d92f84fb31a69918934a"
+    }
+  ],
+  "appears": [
+    "EP009"
+  ],
+  "voicestatus": "已选",
+  "lines": [
+    {
+      "集": "EP009",
+      "镜号": "SHOT-EP009-003",
+      "声源": "对白",
+      "角色": "灵感大王",
+      "原署名": "灵感大王",
+      "原句": "好！人财两得！",
+      "声线ID": "复试02-11D_灵感大王",
+      "状态": "成片已采用并复核",
+      "制片表": "剧集/第四十八回_通天河机票退改签/制作/v01/对白与浮窗表.csv"
+    },
+    {
+      "集": "EP009",
+      "镜号": "SHOT-EP009-019",
+      "声源": "画外对白",
+      "角色": "灵感大王",
+      "原署名": "灵感大王",
+      "原句": "钱骗不到，先吃唐僧！开！",
+      "声线ID": "复试02-11D_灵感大王",
+      "状态": "成片已采用并复核",
+      "制片表": "剧集/第四十八回_通天河机票退改签/制作/v01/对白与浮窗表.csv"
+    }
+  ],
+  "samples": [
+    {
+      "path": "xiyou-postproduction/assets/声线库/复试02/试听/11D_灵感大王_动怒.wav",
+      "sha256": "7f5a08e1464cf261b5ca5a85c6a7728f914767374df83ea8d339a6625d80771a",
+      "text": "钱骗不到，先吃唐僧！开！",
+      "emotion": "动怒"
+    }
+  ],
+  "voice_id": "复试02-11D_灵感大王",
+  "description": "沉嗓怒喝",
+  "code": "D",
+  "model": "Qwen3-TTS-12Hz-1.7B-Base-4bit-37e955a1de",
+  "pitch": -2.6,
+  "params": {
+    "seed": 54,
+    "temperature": 0.72,
+    "top_p": 0.93,
+    "top_k": 45,
+    "repetition_penalty": 1.5
+  },
+  "confirmedAt": "2026-12-19T03:16:20.317111+08:00",
+  "voicefile": "xiyou-postproduction/assets/声线库/已确认.json",
+  "reference": {
+    "path": "xiyou-postproduction/assets/声线库/复试02/定音/11D_灵感大王.wav",
+    "sha256": "a8549c4a40236cf1125ed5ad78170791c89a25735fc4379b551df6acaa185c70",
+    "text": "钱骗不到，先吃唐僧！开！",
+    "source": "原31.wav",
+    "sourceMeta": {
+      "text": "钱骗不到，先吃唐僧！开！",
+      "origin": "/Users/yanshuo/Desktop/真假西游记_Jcode协作/剧集/第四十八回_通天河机票退改签/制作/v01/声线修订/分轨/人声.wav",
+      "times": [
+        [
+          72.901,
+          75.619
+        ]
+      ]
+    }
+  },
+  "roleDir": "xiyou-postproduction/assets/角色库/LG_灵感大王"
+}

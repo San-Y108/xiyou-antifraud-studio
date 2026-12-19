@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>真假西游记 · 人物档案</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f5f0e6;color:#262820;font:15px/1.65 "PingFang SC","Microsoft YaHei",sans-serif}
+header{background:#1e3634;color:#fcf4e6;display:flex;align-items:center;justify-content:space-between;padding:16px 4vw;gap:10px;flex-wrap:wrap}
+b.logo{font:700 23px "Songti SC",serif;letter-spacing:3px}header a{color:#ebd4ab;font-size:14px}
+header span{font-size:12px;letter-spacing:2px;color:#d9c9ac;margin-left:15px}h1,h2,h3,p{margin:0}h1,h2{font-family:"Songti SC",serif}
+main{width:min(1420px,95vw);margin:22px auto;display:grid;grid-template-columns:245px 1fr;gap:24px}aside{height:calc(100vh - 117px);position:sticky;top:12px;display:flex;gap:8px;flex-direction:column}
+input,select,button{font-family:inherit;font-size:14px;color:inherit;border-radius:7px;cursor:pointer}
+input,select{padding:10px;width:100%;background:#fffcf5;border:1px solid #d6cbb8}
+input{cursor:text}button{border:1px solid transparent;background:transparent}button:hover{border-color:#c28b61}
+nav{overflow:auto;padding-right:4px}nav button{display:flex;justify-content:space-between;text-align:left;align-items:center;padding:7px 8px;width:100%;margin:0 0 3px;gap:10px}
+nav img{width:44px;height:46px;object-fit:cover;object-position:center 20%;border-radius:6px;background:#a49374}
+nav strong{flex:1}nav small{display:block;font-size:11px;font-weight:400}
+nav button[aria-current=true]{background:#25413e;color:white}nav button i{font:700 16px Georgia;color:#bb7948}nav button[aria-current=true] i{color:#f1d294}
+article{min-width:0}article>section{display:grid;grid-template-columns:minmax(230px,.95fr) minmax(300px,1.05fr);gap:26px}
+#hero{display:block;background:#142522;border-radius:14px;overflow:hidden}#hero img{display:block;width:100%;height:min(61vh,640px);object-fit:contain}
+#variants{display:flex;gap:6px;overflow-x:auto;margin:8px 0}#variants button{width:70px;flex-shrink:0;padding:2px;overflow:hidden}#variants img{width:100%;height:67px;object-fit:cover;object-position:50% 18%;border-radius:5px;display:block}
+#variants .sel{border:2px solid #9a391f}small,.meta{font-size:12px}h1{font-size:42px;line-height:1.3;letter-spacing:3px}.meta{letter-spacing:1.1px;color:#785532}
+#pills{display:flex;gap:7px;flex-wrap:wrap;margin:9px 0 19px}em{font-size:12px;font-style:normal;background:#dce7dd;color:#225644;padding:3px 10px;border-radius:4px}em.warn{background:#f0decb;color:#933626}
+h2{font-size:21px;margin-top:12px}a{color:#8a371c;text-underline-offset:4px}p{margin-bottom:8px}article section>div{min-width:0}.voice{margin:17px 0;border-top:1px solid #d6c9b5}audio{width:100%;max-width:450px;height:39px;display:block;margin:4px 0 9px}#tabs{display:flex;flex-wrap:wrap;gap:10px;margin-top:10px}#tabs a{font-size:13px}
+#lines{margin:17px 0 60px}details{border-top:1px solid #ccbea2;padding:9px 0}summary{cursor:pointer}summary span{color:#8b3928;font-weight:700}#lines div{display:grid;grid-template-columns:140px 80px 1fr;border-top:1px solid #dcd2c2;padding:9px 0}#lines code{font-size:13px;color:#785532}
+@media(max-width:850px){main{display:block}aside{height:auto;position:static;display:grid;grid-template-columns:1fr 1fr}nav{grid-column:1/-1;display:flex;max-width:95vw}nav button{min-width:156px}article>section{gap:16px}#hero img{height:435px}}
+@media(max-width:660px){article>section{grid-template-columns:1fr}header span{display:none}#hero img{height:49vh}#lines div{grid-template-columns:130px 1fr}#lines div span:last-child{grid-column:1/-1}main{width:92vw}body{font-size:14px}h1{font-size:32px}}
+</style>
+<header><div><b class="logo">真假西游记</b><span>系列制作　/　人物档案</span></div><small id="stats"></small><a href="真假西游记_四人试声.html">四人试声 ↗</a></header>
+<main><aside><input id="search" placeholder="搜姓名、别名或音色" aria-label="搜索人物"><select id="filter" aria-label="筛选"><option value="">全部人物</option><option>造型待审</option><option>声线待选</option></select><nav></nav></aside>
+<article id="content"><section><div><a id="hero" target="_blank" rel="noopener"><img alt="角色图"></a><div id="variants"></div><div id="which" class="meta"></div></div>
+<div><p class="meta" id="number"></p><h1 id="title"></h1><div id="pills"></div><h2>形象与连戏</h2><p id="appearance"></p><p id="note"></p>
+<div id="voice" class="voice"></div><div id="tabs"></div></div></section><div id="lines"></div></article>
+</main><script>
+const DB=/*CAST_DATA*/[],people=DB.entries,el=x=>document.querySelector(x),esc=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;'),epName=id=>DB.episodes.find(e=>e.ep===id).title
+let current=location.hash.slice(1)||'HH'
+el('#stats').textContent=people.length+' 份档案　·　'+people.filter(p=>p.voice_id).length+' 个已选声线　·　'+DB.episodes.length+' 集'
+DB.episodes.forEach(e=>el('#filter').add(new Option(e.title+' · '+e.dir.split('_').pop().split('/')[0],e.ep)))
+function choose(p){
+ current=p.id;location.hash=current;el('#content').hidden=false
+ document.querySelectorAll('nav button').forEach(x=>x.setAttribute('aria-current',x.dataset.id===current))
+ const draw=(i)=>{let m=p.images[i];el('#hero').href=el('#hero img').src=m.path;el('#hero img').alt=p.role+' '+m.purpose;el('#which').textContent=m.purpose+'　·　点大图打开原件';document.querySelectorAll('#variants button').forEach((t,k)=>t.classList.toggle('sel',i===k))}
+ el('#variants').replaceChildren()
+ p.images.forEach((m,i)=>{let b=document.createElement('button');b.title=m.purpose;b.innerHTML='<img src="'+esc(m.path)+'" alt="'+esc(m.purpose)+'">';b.onclick=()=>draw(i);el('#variants').append(b)});draw(0)
+ el('#title').textContent=p.role;el('#number').textContent=p.id+'　/　'+Array.from(new Set([p.group,...p.appears.map(epName)])).join('　·　')
+ el('#pills').innerHTML='<em class="'+(p.art==='待审'?'warn':'')+'">造型'+p.art+'</em><em class="'+(p.voicestatus==='待选'?'warn':'')+'">'+(p.voicestatus==='无台词'?'无台词':'声线'+p.voicestatus)+'</em>'
+ el('#appearance').textContent=p.look;el('#note').textContent=p.direct
+ let audio=p.samples.map(x=>'<small>'+esc(x.emotion)+'　'+esc(x.text)+'</small><audio controls preload="none" src="'+esc(x.path)+'"></audio>').join('')
+ el('#voice').innerHTML=p.voice_id?'<h2>'+p.code+'　'+esc(p.description)+'</h2><p class="meta">'+esc(p.voice_id)+'</p>'+audio:'<h2>'+(p.sfx?'仅动作与音效':'尚未选择声线')+'</h2>'+(p.audition?'<small>往集比对样，仅供参考</small><audio controls preload="none" src="'+esc(p.audition)+'"></audio>':'')
+ el('#tabs').innerHTML='<a href="'+p.roleDir+'/档案.md">查看档案</a> <a href="'+p.roleDir+'/档案.json">模型与校验数据</a>'
+ if(p.auditionPage)el('#voice').insertAdjacentHTML('beforeend','<p><a href="'+esc(p.auditionPage)+'">同句试听 A / B / C ↗</a></p><small>'+p.options.map(x=>esc(x.code+' '+x.description)).join('　·　')+'</small>')
+ for(const it of p.inspect||[])el('#tabs').insertAdjacentHTML('beforeend','<a href="'+esc(it.path)+'">'+esc(it.label)+'</a>')
+ el('#lines').innerHTML=p.lines.length?'<h2>对白索引　'+p.lines.length+' 句</h2><p class="meta">依据分集台词表登记。声线确认与混音验收分别记录。</p>'+p.lines.map(x=>'<div><code>'+x.镜号+'</code><span>'+x.声源+'</span><span>'+esc(x.原句)+'</span></div>').join(''):''
+}
+function refresh(){
+ let f=el('#filter').value,q=el('#search').value.trim().toLowerCase()
+ let list=people.filter(p=>(!f||(f==='造型待审'?p.art==='待审':f==='声线待选'?p.voicestatus==='待选':p.appears.includes(f)))&&[p.id,p.role,p.description||'',...(p.options||[]).map(t=>t.description),...p.alias].join(' ').toLowerCase().includes(q))
+ el('nav').replaceChildren()
+ list.forEach(p=>{let b=document.createElement('button');b.dataset.id=p.id;b.innerHTML='<img loading="lazy" src="'+esc(p.images[0].path)+'" alt=""><strong>'+p.role+'<small>'+esc(p.description||p.voicestatus)+'</small></strong><i>'+(p.code||'·')+'</i>';b.onclick=()=>choose(p);el('nav').append(b)})
+ if(list.length)choose(list.find(p=>p.id===current)||list[0]);else{el('nav').textContent='没有匹配的人物';el('#content').hidden=true}
+}
+el('#filter').onchange=el('#search').oninput=refresh
+document.addEventListener('play',e=>document.querySelectorAll('audio').forEach(x=>{if(x!==e.target)x.pause()}),true)
+addEventListener('hashchange',()=>{let p=people.find(x=>x.id===location.hash.slice(1));if(p&&current!==p.id){current=p.id;el('#filter').value=el('#search').value='';refresh()}})
+refresh()
+</script></html>

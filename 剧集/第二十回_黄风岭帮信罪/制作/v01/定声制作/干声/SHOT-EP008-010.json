@@ -1,0 +1,60 @@
+{
+  "shot": "SHOT-EP008-010",
+  "key": "008-010",
+  "role": "高才",
+  "original_text": "姑爷，小姐还念您呢！借码收笔款，白留五十灵石！",
+  "voice_id": "复试02-05D_高才",
+  "voice_revision": "9170b99452acadc41847abc00eae417ac1659dffb37188661790e739256740d2",
+  "cast_code": "D",
+  "model": "Qwen3-TTS-12Hz-1.7B-Base-4bit-37e955a1de",
+  "reference_sha256": "8e8939959896bcc9876d12e3b72531153d644a7d7b95f183c7f8172a7b8c0876",
+  "mix": null,
+  "pitch": 0,
+  "seed": 33,
+  "spoken": "对白",
+  "source_file": "剧集/第二十回_黄风岭帮信罪/制作/v01/定声制作/配音记录/录音/SHOT-EP008-010_0.wav",
+  "source_sha256": "daaac8e84d47e1ddec17732a65f4d747cdc8ab702819c90db72a5556f17bf3e0",
+  "take": "fit",
+  "tempo": 1.0118,
+  "cut_silence_seconds": [],
+  "duration_ms": 4613.0,
+  "start_ms": 40,
+  "end_ms": 4550,
+  "pauses_ms": [
+    [
+      490,
+      600
+    ],
+    [
+      1800,
+      2090
+    ],
+    [
+      3260,
+      3380
+    ]
+  ],
+  "sample_rate": 24000,
+  "channels": 1,
+  "lufs": -18.3,
+  "dBTP": -2.0,
+  "sha256": "a4444a78e6201a596fe4234ecc871011815708be81dd8c910da37111185d91ee",
+  "target_ms": 4533,
+  "shot_ms": 4800,
+  "legacy_group": "08",
+  "target_source": "EP008/定声制作/剪辑记录/定声时长需求.csv",
+  "target_clip": {
+    "id": "08",
+    "shot": "SHOT-EP008-010",
+    "name": "高才",
+    "line": "姑爷，小姐还念您呢！借码收笔款，白留五十灵石！",
+    "when": "画内",
+    "target_ms": "4533",
+    "s": "8",
+    "e": "144",
+    "voice_ms": "4210",
+    "ratio": "0.929"
+  },
+  "active_delta_ms": -23,
+  "selection": "按可见口型时窗调速，已复听及核对原句。"
+}

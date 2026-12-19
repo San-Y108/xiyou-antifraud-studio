@@ -1,0 +1,73 @@
+{
+  "shot": "SHOT-EP008-022",
+  "key": "008-022",
+  "role": "司律天官",
+  "original_text": "轻则罚款拘留、账户惩戒，情节严重涉嫌帮信罪！",
+  "voice_id": "复试02-09D_司律天官",
+  "voice_revision": "9170b99452acadc41847abc00eae417ac1659dffb37188661790e739256740d2",
+  "cast_code": "D",
+  "model": "Qwen3-TTS-12Hz-1.7B-Base-4bit-37e955a1de",
+  "reference_sha256": "2a0cca3f2666125d15be94b3a4707b8d0f22f03658b6e36e34391f48a733b0b3",
+  "mix": null,
+  "pitch": -0.4,
+  "seed": 31,
+  "spoken": "画外对白",
+  "source_file": "剧集/第二十回_黄风岭帮信罪/制作/v01/定声制作/配音记录/录音/SHOT-EP008-022_0.wav",
+  "source_sha256": "add2fe60d29089bbef1219f2328fedc8732f43e2afb5dc1536d9a2d50fbb84e3",
+  "take": "fit",
+  "tempo": 1.1049,
+  "cut_silence_seconds": [
+    [
+      1.57,
+      1.72
+    ],
+    [
+      2.71,
+      2.95
+    ],
+    [
+      3.97,
+      4.02
+    ]
+  ],
+  "duration_ms": 4333.0,
+  "start_ms": 40,
+  "end_ms": 4260,
+  "pauses_ms": [
+    [
+      1350,
+      1500
+    ],
+    [
+      2250,
+      2390
+    ],
+    [
+      3170,
+      3310
+    ]
+  ],
+  "sample_rate": 24000,
+  "channels": 1,
+  "lufs": -18.3,
+  "dBTP": -3.3,
+  "sha256": "37a3d0eb894db2038dfc6ee2cb470dfee9f003dfd33fbd4423c1198414c546cb",
+  "target_ms": 4233,
+  "shot_ms": 4400,
+  "legacy_group": "18",
+  "target_source": "EP008/定声制作/剪辑记录/定声时长需求.csv",
+  "target_clip": {
+    "id": "18",
+    "shot": "SHOT-EP008-022",
+    "name": "司律天官",
+    "line": "轻则罚款拘留、账户惩戒，情节严重涉嫌帮信罪！",
+    "when": "画外音",
+    "target_ms": "4233",
+    "s": "3",
+    "e": "130",
+    "voice_ms": "4250",
+    "ratio": "1.004"
+  },
+  "active_delta_ms": -13,
+  "selection": "按可见口型时窗调速，已复听及核对原句。"
+}

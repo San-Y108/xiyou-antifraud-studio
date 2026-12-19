@@ -1,0 +1,56 @@
+{
+  "shot": "SHOT-EP008-016",
+  "key": "008-016",
+  "role": "虎先锋",
+  "original_text": "货款限额，拉熟人借码过账，一单两百灵石！",
+  "voice_id": "复试02-06E_虎先锋",
+  "voice_revision": "9170b99452acadc41847abc00eae417ac1659dffb37188661790e739256740d2",
+  "cast_code": "E",
+  "model": "Qwen3-TTS-12Hz-1.7B-Base-4bit-37e955a1de",
+  "reference_sha256": "e8425fdbc3e60227c9140d4435fc89a7f7e81c62e32f58fdef488361a7f96e41",
+  "mix": null,
+  "pitch": -1.6,
+  "seed": 119,
+  "spoken": "对白",
+  "source_file": "xiyou-postproduction/assets/声线库/复试02/试听/06E_虎先锋_拉拢.wav",
+  "source_sha256": "574788d46219cb537fe7c2d1ce6958168bbee32f33e7c187b97554a081928f0e",
+  "take": "fit",
+  "tempo": 1.2801,
+  "cut_silence_seconds": [
+    [
+      1.325,
+      1.425
+    ],
+    [
+      3.135,
+      3.255
+    ]
+  ],
+  "duration_ms": 3673.0,
+  "start_ms": 40,
+  "end_ms": 3600,
+  "pauses_ms": [],
+  "sample_rate": 24000,
+  "channels": 1,
+  "lufs": -18.3,
+  "dBTP": -1.6,
+  "sha256": "f9f63f0c13444a142e1f201e58149150e3c1926a42371d5a1283faa5dbbbb7d7",
+  "target_ms": 3567,
+  "shot_ms": 3800,
+  "legacy_group": "13",
+  "target_source": "EP008/定声制作/剪辑记录/定声时长需求.csv",
+  "target_clip": {
+    "id": "13",
+    "shot": "SHOT-EP008-016",
+    "name": "虎先锋",
+    "line": "货款限额，拉熟人借码过账，一单两百灵石！",
+    "when": "画内",
+    "target_ms": "3567",
+    "s": "1",
+    "e": "108",
+    "voice_ms": "3620",
+    "ratio": "1.015"
+  },
+  "active_delta_ms": -7,
+  "selection": "按可见口型时窗调速，已复听及核对原句。"
+}

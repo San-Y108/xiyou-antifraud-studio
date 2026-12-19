@@ -1,0 +1,42 @@
+{
+  "shot": "SHOT-EP005-004",
+  "key": "005-004",
+  "role": "八戒",
+  "original_text": "坏了，当年贪嘴赊点心，莫非真误开了？",
+  "voice_id": "复试02-01D_八戒",
+  "voice_revision": "9170b99452acadc41847abc00eae417ac1659dffb37188661790e739256740d2",
+  "cast_code": "D",
+  "model": "Qwen3-TTS-12Hz-1.7B-Base-4bit-37e955a1de",
+  "reference_sha256": "6ac65baccd9b1e2b781bf218c56206e668fc972b9ca94fd64df9480077135141",
+  "mix": null,
+  "pitch": 0,
+  "seed": null,
+  "spoken": "对白",
+  "source_file": "剧集/第三回_地府注销校园贷/制作/v01/制片记录/试读复核/SHOT-EP005-004-校时.wav",
+  "source_sha256": "6c12a248ceac5a0deb6f600bc8b34d897cca38fb838d440e8c62d67bd682d86f",
+  "take": "picked",
+  "tempo": 1.0,
+  "cut_silence_seconds": [],
+  "duration_ms": 3933.0,
+  "start_ms": 50,
+  "end_ms": 3860,
+  "pauses_ms": [
+    [
+      390,
+      490
+    ],
+    [
+      2390,
+      2510
+    ]
+  ],
+  "sample_rate": 24000,
+  "channels": 1,
+  "lufs": -18.3,
+  "dBTP": -4.0,
+  "sha256": "1122246e31cefe5b86f96c755d01cba7aba3cd45d320732917943d1771cdd6d6",
+  "target_ms": 3870,
+  "shot_ms": 4000,
+  "legacy_group": null,
+  "selection": "采用已选短句或完全相同的原句定声试读，已核哈希与时长"
+}

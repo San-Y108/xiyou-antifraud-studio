@@ -1,0 +1,50 @@
+{
+  "shot": "SHOT-EP012-005",
+  "key": "012-005",
+  "role": "八戒",
+  "original_text": "背娃下坡就办！又没借收款码，跑腿买金犯啥事？",
+  "voice_id": "复试02-01D_八戒",
+  "voice_revision": "9170b99452acadc41847abc00eae417ac1659dffb37188661790e739256740d2",
+  "cast_code": "D",
+  "model": "Qwen3-TTS-12Hz-1.7B-Base-4bit-37e955a1de",
+  "reference_sha256": "6ac65baccd9b1e2b781bf218c56206e668fc972b9ca94fd64df9480077135141",
+  "mix": null,
+  "pitch": 0,
+  "seed": null,
+  "spoken": "对白",
+  "source_file": "剧集/第四十回_枯松涧代寄黄金/制作/v01/制片记录/试读复核/SHOT-EP012-005-校时.wav",
+  "source_sha256": "fdf69d0045328c14e199ab4c3384902698cb14e8a0b1242ce4f76848ae3f1486",
+  "take": "picked",
+  "tempo": 1.0,
+  "cut_silence_seconds": [],
+  "duration_ms": 5023.0,
+  "start_ms": 50,
+  "end_ms": 4950,
+  "pauses_ms": [
+    [
+      500,
+      650
+    ],
+    [
+      1560,
+      1710
+    ],
+    [
+      3010,
+      3160
+    ],
+    [
+      4230,
+      4380
+    ]
+  ],
+  "sample_rate": 24000,
+  "channels": 1,
+  "lufs": -18.3,
+  "dBTP": -3.7,
+  "sha256": "dfa13e2aefce2d497ab039c88ba48525217660e163425caf48ee85c83a67e47d",
+  "target_ms": 5270,
+  "shot_ms": 5400,
+  "legacy_group": null,
+  "selection": "采用已选短句或完全相同的原句定声试读，已核哈希与时长"
+}

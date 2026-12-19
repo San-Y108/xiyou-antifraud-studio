@@ -1,0 +1,46 @@
+{
+  "shot": "SHOT-EP005-005",
+  "key": "005-005",
+  "role": "假判官",
+  "original_text": "别慌！旧学籍挂着三家钱庄额度，借空转入清零专户，验完秒退！",
+  "voice_id": "试声04-JPA_假判官",
+  "voice_revision": "9170b99452acadc41847abc00eae417ac1659dffb37188661790e739256740d2",
+  "cast_code": "A",
+  "model": "Qwen3-TTS-12Hz-1.7B-Base-4bit-37e955a1de",
+  "reference_sha256": "d3da0cd0c62000d763cbe4628407cc6c7681a6bbd190167d08851fb0246dcbb3",
+  "mix": null,
+  "pitch": -0.45,
+  "seed": 2368,
+  "spoken": "对白",
+  "source_file": "xiyou-postproduction/assets/声线库/试声04/试听/JP_假判官_A_005_哄骗.wav",
+  "source_sha256": "ca7b189c49efc97e51b49ea97820abea7ce13fd40bb5ff0cd83d66cc8823c1a9",
+  "take": "picked",
+  "tempo": 1.0,
+  "cut_silence_seconds": [],
+  "duration_ms": 5682.96,
+  "start_ms": 30,
+  "end_ms": 5610,
+  "pauses_ms": [
+    [
+      480,
+      650
+    ],
+    [
+      2760,
+      2920
+    ],
+    [
+      4560,
+      4710
+    ]
+  ],
+  "sample_rate": 24000,
+  "channels": 1,
+  "lufs": -18.3,
+  "dBTP": -2.0,
+  "sha256": "ca7b189c49efc97e51b49ea97820abea7ce13fd40bb5ff0cd83d66cc8823c1a9",
+  "target_ms": 5670,
+  "shot_ms": 5800,
+  "legacy_group": null,
+  "selection": "采用已选短句或完全相同的原句定声试读，已核哈希与时长"
+}

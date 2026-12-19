@@ -1,0 +1,9 @@
+# 按原字节校验定音记录和采用索引，跨系统检出时不转换换行符。
+*.json -text
+*.csv -text whitespace=cr-at-eol
+*.wav binary
+*.mp4 binary
+*.png binary
+*.jpg binary
+*.py text eol=lf
+*.md text eol=lf

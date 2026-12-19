@@ -1,0 +1,38 @@
+{
+  "shot": "SHOT-EP005-016",
+  "key": "005-016",
+  "role": "八戒",
+  "original_text": "幸亏没转出！往后谁提销贷改征信，直接挂断！",
+  "voice_id": "复试02-01D_八戒",
+  "voice_revision": "9170b99452acadc41847abc00eae417ac1659dffb37188661790e739256740d2",
+  "cast_code": "D",
+  "model": "Qwen3-TTS-12Hz-1.7B-Base-4bit-37e955a1de",
+  "reference_sha256": "6ac65baccd9b1e2b781bf218c56206e668fc972b9ca94fd64df9480077135141",
+  "mix": null,
+  "pitch": 0,
+  "seed": null,
+  "spoken": "对白",
+  "source_file": "剧集/第三回_地府注销校园贷/制作/v01/制片记录/试读复核/SHOT-EP005-016-校时.wav",
+  "source_sha256": "8cce98c405ec7eb864c64e24c934be6e3588da45515b265eab75b90563dc3a25",
+  "take": "picked",
+  "tempo": 1.0,
+  "cut_silence_seconds": [],
+  "duration_ms": 4573.0,
+  "start_ms": 40,
+  "end_ms": 4510,
+  "pauses_ms": [
+    [
+      3460,
+      3560
+    ]
+  ],
+  "sample_rate": 24000,
+  "channels": 1,
+  "lufs": -18.3,
+  "dBTP": -4.0,
+  "sha256": "f8d62eb9a957135a0af9a83adcda33737cd7a5f88b90a9f7db78bd731548eed3",
+  "target_ms": 4470,
+  "shot_ms": 4600,
+  "legacy_group": null,
+  "selection": "采用已选短句或完全相同的原句定声试读，已核哈希与时长"
+}

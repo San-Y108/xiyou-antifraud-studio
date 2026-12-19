@@ -1,0 +1,46 @@
+{
+  "shot": "SHOT-EP012-004",
+  "key": "012-004",
+  "role": "悟空",
+  "original_text": "荒山孤童买足金，还藏茶盒、不随车寄荒岭？有诈！",
+  "voice_id": "选角01-02B",
+  "voice_revision": "9170b99452acadc41847abc00eae417ac1659dffb37188661790e739256740d2",
+  "cast_code": "B",
+  "model": "Qwen3-TTS-12Hz-1.7B-CustomVoice-4bit-f35faf19b0",
+  "reference_sha256": null,
+  "mix": "Ryan*0.78+Eric*0.22",
+  "pitch": 0.6,
+  "seed": 176,
+  "spoken": "对白",
+  "source_file": "剧集/第四十回_枯松涧代寄黄金/制作/v01/制片记录/试读复核/SHOT-EP012-004-重读2.wav",
+  "source_sha256": "0ab2c4eff07ccba2ae3dac044de50f0be2f1745669752f772162dbd214eb9ba9",
+  "take": "alt",
+  "tempo": 1.265,
+  "cut_silence_seconds": [
+    [
+      1.232,
+      1.427
+    ],
+    [
+      3.462,
+      3.817
+    ],
+    [
+      5.312,
+      5.768
+    ]
+  ],
+  "duration_ms": 4373.0,
+  "start_ms": 40,
+  "end_ms": 4310,
+  "pauses_ms": [],
+  "sample_rate": 24000,
+  "channels": 1,
+  "lufs": -18.4,
+  "dBTP": -1.7,
+  "sha256": "00ecdd53e9987731d7f89586a0f321701ebfb34e39b4b9689d18efaeecfe74ea",
+  "target_ms": 4270,
+  "shot_ms": 4400,
+  "legacy_group": null,
+  "selection": "原句整录，减长停顿，复听足金与荒岭"
+}

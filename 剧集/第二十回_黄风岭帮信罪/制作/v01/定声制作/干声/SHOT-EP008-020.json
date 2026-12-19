@@ -1,0 +1,52 @@
+{
+  "shot": "SHOT-EP008-020",
+  "key": "008-020",
+  "role": "八戒",
+  "original_text": "真凶抓了，俺没事了吧？",
+  "voice_id": "复试02-01D_八戒",
+  "voice_revision": "9170b99452acadc41847abc00eae417ac1659dffb37188661790e739256740d2",
+  "cast_code": "D",
+  "model": "Qwen3-TTS-12Hz-1.7B-Base-4bit-37e955a1de",
+  "reference_sha256": "6ac65baccd9b1e2b781bf218c56206e668fc972b9ca94fd64df9480077135141",
+  "mix": null,
+  "pitch": 0,
+  "seed": 364,
+  "spoken": "对白",
+  "source_file": "剧集/第二十回_黄风岭帮信罪/制作/v01/定声制作/配音记录/录音/SHOT-EP008-020_1.wav",
+  "source_sha256": "7cb5d33cb31d6052b8a529fce0c65f22e6c2f3ce4836cb05706880ba1cc8f882",
+  "take": "fit1",
+  "tempo": 1.2648,
+  "cut_silence_seconds": [
+    [
+      1.225,
+      1.665
+    ]
+  ],
+  "duration_ms": 1943.0,
+  "start_ms": 40,
+  "end_ms": 1870,
+  "pauses_ms": [],
+  "sample_rate": 24000,
+  "channels": 1,
+  "lufs": -18.3,
+  "dBTP": -2.5,
+  "sha256": "fb8d3426933c99e021b0ccfddd0ac2f900f86b57cd03f0ef6f17b546a621ee87",
+  "target_ms": 1833,
+  "shot_ms": 3800,
+  "legacy_group": "16",
+  "target_source": "EP008/定声制作/剪辑记录/定声时长需求.csv",
+  "target_clip": {
+    "id": "16",
+    "shot": "SHOT-EP008-020",
+    "name": "八戒",
+    "line": "真凶抓了，俺没事了吧？",
+    "when": "画内",
+    "target_ms": "1833",
+    "s": "23",
+    "e": "78",
+    "voice_ms": "1660",
+    "ratio": "0.906"
+  },
+  "active_delta_ms": -3,
+  "selection": "按可见口型时窗调速，已复听及核对原句。"
+}

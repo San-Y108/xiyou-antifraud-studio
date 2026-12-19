@@ -1,0 +1,69 @@
+{
+  "shot": "SHOT-EP009-009",
+  "key": "009-009",
+  "role": "鳜婆",
+  "original_text": "理赔两分钟关！点链接、开屏幕共享领三百！",
+  "voice_id": "复试02-10D_鳜婆",
+  "voice_revision": "9170b99452acadc41847abc00eae417ac1659dffb37188661790e739256740d2",
+  "cast_code": "D",
+  "model": "Qwen3-TTS-12Hz-1.7B-Base-4bit-37e955a1de",
+  "reference_sha256": "7c3eb5cb9a072071074524bf876f75e01255250649c457c990965866ab2c9816",
+  "mix": null,
+  "pitch": -0.6,
+  "seed": 38,
+  "spoken": "画外对白",
+  "source_file": "剧集/第四十八回_通天河机票退改签/制作/v01/定声制作/配音记录/录音/SHOT-EP009-009_0.wav",
+  "source_sha256": "f75235ecf68562c90e0a0317b5ccf3495e9971b1feed2cb10af245e802e70cab",
+  "take": "fit",
+  "tempo": 1.131,
+  "cut_silence_seconds": [
+    [
+      1.145,
+      1.375
+    ],
+    [
+      1.725,
+      1.915
+    ],
+    [
+      2.645,
+      3.125
+    ]
+  ],
+  "duration_ms": 3553.0,
+  "start_ms": 40,
+  "end_ms": 3490,
+  "pauses_ms": [
+    [
+      970,
+      1070
+    ],
+    [
+      1280,
+      1370
+    ]
+  ],
+  "sample_rate": 24000,
+  "channels": 1,
+  "lufs": -18.3,
+  "dBTP": -1.6,
+  "sha256": "e4f9c888b04d60c596db4764f37c1769329e966202ec6fa6ab72bdd79fbd7114",
+  "target_ms": 3467,
+  "shot_ms": 3600,
+  "legacy_group": "27",
+  "target_source": "EP008/定声制作/剪辑记录/定声时长需求.csv",
+  "target_clip": {
+    "id": "27",
+    "shot": "SHOT-EP009-009",
+    "name": "鳜婆",
+    "line": "理赔两分钟关！点链接、开屏幕共享领三百！",
+    "when": "画外音",
+    "target_ms": "3467",
+    "s": "2",
+    "e": "106",
+    "voice_ms": "3480",
+    "ratio": "1.004"
+  },
+  "active_delta_ms": -17,
+  "selection": "按可见口型时窗调速，已复听及核对原句。"
+}

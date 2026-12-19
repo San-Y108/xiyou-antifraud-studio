@@ -1,0 +1,65 @@
+{
+  "shot": "SHOT-EP011-024",
+  "key": "011-024",
+  "role": "悟空",
+  "original_text": "嗯。今儿也捎了俩糖包。",
+  "voice_id": "选角01-02B",
+  "voice_revision": "9170b99452acadc41847abc00eae417ac1659dffb37188661790e739256740d2",
+  "cast_code": "B",
+  "model": "Qwen3-TTS-12Hz-1.7B-CustomVoice-4bit-f35faf19b0",
+  "reference_sha256": null,
+  "mix": "Ryan*0.78+Eric*0.22",
+  "pitch": 0.6,
+  "seed": null,
+  "spoken": "对白",
+  "source_file": "xiyou-postproduction/assets/声线库/选角01/02_悟空_B_安慰.wav",
+  "source_sha256": "ae0e77f4ca54b4f72d39a559c73c71c7a6c9d973418edc3b6c33545f0a926940",
+  "take": "fit",
+  "tempo": 1.1466,
+  "cut_silence_seconds": [
+    [
+      0.507,
+      0.552
+    ],
+    [
+      1.308,
+      1.343
+    ]
+  ],
+  "duration_ms": 2332.96,
+  "start_ms": 40,
+  "end_ms": 2270,
+  "pauses_ms": [
+    [
+      370,
+      570
+    ],
+    [
+      1020,
+      1220
+    ]
+  ],
+  "sample_rate": 24000,
+  "channels": 1,
+  "lufs": -18.3,
+  "dBTP": -3.0,
+  "sha256": "9249cebf692ecfa76ece3eb68889b5f89de4fe5b39ffd9f6406d5451fa06695d",
+  "target_ms": 2233,
+  "shot_ms": 3200,
+  "legacy_group": "57",
+  "target_source": "EP008/定声制作/剪辑记录/定声时长需求.csv",
+  "target_clip": {
+    "id": "57",
+    "shot": "SHOT-EP011-024",
+    "name": "悟空",
+    "line": "嗯。今儿也捎了俩糖包。",
+    "when": "画内",
+    "target_ms": "2233",
+    "s": "25",
+    "e": "92",
+    "voice_ms": "2260",
+    "ratio": "1.012"
+  },
+  "active_delta_ms": -3,
+  "selection": "按可见口型时窗校时，已复听及核对原句。"
+}

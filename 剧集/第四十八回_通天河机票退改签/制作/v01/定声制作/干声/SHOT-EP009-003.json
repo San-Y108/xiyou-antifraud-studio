@@ -1,0 +1,52 @@
+{
+  "shot": "SHOT-EP009-003",
+  "key": "009-003",
+  "role": "灵感大王",
+  "original_text": "好！人财两得！",
+  "voice_id": "复试02-11D_灵感大王",
+  "voice_revision": "9170b99452acadc41847abc00eae417ac1659dffb37188661790e739256740d2",
+  "cast_code": "D",
+  "model": "Qwen3-TTS-12Hz-1.7B-Base-4bit-37e955a1de",
+  "reference_sha256": "a8549c4a40236cf1125ed5ad78170791c89a25735fc4379b551df6acaa185c70",
+  "mix": null,
+  "pitch": -2.6,
+  "seed": 347,
+  "spoken": "对白",
+  "source_file": "剧集/第四十八回_通天河机票退改签/制作/v01/定声制作/配音记录/录音/SHOT-EP009-003_1.wav",
+  "source_sha256": "b308a5aef1a70b28ab7a74d97da6f9b2679be3fbafe35dd2cd090b86e9dd62df",
+  "take": "fit1",
+  "tempo": 0.859,
+  "cut_silence_seconds": [],
+  "duration_ms": 2332.96,
+  "start_ms": 50,
+  "end_ms": 2270,
+  "pauses_ms": [
+    [
+      610,
+      1010
+    ]
+  ],
+  "sample_rate": 24000,
+  "channels": 1,
+  "lufs": -18.3,
+  "dBTP": -4.7,
+  "sha256": "aebfc4aed06885ad830581b53bc488ae037102702b1e8573107b56536d1f7a27",
+  "target_ms": 2267,
+  "shot_ms": 2800,
+  "legacy_group": "21",
+  "target_source": "EP008/定声制作/剪辑记录/定声时长需求.csv",
+  "target_clip": {
+    "id": "21",
+    "shot": "SHOT-EP009-003",
+    "name": "灵感大王",
+    "line": "好！人财两得！",
+    "when": "画内",
+    "target_ms": "2267",
+    "s": "1",
+    "e": "69",
+    "voice_ms": "1850",
+    "ratio": "0.816"
+  },
+  "active_delta_ms": -47,
+  "selection": "按可见口型时窗调速，已复听及核对原句。"
+}

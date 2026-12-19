@@ -1,0 +1,85 @@
+<!doctype html><html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>制作分工与验收 · 真假西游记</title><style>
+:root{--ink:#18352f;--teal:#123c37;--rust:#9c3d21;--gold:#eac689;--paper:#f6f2e9;--rule:#dcd4c2;--dim:#66604e}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.6 "PingFang SC","Microsoft YaHei",sans-serif}
+a{color:var(--rust);text-underline-offset:4px}button,input,select{font:inherit;color:inherit;cursor:pointer}button{border:0;border-radius:7px;background:transparent}button:hover{background:#e9e2d3}button:focus-visible,input:focus-visible,select:focus-visible,a:focus-visible{outline:3px solid #bc7b39;outline-offset:2px}h1,h2,h3,p{margin:0}h1,h2,b.serif{font-family:"Songti SC","STSong",serif}header{background:var(--teal);color:white}.wrap{width:min(1152px,93%);margin:auto}
+header .wrap,.links, .head, .tools, .tabs, .jump,.items button{display:flex;align-items:center;gap:16px}header .wrap,.head,.tools,.items button{justify-content:space-between}header .wrap{height:68px}.series{font-size:20px;letter-spacing:2px}.seal{margin-right:10px;background:#ae442d;border:1px solid #d67b5a;box-shadow:inset 0 0 0 2px #9a3822;border-radius:6px;color:white;font:700 19px "Songti SC";padding:4px 6px}.links a{color:#ede8d4;text-decoration:none;font-size:14px}.links a:hover{text-decoration:underline}
+.head{margin:26px 0 18px}h1{font-size:32px;letter-spacing:1px}.sub,small{font-size:13px;color:var(--dim)}.status{display:inline-block;border:1px solid #deceaf;padding:4px 13px;border-radius:99px;color:#794123;background:#fff7e6;font-size:13px;white-space:nowrap}
+.split{display:grid;grid-template-columns:1fr 1.2fr 1.3fr;gap:1px;background:#46726c;border-radius:12px;overflow:hidden}.brief{background:var(--teal);padding:18px 23px;color:#faefdb}.brief b{display:block;color:#f3d59e;font-size:17px}.brief p{font-size:14px;line-height:1.7;margin-top:6px}
+.tools{margin:18px 0 14px;flex-wrap:wrap;gap:10px}.tabs{gap:3px}.tabs button{font-size:16px;padding:7px 12px;font-weight:600}.tabs button[aria-pressed=true],.items button[aria-current=true]{color:white;background:var(--teal)}.tabs span{font:16px Georgia;padding-left:6px}input,select{border:1px solid #d5c8b6;border-radius:7px;background:#fffdf7;padding:8px 10px;font-size:14px}input{cursor:text;width:225px}.filters{display:flex;gap:8px;flex-wrap:wrap}
+section.grid{display:grid;grid-template-columns:minmax(250px,31%) minmax(0,1fr);gap:20px;align-items:start;margin-bottom:18px}aside{min-width:0}.items{max-height:min(70vh,760px);overflow:auto;margin-top:7px;padding-right:4px}
+.items button{text-align:left;width:100%;padding:9px 11px;margin-bottom:3px;gap:7px;line-height:1.45}.items button i{font:15px Georgia;color:var(--rust);width:24px;flex:none}.items button b{flex:auto;font-size:14px}.items button small{font-size:12px}.items button[aria-current=true] small,.items button[aria-current=true] i{color:var(--gold)}
+.items .wide i{width:59px;font:12px/1.5 ui-monospace,monospace}.items .wide small{flex:none}.items .wide b{font-size:13px;font-weight:500}
+article{min-width:0;padding:22px 28px;background:#fffdf9;border:1px solid var(--rule);border-radius:12px;overflow-wrap:anywhere}article h2{font-size:26px;margin:2px 0 10px;letter-spacing:.5px}.eyebrow{color:var(--rust);font-size:12px;letter-spacing:1px}.rule{padding:13px 16px;background:#f2e8d5;border-left:3px solid #b6763a;line-height:1.7;border-radius:0 6px 6px 0;margin:13px 0}.rule strong{color:#783b21;font-size:13px;display:block;margin-bottom:3px}.field{display:grid;grid-template-columns:105px 1fr;gap:12px;padding:9px 1px;border-bottom:1px solid #e9e0ce;font-size:14px;white-space:pre-line}.field>strong{color:#6b5442;font-weight:500}.jump{gap:7px;flex-wrap:wrap;margin:13px 0 0}.jump button,.jump a{font-size:13px;color:var(--rust);padding:4px 10px;border:1px solid #e1ccb3;border-radius:6px;text-decoration:none}.bottom{border-top:1px solid var(--rule);display:flex;flex-wrap:wrap;gap:12px;padding:16px 0 35px;font-size:13px}.bottom span{margin-left:auto;color:var(--dim)}
+@media(max-width:820px){.head{margin:15px 0}.split{grid-template-columns:1fr}.brief{display:flex;align-items:flex-start;gap:10px;padding:10px 12px}.brief b{font-size:14px;min-width:74px}.brief p{font-size:13px;margin:0}.links{gap:10px}.links a{font-size:12px}.links a:first-child{display:none}header .wrap{height:54px}.series{font-size:16px}.head h1{font-size:24px}.head .sub{display:none}.head{gap:5px}.head .status{padding:3px 8px;font-size:12px}.tools{margin:13px 0}.tabs button{font-size:14px}.filters{width:100%;flex-wrap:nowrap}input{width:100%;min-width:0}select{max-width:46%}section.grid{grid-template-columns:minmax(0,1fr);gap:12px}.items{display:flex;gap:4px;overflow:auto;padding-bottom:3px;margin:4px 0 0;max-height:none}.items button{display:flex;flex:none;width:auto;max-width:200px;border:1px solid var(--rule);padding:8px}.items button small{display:none}.items button i{width:auto}.items .wide{display:grid;gap:3px}.items .wide i{width:auto}.items .wide b{max-width:158px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}article{padding:16px 14px}article h2{font-size:22px}.field{grid-template-columns:75px 1fr;gap:6px}.bottom span{margin:0}}
+</style></head><body>
+<header><div class="wrap"><b class="series serif"><span class="seal">制</span>真假西游记</b><div class="links"><a href="xiyou-postproduction/制片管理/五集并行准备/五集准备.md">准备记录</a><a href="真假西游记_人物档案.html">人物档案</a><a href="真假西游记_四人试声.html">四人试声 ↗</a></div></div></header>
+<main class="wrap"><div class="head"><div><h1>制作分工与验收</h1><p class="sub">按模块查责任人，按镜号查动作、对白与返修依据。</p></div><span class="status">讨论稿 · 只读</span></div>
+<div class="split">
+<div class="brief"><b>即梦 CLI</b><p>生成连续表演。走位、眼神、手指动作、说话口型和环境光影都在原片里完成。</p></div>
+<div class="brief"><b>Codex</b><p>核对参考图与预算，选片剪辑、统一声线、叠加文字、对口型、做包装，验收导出片。</p></div>
+<div class="brief"><b>返修判断</b><p>先查现有素材。错字、杂音或时间差在本地修。缺关键表演再评估同镜补拍。改戏交回 Gemini。</p></div>
+</div>
+<div class="tools"><div class="tabs"><button id="mods">模块分工 <span>13</span></button><button id="shots">逐镜查询 <span>118</span></button></div><div class="filters"><select id="filter" aria-label="按剧集或执行方筛选"></select><input type="search" id="search" placeholder="搜口型、字幕、补拍…" aria-label="搜索模块或镜头"></div></div>
+<section class="grid"><aside><small id="total"></small><div class="items" id="items"></div></aside><article aria-live="polite" id="detail"></article></section>
+<div class="bottom"><a href="xiyou-postproduction/08_Codex与即梦职责及验收.md">完整分工讨论稿</a><a href="xiyou-postproduction/模板/模块交接验收表.csv">模块交接验收表</a><a href="xiyou-postproduction/制片管理/五集并行准备/逐镜分工.csv">逐镜分工表</a><span>原镜号按定稿顺序排列。预排不代表通过验收。</span></div></main>
+<script>
+const D=/*PRODUCTION*/{},mods=D.table.filter(t=>t.行别==='模板'),examples=D.table.filter(t=>t.行别==='示例'),$=s=>document.querySelector(s)
+const E=s=>String(s??'').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;')
+const field=(k,v)=>v?'<div class="field"><strong>'+E(k)+'</strong><div>'+E(v)+'</div></div>':''
+const lead=(k,n)=>'<div class="eyebrow">'+E(k).replace(/SHOT-EP[0-9]+-[0-9]+/g,m=>'<span style="white-space:nowrap">'+m+'</span>')+'</div><h2>'+E(n)+'</h2>'
+const rule=(k,v)=>'<div class="rule"><strong>'+E(k)+'</strong>'+E(v)+'</div>'
+const tag=(id,label)=>'<button data-goto="'+E(id)+'">'+E(label)+'</button>'
+const link=(f,label)=>'<a href="'+E(f)+'" target="_blank" rel="noopener">'+E(label)+' ↗</a>'
+const head=(row)=>D.eps.find(e=>e.集号===row.集号)
+const id=x=>x.原镜号||x.模块编号
+const jumps={'03':['SHOT-EP012-015'],'04':['SHOT-EP009-004'],'05':['SHOT-EP005-007','SHOT-EP012-022'],'06':['SHOT-EP005-008','SHOT-EP012-001'],'09':['SHOT-EP005-007'],'11':['SHOT-EP008-013','SHOT-EP011-012']}
+const shotLabel=s=>head(D.shots.find(x=>x.原镜号===s)).名称.split(' · ')[0]+' '+s.slice(-3)
+const isJimeng=n=>['05','06','12'].includes(n)
+let shot=false,chosen='',list=[]
+function detail(x){
+ if(!x){$('#detail').innerHTML=lead('没有匹配项','换个关键词试试')+tag('06','返回口型同步');return}
+ if(!shot){
+  const n=x.模块编号
+  const twins=[...new Set([...(jumps[n]||[]),...examples.filter(a=>a.模块编号===n).map(a=>a.原镜号)])]
+  $('#detail').innerHTML=lead('模块 '+n+'　/　'+x.主责,x.模块)+field('执行',x.执行)+field('输入',x.输入)+field('交付',x.输出)+rule('项目验收标准',x.项目规则与阈值)+field('用户要求',x.用户硬约束)+field('复核方法',x.验收办法)+field('可调建议',x.建议值可调)+field('出现问题',x.失败交回)+field('先做什么',x.下一步)+field('复验范围',x.复验范围)+field('费用',x.计费方式)+'<div class="jump">'+twins.map(s=>tag(s,shotLabel(s))).join('')+'</div>'
+  return
+ }
+ const sid=x.原镜号,e=head(x),v=D.lines.filter(z=>z.镜号===sid),m=examples.filter(t=>t.原镜号===sid),special=D.flags.includes(sid)
+ const timings='第 '+x.播放序+' 镜　·　'+x.入帧含+' 至 '+x.出帧不含+' 帧（不含末帧）　·　'+((+x.出帧不含-x.入帧含)/30).toFixed(1)+' 秒'
+ const notes=sid==='SHOT-EP005-007'?m.map(a=>a.预排入帧含+'–'+a.预排出帧不含+'　'+a.段或句号).join('\n')+'\n确认键始终未按。本镜不加对白字幕。':m.map(a=>a.段或句号+'　'+(a.段或句号==='免提画外'?'只对字幕和实读边界，听者不代说。':a['项目规则与阈值'])).join('\n')
+ const funds=x.首拍估算积分?'首拍估算 '+x.首拍估算积分+' 分。本集封顶 '+e.本批封顶+' 分，已含补拍预留 '+e.含补拍预留+' 分。待内容确认后再核价。':'已有素材，本轮未授权新增付费。'
+ const voice=v.map(a=>a.角色+' · '+a.发声位置+' · '+a.声线ID+'\n“'+a.原句+'”').join('\n')
+ $('#detail').innerHTML=lead(e.名称+'　/　'+x.前期版+'　/　'+sid,x.镜名)+'<p class="sub">'+E(timings)+'</p>'+rule(special?'原定动作 · 本地合成须单独复验':'原定动作',D.details[sid])+field('即梦 CLI',x.即梦CLI)+field('Codex',x.Codex)+field('首帧与连戏',x.首帧及连戏注意)+field('原句与声线',voice)+field('后期字层',x.后期界面或字层)+field(sid==='SHOT-EP005-007'?'预排帧序':'重点复核',notes)+field('积分',funds)+'<div class="jump">'+tag('05','动作验收')+(v.length?tag('06','口型验收'):'')+(x.后期界面或字层?tag('09','检查字层'):'')+link(x.工作单,'工作单')+(x.已验净片路径?link(x.已验净片路径,'净片'):'')+'</div>'
+}
+function select(n,scroll=false){
+ const r=list.find(x=>id(x)===n)||list[0];chosen=r?id(r):''
+ document.querySelectorAll('.items button').forEach(el=>el.setAttribute('aria-current',el.dataset.key===chosen))
+ if(r)history.replaceState(null,'','#'+chosen)
+ detail(r)
+ if(scroll&&r){let b=$('.items button[aria-current=true]'),a=$('#items');a.scrollLeft=Math.max(0,b.offsetLeft-a.offsetLeft-4);a.scrollTop=Math.max(0,b.offsetTop-a.offsetTop-120)}
+}
+function filter(n,scroll=false){
+ let f=$('#filter').value,q=$('#search').value.trim().toLowerCase().replace(/^(?:shot-)?ep(\d{3})[ \u3000]+(\d{3})$/,'ep$1-$2')
+ list=(shot?D.shots:mods).filter(x=>{
+  if(shot?f==='复验'?!D.flags.includes(id(x)):f&&x.集号!==f:f==='即梦'&&!isJimeng(id(x))||f==='本地'&&isJimeng(id(x)))return false
+  let names=shot?[head(x).名称,D.details[id(x)],...D.lines.filter(a=>a.镜号===id(x)).map(a=>a.角色+a.原句)]:[]
+  return !q||[...Object.values(x),...names].join(' ').toLowerCase().includes(q)
+ })
+ $('#total').textContent=(shot?'定稿顺序　':'制作流程　')+list.length+' / '+(shot?D.shots:mods).length
+ $('#items').innerHTML=list.map(x=>'<button class="'+(shot?'wide':'')+'" data-key="'+id(x)+'"><i>'+E(shot?id(x).slice(7):id(x))+'</i><b>'+E(shot?x.镜名:x.模块)+'</b><small>'+E(shot?(D.flags.includes(id(x))?'复验':x.首拍估算积分?'待核价':'复用'):isJimeng(id(x))?'即梦协作':id(x)==='01'?'前期交接':'Codex')+'</small></button>').join('')
+ select(n,scroll)
+}
+function init(n){
+ shot=n.startsWith('SHOT-');$('#mods').setAttribute('aria-pressed',!shot);$('#shots').setAttribute('aria-pressed',shot)
+ $('#search').value='';$('#search').placeholder=shot?'搜镜号、台词、角色…':'搜口型、字幕、补拍…'
+ const opts=shot?[['','五集全部'],...D.eps.map(e=>[e.集号,e.名称]),['复验','本地合成 · 复验']]:[['','全部模块'],['即梦','即梦参与'],['本地','其余模块']]
+ $('#filter').replaceChildren(...opts.map(([v,t])=>new Option(t,v)));filter(n,true)
+}
+$('#items').onclick=e=>{const b=e.target.closest('button');if(b)select(b.dataset.key)}
+$('#detail').onclick=e=>{let n=e.target.dataset.goto;if(n){init(n);if(innerWidth<=820)$('#items').scrollIntoView({block:'start'})}}
+$('#mods').onclick=()=>init('06');$('#shots').onclick=()=>init('SHOT-EP005-007')
+$('#search').oninput=$('#filter').onchange=()=>filter(chosen,true)
+init(location.hash.slice(1)||'06')
+</script></body></html>

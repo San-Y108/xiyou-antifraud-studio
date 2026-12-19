@@ -1,0 +1,493 @@
+{
+  "SHOT-EP008-001": {
+    "key": "008-001",
+    "shot": "SHOT-EP008-001",
+    "role": "八戒",
+    "voice_id": "复试02-01D_八戒",
+    "original_text": "猴哥让让，头功归俺！",
+    "wav": "干声/SHOT-EP008-001.wav",
+    "json": "干声/SHOT-EP008-001.json",
+    "asr": "配音记录/口述定位/SHOT-EP008-001.json",
+    "voice_check": "配音记录/声纹比对/SHOT-EP008-001.json",
+    "sha256": "6705d1524f0ba157184ef8ed8f25e613475d0f0712d630b9fa8abbf4a47bb033",
+    "driver": "干声/SHOT-EP008-001.wav",
+    "driver_sha256": "6705d1524f0ba157184ef8ed8f25e613475d0f0712d630b9fa8abbf4a47bb033",
+    "start_ms": 60,
+    "end_ms": 2180,
+    "pauses_ms": [
+      [
+        870,
+        1040
+      ]
+    ],
+    "duration_ms": 2253.0,
+    "reason": "按可见口型时窗调速，已复听及核对原句。"
+  },
+  "SHOT-EP008-002": {
+    "key": "008-002",
+    "shot": "SHOT-EP008-002",
+    "role": "天兵",
+    "voice_id": "复试02-08E_天兵",
+    "original_text": "猪悟能！收款码涉诈，上天庭受审！",
+    "wav": "干声/SHOT-EP008-002.wav",
+    "json": "干声/SHOT-EP008-002.json",
+    "asr": "配音记录/口述定位/SHOT-EP008-002.json",
+    "voice_check": "配音记录/声纹比对/SHOT-EP008-002.json",
+    "sha256": "d359d16b74112c7a0c24d3b6be67a0e10c73f353dc14cd96f5ffb88e84975eba",
+    "driver": "干声/SHOT-EP008-002.wav",
+    "driver_sha256": "d359d16b74112c7a0c24d3b6be67a0e10c73f353dc14cd96f5ffb88e84975eba",
+    "start_ms": 40,
+    "end_ms": 3370,
+    "pauses_ms": [
+      [
+        300,
+        480
+      ],
+      [
+        920,
+        1110
+      ],
+      [
+        2110,
+        2310
+      ]
+    ],
+    "duration_ms": 3433.0,
+    "reason": "按可见口型时窗调速，已复听及核对原句。"
+  },
+  "SHOT-EP008-003": {
+    "key": "008-003",
+    "shot": "SHOT-EP008-003",
+    "role": "八戒",
+    "voice_id": "复试02-01D_八戒",
+    "original_text": "冤枉！俺啥也没干！",
+    "wav": "干声/SHOT-EP008-003.wav",
+    "json": "干声/SHOT-EP008-003.json",
+    "asr": "配音记录/口述定位/SHOT-EP008-003.json",
+    "voice_check": "配音记录/声纹比对/SHOT-EP008-003.json",
+    "sha256": "dae1a313cbbb82e84819937b3e2b0e05826640c78777be89a671f787871b1b78",
+    "driver": "干声/SHOT-EP008-003.wav",
+    "driver_sha256": "dae1a313cbbb82e84819937b3e2b0e05826640c78777be89a671f787871b1b78",
+    "start_ms": 40,
+    "end_ms": 1510,
+    "pauses_ms": [],
+    "duration_ms": 1583.0,
+    "reason": "按可见口型时窗调速，已复听及核对原句。"
+  },
+  "SHOT-EP008-006": {
+    "key": "008-006",
+    "shot": "SHOT-EP008-006",
+    "role": "悟空",
+    "voice_id": "选角01-02B",
+    "original_text": "金蝉脱壳！师父被掳，你先说清，俺去拿妖救人！",
+    "wav": "配音记录/采用版/SHOT-EP008-006.wav",
+    "json": "配音记录/采用版/SHOT-EP008-006.json",
+    "asr": "配音记录/采用版/口述定位/SHOT-EP008-006.json",
+    "voice_check": "配音记录/声纹比对/SHOT-EP008-006_balanced.json",
+    "sha256": "e8bf86f66ab82e6feab050d54759ee364d53a309cd824b44fcc4064c6c68940c",
+    "driver": "干声/SHOT-EP008-006.wav",
+    "driver_sha256": "82fe955102de2ba6bf381bca6f21ac92a58335bd61f04b0465c588114a2cca2c",
+    "start_ms": 30,
+    "end_ms": 4580,
+    "pauses_ms": [
+      [
+        1410,
+        1650
+      ],
+      [
+        2530,
+        2770
+      ],
+      [
+        3370,
+        3620
+      ]
+    ],
+    "duration_ms": 4653.0,
+    "reason": "悟空 B 按驱动声校准三处停顿并与高才声线比对。"
+  },
+  "SHOT-EP008-007": {
+    "key": "008-007",
+    "shot": "SHOT-EP008-007",
+    "role": "王老者",
+    "voice_id": "复试02-07D_王老者",
+    "original_text": "妖道用“猪悟能”的码骗俺五千灵石，符一吹就变枯叶！",
+    "wav": "干声/SHOT-EP008-007.wav",
+    "json": "干声/SHOT-EP008-007.json",
+    "asr": "配音记录/口述定位/SHOT-EP008-007.json",
+    "voice_check": "配音记录/声纹比对/SHOT-EP008-007.json",
+    "sha256": "318c532052a37768d9bb31329bc5baa3955835ee2c9fd9d03a81fd0010d72765",
+    "driver": "干声/SHOT-EP008-007.wav",
+    "driver_sha256": "318c532052a37768d9bb31329bc5baa3955835ee2c9fd9d03a81fd0010d72765",
+    "start_ms": 40,
+    "end_ms": 4970,
+    "pauses_ms": [
+      [
+        3230,
+        3340
+      ]
+    ],
+    "duration_ms": 5043.0,
+    "reason": "清除首段孤立脉冲及空白，保留首字。"
+  },
+  "SHOT-EP008-008": {
+    "key": "008-008",
+    "shot": "SHOT-EP008-008",
+    "role": "八戒",
+    "voice_id": "复试02-01D_八戒",
+    "original_text": "高老庄高才借的码，俺没卖符！",
+    "wav": "干声/SHOT-EP008-008.wav",
+    "json": "干声/SHOT-EP008-008.json",
+    "asr": "配音记录/口述定位/SHOT-EP008-008.json",
+    "voice_check": "配音记录/声纹比对/SHOT-EP008-008.json",
+    "sha256": "08fdb6926f5bcb80e72ac003daac23dc4920e056f97488f6133c6819cbe6c444",
+    "driver": "干声/SHOT-EP008-008.wav",
+    "driver_sha256": "08fdb6926f5bcb80e72ac003daac23dc4920e056f97488f6133c6819cbe6c444",
+    "start_ms": 40,
+    "end_ms": 2800,
+    "pauses_ms": [
+      [
+        1700,
+        1830
+      ]
+    ],
+    "duration_ms": 2863.0,
+    "reason": "按可见口型时窗调速，已复听及核对原句。"
+  },
+  "SHOT-EP008-009": {
+    "key": "008-009",
+    "shot": "SHOT-EP008-009",
+    "role": "司律天官",
+    "voice_id": "复试02-09D_司律天官",
+    "original_text": "验通联记录，溯灵石流向！",
+    "wav": "干声/SHOT-EP008-009.wav",
+    "json": "干声/SHOT-EP008-009.json",
+    "asr": "配音记录/口述定位/SHOT-EP008-009.json",
+    "voice_check": "配音记录/声纹比对/SHOT-EP008-009.json",
+    "sha256": "c41a8876221c831c42df70d18e1e6411d265b165815410eeceada8a419b5b46e",
+    "driver": "干声/SHOT-EP008-009.wav",
+    "driver_sha256": "c41a8876221c831c42df70d18e1e6411d265b165815410eeceada8a419b5b46e",
+    "start_ms": 30,
+    "end_ms": 2420,
+    "pauses_ms": [
+      [
+        1020,
+        1290
+      ]
+    ],
+    "duration_ms": 2502.96,
+    "reason": "按可见口型时窗调速，已复听及核对原句。"
+  },
+  "SHOT-EP008-010": {
+    "key": "008-010",
+    "shot": "SHOT-EP008-010",
+    "role": "高才",
+    "voice_id": "复试02-05D_高才",
+    "original_text": "姑爷，小姐还念您呢！借码收笔款，白留五十灵石！",
+    "wav": "干声/SHOT-EP008-010.wav",
+    "json": "干声/SHOT-EP008-010.json",
+    "asr": "配音记录/口述定位/SHOT-EP008-010.json",
+    "voice_check": "配音记录/声纹比对/SHOT-EP008-010.json",
+    "sha256": "a4444a78e6201a596fe4234ecc871011815708be81dd8c910da37111185d91ee",
+    "driver": "干声/SHOT-EP008-010.wav",
+    "driver_sha256": "a4444a78e6201a596fe4234ecc871011815708be81dd8c910da37111185d91ee",
+    "start_ms": 40,
+    "end_ms": 4550,
+    "pauses_ms": [
+      [
+        490,
+        600
+      ],
+      [
+        1800,
+        2090
+      ],
+      [
+        3260,
+        3380
+      ]
+    ],
+    "duration_ms": 4613.0,
+    "reason": "按可见口型时窗调速，已复听及核对原句。"
+  },
+  "SHOT-EP008-011_01": {
+    "key": "008-011_01",
+    "shot": "SHOT-EP008-011",
+    "role": "八戒",
+    "voice_id": "复试02-01D_八戒",
+    "original_text": "媳妇念俺？……可借码不犯天条吧？",
+    "wav": "干声/SHOT-EP008-011_01.wav",
+    "json": "干声/SHOT-EP008-011_01.json",
+    "asr": "配音记录/口述定位/SHOT-EP008-011_01.json",
+    "voice_check": "配音记录/声纹比对/SHOT-EP008-011_01.json",
+    "sha256": "d6847bad955bcfb4be0c3b1e4858ffdfa6cf8e38e22fb730ad0b1f3dd721a56c",
+    "driver": "干声/SHOT-EP008-011_01.wav",
+    "driver_sha256": "d6847bad955bcfb4be0c3b1e4858ffdfa6cf8e38e22fb730ad0b1f3dd721a56c",
+    "start_ms": 40,
+    "end_ms": 3190,
+    "pauses_ms": [
+      [
+        1020,
+        1160
+      ]
+    ],
+    "duration_ms": 3253.0,
+    "reason": "按可见口型时窗调速，已复听及核对原句。"
+  },
+  "SHOT-EP008-011_02": {
+    "key": "008-011_02",
+    "shot": "SHOT-EP008-011",
+    "role": "高才",
+    "voice_id": "复试02-05D_高才",
+    "original_text": "熟人还能坑您？您又没骗人！",
+    "wav": "干声/SHOT-EP008-011_02.wav",
+    "json": "干声/SHOT-EP008-011_02.json",
+    "asr": "配音记录/口述定位/SHOT-EP008-011_02.json",
+    "voice_check": "配音记录/声纹比对/SHOT-EP008-011_02.json",
+    "sha256": "9b184bc41ed0c32ca43efa0c38164c6a170e415570262bf225efe6027b58bbd4",
+    "driver": "干声/SHOT-EP008-011_02.wav",
+    "driver_sha256": "9b184bc41ed0c32ca43efa0c38164c6a170e415570262bf225efe6027b58bbd4",
+    "start_ms": 40,
+    "end_ms": 2110,
+    "pauses_ms": [],
+    "duration_ms": 2193.0,
+    "reason": "按可见口型时窗调速，已复听及核对原句。"
+  },
+  "SHOT-EP008-012": {
+    "key": "008-012",
+    "shot": "SHOT-EP008-012",
+    "role": "王老者",
+    "voice_id": "复试02-07D_王老者",
+    "original_text": "昨晚借宿的猪长老，靠谱！",
+    "wav": "干声/SHOT-EP008-012.wav",
+    "json": "干声/SHOT-EP008-012.json",
+    "asr": "配音记录/口述定位/SHOT-EP008-012.json",
+    "voice_check": "配音记录/声纹比对/SHOT-EP008-012.json",
+    "sha256": "8ff6ac2bdead43e2e5606503265f3b6b3d9ac963df7c8c1915ee30fa0af947ad",
+    "driver": "干声/SHOT-EP008-012.wav",
+    "driver_sha256": "8ff6ac2bdead43e2e5606503265f3b6b3d9ac963df7c8c1915ee30fa0af947ad",
+    "start_ms": 40,
+    "end_ms": 3110,
+    "pauses_ms": [
+      [
+        260,
+        370
+      ],
+      [
+        2030,
+        2210
+      ]
+    ],
+    "duration_ms": 3183.0,
+    "reason": "按可见口型时窗调速，已复听及核对原句。"
+  },
+  "SHOT-EP008-013": {
+    "key": "008-013",
+    "shot": "SHOT-EP008-013",
+    "role": "高才",
+    "voice_id": "复试02-05D_高才",
+    "original_text": "扫东家码转四千九百五，剩五十归您！",
+    "wav": "干声/SHOT-EP008-013.wav",
+    "json": "干声/SHOT-EP008-013.json",
+    "asr": "配音记录/口述定位/SHOT-EP008-013.json",
+    "voice_check": "配音记录/声纹比对/SHOT-EP008-013.json",
+    "sha256": "ccd942182691c0a309e1f828ca264d95a8cf3e367af63f3250b04475ca269294",
+    "driver": "干声/SHOT-EP008-013.wav",
+    "driver_sha256": "ccd942182691c0a309e1f828ca264d95a8cf3e367af63f3250b04475ca269294",
+    "start_ms": 40,
+    "end_ms": 3660,
+    "pauses_ms": [
+      [
+        1160,
+        1260
+      ]
+    ],
+    "duration_ms": 3723.0,
+    "reason": "按可见口型时窗调速，已复听及核对原句。"
+  },
+  "SHOT-EP008-016": {
+    "key": "008-016",
+    "shot": "SHOT-EP008-016",
+    "role": "虎先锋",
+    "voice_id": "复试02-06E_虎先锋",
+    "original_text": "货款限额，拉熟人借码过账，一单两百灵石！",
+    "wav": "干声/SHOT-EP008-016.wav",
+    "json": "干声/SHOT-EP008-016.json",
+    "asr": "配音记录/口述定位/SHOT-EP008-016.json",
+    "voice_check": "配音记录/声纹比对/SHOT-EP008-016.json",
+    "sha256": "f9f63f0c13444a142e1f201e58149150e3c1926a42371d5a1283faa5dbbbb7d7",
+    "driver": "干声/SHOT-EP008-016.wav",
+    "driver_sha256": "f9f63f0c13444a142e1f201e58149150e3c1926a42371d5a1283faa5dbbbb7d7",
+    "start_ms": 40,
+    "end_ms": 3600,
+    "pauses_ms": [],
+    "duration_ms": 3673.0,
+    "reason": "按可见口型时窗调速，已复听及核对原句。"
+  },
+  "SHOT-EP008-017": {
+    "key": "008-017",
+    "shot": "SHOT-EP008-017",
+    "role": "高才",
+    "voice_id": "复试02-05D_高才",
+    "original_text": "俺贪牵线钱拉了好些熟人，哪知是虎妖洗钱！",
+    "wav": "干声/SHOT-EP008-017.wav",
+    "json": "干声/SHOT-EP008-017.json",
+    "asr": "配音记录/口述定位/SHOT-EP008-017.json",
+    "voice_check": "配音记录/声纹比对/SHOT-EP008-017.json",
+    "sha256": "1924e1c8393a1337ece42dbf992547a4177a42860f28058c492d58804268c88d",
+    "driver": "干声/SHOT-EP008-017.wav",
+    "driver_sha256": "1924e1c8393a1337ece42dbf992547a4177a42860f28058c492d58804268c88d",
+    "start_ms": 40,
+    "end_ms": 3320,
+    "pauses_ms": [],
+    "duration_ms": 3383.0,
+    "reason": "剪辑回传镜内7–103帧，按3300ms重校，实际3280ms。"
+  },
+  "SHOT-EP008-019": {
+    "key": "008-019",
+    "shot": "SHOT-EP008-019",
+    "role": "悟空",
+    "voice_id": "选角01-02B",
+    "original_text": "他躲山脚数黑钱撞上俺！明着剥皮脱壳，暗里借码洗钱！",
+    "wav": "干声/SHOT-EP008-019.wav",
+    "json": "干声/SHOT-EP008-019.json",
+    "asr": "配音记录/口述定位/SHOT-EP008-019.json",
+    "voice_check": "配音记录/声纹比对/SHOT-EP008-019.json",
+    "sha256": "00beeb108f706fde0644d001868bd5f78bb40eb325bdc5b6b2bd53d3358a2f38",
+    "driver": "干声/SHOT-EP008-019.wav",
+    "driver_sha256": "00beeb108f706fde0644d001868bd5f78bb40eb325bdc5b6b2bd53d3358a2f38",
+    "start_ms": 30,
+    "end_ms": 4620,
+    "pauses_ms": [
+      [
+        740,
+        870
+      ],
+      [
+        1450,
+        1570
+      ],
+      [
+        2110,
+        2250
+      ],
+      [
+        3260,
+        3400
+      ]
+    ],
+    "duration_ms": 4693.0,
+    "reason": "重录，数黑钱逐字可辨。"
+  },
+  "SHOT-EP008-020": {
+    "key": "008-020",
+    "shot": "SHOT-EP008-020",
+    "role": "八戒",
+    "voice_id": "复试02-01D_八戒",
+    "original_text": "真凶抓了，俺没事了吧？",
+    "wav": "干声/SHOT-EP008-020.wav",
+    "json": "干声/SHOT-EP008-020.json",
+    "asr": "配音记录/口述定位/SHOT-EP008-020.json",
+    "voice_check": "配音记录/声纹比对/SHOT-EP008-020.json",
+    "sha256": "fb8d3426933c99e021b0ccfddd0ac2f900f86b57cd03f0ef6f17b546a621ee87",
+    "driver": "干声/SHOT-EP008-020.wav",
+    "driver_sha256": "fb8d3426933c99e021b0ccfddd0ac2f900f86b57cd03f0ef6f17b546a621ee87",
+    "start_ms": 40,
+    "end_ms": 1870,
+    "pauses_ms": [],
+    "duration_ms": 1943.0,
+    "reason": "按可见口型时窗调速，已复听及核对原句。"
+  },
+  "SHOT-EP008-021": {
+    "key": "008-021",
+    "shot": "SHOT-EP008-021",
+    "role": "司律天官",
+    "voice_id": "复试02-09D_司律天官",
+    "original_text": "慢着！没亲手骗人，借码过账照样违法！",
+    "wav": "干声/SHOT-EP008-021.wav",
+    "json": "干声/SHOT-EP008-021.json",
+    "asr": "配音记录/口述定位/SHOT-EP008-021.json",
+    "voice_check": "配音记录/声纹比对/SHOT-EP008-021.json",
+    "sha256": "64d3068fe61b05c36974523f60d3596621d74f67f06bd9381da7d56e2f140452",
+    "driver": "干声/SHOT-EP008-021.wav",
+    "driver_sha256": "64d3068fe61b05c36974523f60d3596621d74f67f06bd9381da7d56e2f140452",
+    "start_ms": 40,
+    "end_ms": 3730,
+    "pauses_ms": [
+      [
+        430,
+        650
+      ],
+      [
+        1720,
+        1940
+      ],
+      [
+        2740,
+        2930
+      ]
+    ],
+    "duration_ms": 3803.0,
+    "reason": "按可见口型时窗调速，已复听及核对原句。"
+  },
+  "SHOT-EP008-022": {
+    "key": "008-022",
+    "shot": "SHOT-EP008-022",
+    "role": "司律天官",
+    "voice_id": "复试02-09D_司律天官",
+    "original_text": "轻则罚款拘留、账户惩戒，情节严重涉嫌帮信罪！",
+    "wav": "干声/SHOT-EP008-022.wav",
+    "json": "干声/SHOT-EP008-022.json",
+    "asr": "配音记录/口述定位/SHOT-EP008-022.json",
+    "voice_check": "配音记录/声纹比对/SHOT-EP008-022.json",
+    "sha256": "37a3d0eb894db2038dfc6ee2cb470dfee9f003dfd33fbd4423c1198414c546cb",
+    "driver": "干声/SHOT-EP008-022.wav",
+    "driver_sha256": "37a3d0eb894db2038dfc6ee2cb470dfee9f003dfd33fbd4423c1198414c546cb",
+    "start_ms": 40,
+    "end_ms": 4260,
+    "pauses_ms": [
+      [
+        1350,
+        1500
+      ],
+      [
+        2250,
+        2390
+      ],
+      [
+        3170,
+        3310
+      ]
+    ],
+    "duration_ms": 4333.0,
+    "reason": "按可见口型时窗调速，已复听及核对原句。"
+  },
+  "SHOT-EP008-023": {
+    "key": "008-023",
+    "shot": "SHOT-EP008-023",
+    "role": "八戒",
+    "voice_id": "复试02-01D_八戒",
+    "original_text": "俺全交、配合查！再熟也不借码了！",
+    "wav": "干声/SHOT-EP008-023.wav",
+    "json": "干声/SHOT-EP008-023.json",
+    "asr": "配音记录/口述定位/SHOT-EP008-023.json",
+    "voice_check": "配音记录/声纹比对/SHOT-EP008-023.json",
+    "sha256": "7d83f333dc8b8d03282d8f2f6ddd8040e3e621e7759487997540a7c5ad1bb4de",
+    "driver": "干声/SHOT-EP008-023.wav",
+    "driver_sha256": "7d83f333dc8b8d03282d8f2f6ddd8040e3e621e7759487997540a7c5ad1bb4de",
+    "start_ms": 40,
+    "end_ms": 3490,
+    "pauses_ms": [
+      [
+        930,
+        1060
+      ],
+      [
+        1840,
+        1980
+      ]
+    ],
+    "duration_ms": 3553.0,
+    "reason": "按可见口型时窗调速，已复听及核对原句。"
+  }
+}

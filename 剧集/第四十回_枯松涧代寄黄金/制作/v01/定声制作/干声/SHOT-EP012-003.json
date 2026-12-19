@@ -1,0 +1,59 @@
+{
+  "shot": "SHOT-EP012-003",
+  "key": "012-003",
+  "role": "红孩儿",
+  "original_text": "家里急等足金救命，藏茶盒怕再遇贼！您接单钱秒到，给六百佣金！",
+  "voice_id": "试声04-HHA_红孩儿",
+  "voice_revision": "9170b99452acadc41847abc00eae417ac1659dffb37188661790e739256740d2",
+  "cast_code": "A",
+  "model": "Qwen3-TTS-12Hz-1.7B-Base-4bit-37e955a1de",
+  "reference_sha256": "d1602e3f2d104891bba1be49068edb7e54d12e2b7d3b609374ac033eb7604533",
+  "mix": null,
+  "pitch": -1.4,
+  "seed": 2646,
+  "spoken": "对白",
+  "source_file": "剧集/第四十回_枯松涧代寄黄金/制作/v01/定声制作/配音记录/录音/SHOT-EP012-003_1.wav",
+  "source_sha256": "7f4ceadd682a12201d58814898649608f525b4fdcf6d552c77abff45ab2e6cfb",
+  "take": "1",
+  "tempo": 1.11993,
+  "cut_silence_seconds": [
+    [
+      1.948,
+      2.183
+    ],
+    [
+      3.998,
+      4.362
+    ],
+    [
+      5.838,
+      6.122
+    ]
+  ],
+  "duration_ms": 5783.0,
+  "start_ms": 40,
+  "end_ms": 5710,
+  "pauses_ms": [
+    [
+      1660,
+      1770
+    ],
+    [
+      3280,
+      3410
+    ],
+    [
+      4630,
+      4720
+    ]
+  ],
+  "sample_rate": 24000,
+  "channels": 1,
+  "lufs": -18.3,
+  "dBTP": -2.1,
+  "sha256": "9c378b133db80913a85b122d23d074a522e8d629a584866c34ed5a03a76dcc16",
+  "target_ms": 5670,
+  "shot_ms": 5800,
+  "legacy_group": null,
+  "selection": "按原话复听表演与轻重音、末字收口，已核定声 ID"
+}

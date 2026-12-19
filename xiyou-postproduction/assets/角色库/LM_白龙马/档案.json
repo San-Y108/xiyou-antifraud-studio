@@ -1,0 +1,34 @@
+{
+  "id": "LM",
+  "role": "白龙马",
+  "alias": [],
+  "group": "第四十回",
+  "art": "已审",
+  "look": "按回目选坐骑。第二十回用公堂合板最右白马，第四十回用林口单体。",
+  "direct": "第四十回由沙僧牵引，唐僧在马上。第四十八回检查冰面滑步与救援，原分镜未指定的坐骑版本不自动替换。",
+  "images": [
+    {
+      "path": "剧集/第四十回_枯松涧代寄黄金/制作/v01/道具/01_白龙马.png",
+      "purpose": "林口坐骑单体",
+      "approvedSha256": "9d10b507ca914cbdd095aa74193b29d21d4b913108c7b6ac653bd881b61fc6f1",
+      "sha256": "9d10b507ca914cbdd095aa74193b29d21d4b913108c7b6ac653bd881b61fc6f1"
+    },
+    {
+      "path": "剧集/第二十回_黄风岭帮信罪/制作/v01/角色/公堂与白龙马.png",
+      "purpose": "已审合板，第二十回左四为白龙马，勿混用第四十回林口单体",
+      "approvedSha256": "579906a118cd600147102531383b7a10c10d5d3ba065f36f221e88a1e02b8a42",
+      "sha256": "579906a118cd600147102531383b7a10c10d5d3ba065f36f221e88a1e02b8a42"
+    }
+  ],
+  "appears": [
+    "EP008",
+    "EP009",
+    "EP012"
+  ],
+  "sfx": true,
+  "artRecord": "剧集/第四十回_枯松涧代寄黄金/制作/v01/制片记录/本批批复.json",
+  "voicestatus": "无台词",
+  "lines": [],
+  "samples": [],
+  "roleDir": "xiyou-postproduction/assets/角色库/LM_白龙马"
+}

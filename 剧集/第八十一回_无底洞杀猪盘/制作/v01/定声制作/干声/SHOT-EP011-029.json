@@ -1,0 +1,65 @@
+{
+  "shot": "SHOT-EP011-029",
+  "key": "011-029",
+  "role": "白衣女子",
+  "original_text": "悟能，寺规避嫌我不敢见人，谁给你留饭呀？",
+  "voice_id": "复试02-12E_白衣女子",
+  "voice_revision": "9170b99452acadc41847abc00eae417ac1659dffb37188661790e739256740d2",
+  "cast_code": "E",
+  "model": "Qwen3-TTS-12Hz-1.7B-Base-4bit-37e955a1de",
+  "reference_sha256": "b3db17684a45a03050cfe2af23600221246d8d8b409193272a265bf650b89889",
+  "mix": null,
+  "pitch": 0,
+  "seed": 513,
+  "spoken": "画外对白",
+  "source_file": "剧集/第八十一回_无底洞杀猪盘/制作/v01/定声制作/配音记录/录音/SHOT-EP011-029_0.wav",
+  "source_sha256": "6fafb524bb9cdd88b2e8c613bd4a818864fc90359598c0fbacf689bb9ca40c28",
+  "take": "fit",
+  "tempo": 1.0451,
+  "cut_silence_seconds": [
+    [
+      0.68,
+      0.96
+    ],
+    [
+      2.83,
+      3.11
+    ]
+  ],
+  "duration_ms": 3893.0,
+  "start_ms": 40,
+  "end_ms": 3830,
+  "pauses_ms": [
+    [
+      620,
+      720
+    ],
+    [
+      2370,
+      2480
+    ]
+  ],
+  "sample_rate": 24000,
+  "channels": 1,
+  "lufs": -18.3,
+  "dBTP": -5.0,
+  "sha256": "dafbd0e793430b21b7073fe65913801e4fe06835ec198620335ea8b235ea359d",
+  "target_ms": 3800,
+  "shot_ms": 4600,
+  "legacy_group": "40",
+  "target_source": "EP008/定声制作/剪辑记录/定声时长需求.csv",
+  "target_clip": {
+    "id": "40",
+    "shot": "SHOT-EP011-029",
+    "name": "白衣女子",
+    "line": "悟能，寺规避嫌我不敢见人，谁给你留饭呀？",
+    "when": "画外音",
+    "target_ms": "3800",
+    "s": "2",
+    "e": "116",
+    "voice_ms": "3820",
+    "ratio": "1.005"
+  },
+  "active_delta_ms": -10,
+  "selection": "按可见口型时窗校时，已复听及核对原句。"
+}

@@ -1,0 +1,73 @@
+{
+  "shot": "SHOT-EP011-010",
+  "key": "011-010",
+  "role": "白衣女子",
+  "original_text": "傻悟能，我在灵石阁掌过账，知结算漏洞，先投百枚攒家底！",
+  "voice_id": "复试02-12E_白衣女子",
+  "voice_revision": "9170b99452acadc41847abc00eae417ac1659dffb37188661790e739256740d2",
+  "cast_code": "E",
+  "model": "Qwen3-TTS-12Hz-1.7B-Base-4bit-37e955a1de",
+  "reference_sha256": "b3db17684a45a03050cfe2af23600221246d8d8b409193272a265bf650b89889",
+  "mix": null,
+  "pitch": 0,
+  "seed": 513,
+  "spoken": "画外对白",
+  "source_file": "剧集/第八十一回_无底洞杀猪盘/制作/v01/定声制作/配音记录/录音/SHOT-EP011-010_0.wav",
+  "source_sha256": "c32ddf4c5edd00d3bc529647031d2c8a4aa772b4e79338c1063cadc88fba597c",
+  "take": "fit",
+  "tempo": 0.9885,
+  "cut_silence_seconds": [
+    [
+      0.958,
+      1.153
+    ],
+    [
+      2.728,
+      3.002
+    ],
+    [
+      4.197,
+      4.293
+    ]
+  ],
+  "duration_ms": 5403.0,
+  "start_ms": 40,
+  "end_ms": 5340,
+  "pauses_ms": [
+    [
+      870,
+      1050
+    ],
+    [
+      2450,
+      2670
+    ],
+    [
+      3650,
+      3880
+    ]
+  ],
+  "sample_rate": 24000,
+  "channels": 1,
+  "lufs": -18.3,
+  "dBTP": -3.7,
+  "sha256": "983c3630bbf885de918a2d51be328e60786860651d1f6fab28fdab02f97f6835",
+  "target_ms": 5333,
+  "shot_ms": 5600,
+  "legacy_group": "45",
+  "target_source": "EP008/定声制作/剪辑记录/定声时长需求.csv",
+  "target_clip": {
+    "id": "45",
+    "shot": "SHOT-EP011-010",
+    "name": "白衣女子",
+    "line": "傻悟能，我在灵石阁掌过账，知结算漏洞，先投百枚攒家底！",
+    "when": "画外音",
+    "target_ms": "5333",
+    "s": "4",
+    "e": "164",
+    "voice_ms": "5180",
+    "ratio": "0.971"
+  },
+  "active_delta_ms": -33,
+  "selection": "按可见口型时窗校时，已复听及核对原句。"
+}

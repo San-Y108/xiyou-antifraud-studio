@@ -1,0 +1,52 @@
+{
+  "shot": "SHOT-EP009-004",
+  "key": "009-004",
+  "role": "悟空",
+  "original_text": "白露封河？俺上灵舟台瞧瞧！",
+  "voice_id": "选角01-02B",
+  "voice_revision": "9170b99452acadc41847abc00eae417ac1659dffb37188661790e739256740d2",
+  "cast_code": "B",
+  "model": "Qwen3-TTS-12Hz-1.7B-CustomVoice-4bit-f35faf19b0",
+  "reference_sha256": null,
+  "mix": "Ryan*0.78+Eric*0.22",
+  "pitch": 0.6,
+  "seed": 176,
+  "spoken": "对白",
+  "source_file": "剧集/第四十八回_通天河机票退改签/制作/v01/定声制作/配音记录/录音/SHOT-EP009-004_0.wav",
+  "source_sha256": "e947803d9a2ad37ac66b2df39dd2cf251a0d9b619d7d14551629b900b07bab49",
+  "take": "fit",
+  "tempo": 1.0983,
+  "cut_silence_seconds": [
+    [
+      1.085,
+      1.655
+    ]
+  ],
+  "duration_ms": 2373.0,
+  "start_ms": 40,
+  "end_ms": 2310,
+  "pauses_ms": [],
+  "sample_rate": 24000,
+  "channels": 1,
+  "lufs": -18.3,
+  "dBTP": -1.9,
+  "sha256": "7ee096a839a1774683cdb6b7e56aec3e2603e11e63a936e512bbf189bf01dc5c",
+  "target_ms": 2267,
+  "shot_ms": 3600,
+  "legacy_group": "22",
+  "target_source": "EP008/定声制作/剪辑记录/定声时长需求.csv",
+  "target_clip": {
+    "id": "22",
+    "shot": "SHOT-EP009-004",
+    "name": "悟空",
+    "line": "白露封河？俺上灵舟台瞧瞧！",
+    "when": "画内",
+    "target_ms": "2267",
+    "s": "5",
+    "e": "73",
+    "voice_ms": "2550",
+    "ratio": "1.125"
+  },
+  "active_delta_ms": 3,
+  "selection": "按可见口型时窗调速，已复听及核对原句。"
+}

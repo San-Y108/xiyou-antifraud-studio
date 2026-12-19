@@ -1,0 +1,56 @@
+{
+  "shot": "SHOT-EP009-019",
+  "key": "009-019",
+  "role": "灵感大王",
+  "original_text": "钱骗不到，先吃唐僧！开！",
+  "voice_id": "复试02-11D_灵感大王",
+  "voice_revision": "9170b99452acadc41847abc00eae417ac1659dffb37188661790e739256740d2",
+  "cast_code": "D",
+  "model": "Qwen3-TTS-12Hz-1.7B-Base-4bit-37e955a1de",
+  "reference_sha256": "a8549c4a40236cf1125ed5ad78170791c89a25735fc4379b551df6acaa185c70",
+  "mix": null,
+  "pitch": -2.6,
+  "seed": 54,
+  "spoken": "画外对白",
+  "source_file": "xiyou-postproduction/assets/声线库/复试02/试听/11D_灵感大王_动怒.wav",
+  "source_sha256": "7f5a08e1464cf261b5ca5a85c6a7728f914767374df83ea8d339a6625d80771a",
+  "take": "fit",
+  "tempo": 1.0107,
+  "cut_silence_seconds": [],
+  "duration_ms": 2733.0,
+  "start_ms": 40,
+  "end_ms": 2670,
+  "pauses_ms": [
+    [
+      990,
+      1160
+    ],
+    [
+      2160,
+      2270
+    ]
+  ],
+  "sample_rate": 24000,
+  "channels": 1,
+  "lufs": -18.3,
+  "dBTP": -3.8,
+  "sha256": "2a499dcbb71324e2faf9cb87545f34fff63e3e2b665a7e9797e64b2e76785e7c",
+  "target_ms": 2633,
+  "shot_ms": 3200,
+  "legacy_group": "31",
+  "target_source": "EP008/定声制作/剪辑记录/定声时长需求.csv",
+  "target_clip": {
+    "id": "31",
+    "shot": "SHOT-EP009-019",
+    "name": "灵感大王",
+    "line": "钱骗不到，先吃唐僧！开！",
+    "when": "画外音",
+    "target_ms": "2633",
+    "s": "1",
+    "e": "80",
+    "voice_ms": "2650",
+    "ratio": "1.006"
+  },
+  "active_delta_ms": -3,
+  "selection": "按可见口型时窗调速，已复听及核对原句。"
+}

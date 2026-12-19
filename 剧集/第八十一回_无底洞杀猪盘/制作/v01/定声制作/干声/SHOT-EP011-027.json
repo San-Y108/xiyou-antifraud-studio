@@ -1,0 +1,52 @@
+{
+  "shot": "SHOT-EP011-027",
+  "key": "011-027",
+  "role": "沙僧",
+  "original_text": "留好凭据，咱一块报案。",
+  "voice_id": "复试02-04D_沙僧",
+  "voice_revision": "9170b99452acadc41847abc00eae417ac1659dffb37188661790e739256740d2",
+  "cast_code": "D",
+  "model": "Qwen3-TTS-12Hz-1.7B-Base-4bit-37e955a1de",
+  "reference_sha256": "68387dc01985ca9acc33ae58de568bdb895e45a6ee6d4f07b477911444e66a60",
+  "mix": null,
+  "pitch": -1.55,
+  "seed": 128,
+  "spoken": "对白",
+  "source_file": "xiyou-postproduction/assets/声线库/复试02/试听/04D_沙僧_劝慰.wav",
+  "source_sha256": "d3b9e74cd8c262be3537d3c2f322a25dbbd358a0f938f9f8605dee885a78fa72",
+  "take": "fit",
+  "tempo": 0.8699,
+  "cut_silence_seconds": [],
+  "duration_ms": 2332.96,
+  "start_ms": 70,
+  "end_ms": 2260,
+  "pauses_ms": [
+    [
+      1010,
+      1330
+    ]
+  ],
+  "sample_rate": 24000,
+  "channels": 1,
+  "lufs": -18.3,
+  "dBTP": -2.6,
+  "sha256": "6e7f9cae43b6f85297cba0ccaa508ed274433625b126170470be56f86679a2d5",
+  "target_ms": 2167,
+  "shot_ms": 3600,
+  "legacy_group": "59",
+  "target_source": "EP008/定声制作/剪辑记录/定声时长需求.csv",
+  "target_clip": {
+    "id": "59",
+    "shot": "SHOT-EP011-027",
+    "name": "沙僧",
+    "line": "留好凭据，咱一块报案。",
+    "when": "画内",
+    "target_ms": "2167",
+    "s": "35",
+    "e": "100",
+    "voice_ms": "1930",
+    "ratio": "0.891"
+  },
+  "active_delta_ms": 23,
+  "selection": "按可见口型时窗校时，已复听及核对原句。"
+}

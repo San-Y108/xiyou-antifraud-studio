@@ -1,0 +1,67 @@
+{
+  "shot": "SHOT-EP005-003",
+  "key": "005-003",
+  "role": "假判官",
+  "original_text": "旧籍住址分毫不差！新规严查，误点也算，黑了征信考察立废！",
+  "voice_id": "试声04-JPA_假判官",
+  "voice_revision": "9170b99452acadc41847abc00eae417ac1659dffb37188661790e739256740d2",
+  "cast_code": "A",
+  "model": "Qwen3-TTS-12Hz-1.7B-Base-4bit-37e955a1de",
+  "reference_sha256": "d3da0cd0c62000d763cbe4628407cc6c7681a6bbd190167d08851fb0246dcbb3",
+  "mix": null,
+  "pitch": -0.45,
+  "seed": 2661,
+  "spoken": "对白",
+  "source_file": "剧集/第三回_地府注销校园贷/制作/v01/定声制作/配音记录/录音/SHOT-EP005-003_1.wav",
+  "source_sha256": "e71f4de0f9353eca963c90eb812abec197b7922c84b5c6ecb95c0371dac320e4",
+  "take": "1",
+  "tempo": 1.04762,
+  "cut_silence_seconds": [
+    [
+      1.877,
+      2.152
+    ],
+    [
+      3.337,
+      3.362
+    ],
+    [
+      4.327,
+      4.622
+    ],
+    [
+      5.638,
+      5.692
+    ]
+  ],
+  "duration_ms": 5813.0,
+  "start_ms": 40,
+  "end_ms": 5740,
+  "pauses_ms": [
+    [
+      1740,
+      1870
+    ],
+    [
+      2860,
+      3010
+    ],
+    [
+      3810,
+      3900
+    ],
+    [
+      4770,
+      4890
+    ]
+  ],
+  "sample_rate": 24000,
+  "channels": 1,
+  "lufs": -18.4,
+  "dBTP": -1.8,
+  "sha256": "ada669dc948ebec7d43e9dad60c54a8ebb382ce36fe24197392fcffe0216b88f",
+  "target_ms": 5670,
+  "shot_ms": 5800,
+  "legacy_group": null,
+  "selection": "按原话复听表演与轻重音、末字收口，已核定声 ID"
+}

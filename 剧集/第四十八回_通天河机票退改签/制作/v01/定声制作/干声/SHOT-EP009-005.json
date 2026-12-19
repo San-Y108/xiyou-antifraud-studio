@@ -1,0 +1,52 @@
+{
+  "shot": "SHOT-EP009-005",
+  "key": "009-005",
+  "role": "唐僧",
+  "original_text": "答应唐王三年回，误不得！",
+  "voice_id": "复试02-03D_唐僧",
+  "voice_revision": "9170b99452acadc41847abc00eae417ac1659dffb37188661790e739256740d2",
+  "cast_code": "D",
+  "model": "Qwen3-TTS-12Hz-1.7B-Base-4bit-37e955a1de",
+  "reference_sha256": "f012da32f503c3c772c6244476a8be4db5f305c2f28a77445ea63020d206a641",
+  "mix": null,
+  "pitch": 0,
+  "seed": 39,
+  "spoken": "对白",
+  "source_file": "剧集/第四十八回_通天河机票退改签/制作/v01/定声制作/配音记录/录音/SHOT-EP009-005_0.wav",
+  "source_sha256": "3fad9716342e4a54db774cc308c3a26e92cb639c68b39611338886a8ffcb41f2",
+  "take": "fit",
+  "tempo": 0.9536,
+  "cut_silence_seconds": [],
+  "duration_ms": 2253.0,
+  "start_ms": 40,
+  "end_ms": 2190,
+  "pauses_ms": [
+    [
+      1280,
+      1690
+    ]
+  ],
+  "sample_rate": 24000,
+  "channels": 1,
+  "lufs": -18.3,
+  "dBTP": -2.5,
+  "sha256": "184bc79e79cc927c7a6be96b519859fc1a87a92a267709397f768418f7685a3c",
+  "target_ms": 2167,
+  "shot_ms": 2800,
+  "legacy_group": "23",
+  "target_source": "EP008/定声制作/剪辑记录/定声时长需求.csv",
+  "target_clip": {
+    "id": "23",
+    "shot": "SHOT-EP009-005",
+    "name": "唐僧",
+    "line": "答应唐王三年回，误不得！",
+    "when": "画内",
+    "target_ms": "2167",
+    "s": "4",
+    "e": "69",
+    "voice_ms": "1870",
+    "ratio": "0.863"
+  },
+  "active_delta_ms": -17,
+  "selection": "按可见口型时窗调速，已复听及核对原句。"
+}

@@ -1,0 +1,65 @@
+{
+  "shot": "SHOT-EP009-002",
+  "key": "009-002",
+  "role": "鳜婆",
+  "original_text": "大王，唐僧的灵舟行程买到了！您降雪封河，我扮灵舟司骗他踏冰送钱！",
+  "voice_id": "复试02-10D_鳜婆",
+  "voice_revision": "9170b99452acadc41847abc00eae417ac1659dffb37188661790e739256740d2",
+  "cast_code": "D",
+  "model": "Qwen3-TTS-12Hz-1.7B-Base-4bit-37e955a1de",
+  "reference_sha256": "7c3eb5cb9a072071074524bf876f75e01255250649c457c990965866ab2c9816",
+  "mix": null,
+  "pitch": -0.6,
+  "seed": 38,
+  "spoken": "对白",
+  "source_file": "剧集/第四十八回_通天河机票退改签/制作/v01/定声制作/配音记录/录音/SHOT-EP009-002_0.wav",
+  "source_sha256": "7d4aec5c9c51413baee9bbfed023fa541711aae53f79c7d2ca692472f55cac27",
+  "take": "fit",
+  "tempo": 0.9906,
+  "cut_silence_seconds": [
+    [
+      2.83,
+      2.86
+    ]
+  ],
+  "duration_ms": 6823.0,
+  "start_ms": 40,
+  "end_ms": 6760,
+  "pauses_ms": [
+    [
+      540,
+      860
+    ],
+    [
+      2640,
+      3090
+    ],
+    [
+      4170,
+      4440
+    ]
+  ],
+  "sample_rate": 24000,
+  "channels": 1,
+  "lufs": -18.3,
+  "dBTP": -1.6,
+  "sha256": "705930f7143fcf19ae0a10de3720b1bf6300e3f0f831d69d3a7ebc1960007774",
+  "target_ms": 6767,
+  "shot_ms": 6800,
+  "legacy_group": "20",
+  "target_source": "EP008/定声制作/剪辑记录/定声时长需求.csv",
+  "target_clip": {
+    "id": "20",
+    "shot": "SHOT-EP009-002",
+    "name": "鳜婆",
+    "line": "大王，唐僧的灵舟行程买到了！您降雪封河，我扮灵舟司骗他踏冰送钱！",
+    "when": "画内",
+    "target_ms": "6767",
+    "s": "1",
+    "e": "204",
+    "voice_ms": "6470",
+    "ratio": "0.956"
+  },
+  "active_delta_ms": -47,
+  "selection": "按可见口型时窗调速，已复听及核对原句。"
+}

@@ -1,0 +1,57 @@
+{
+  "shot": "SHOT-EP011-011",
+  "key": "011-011_02",
+  "role": "白衣女子",
+  "original_text": "现在就提，我等你。",
+  "voice_id": "复试02-12E_白衣女子",
+  "voice_revision": "9170b99452acadc41847abc00eae417ac1659dffb37188661790e739256740d2",
+  "cast_code": "E",
+  "model": "Qwen3-TTS-12Hz-1.7B-Base-4bit-37e955a1de",
+  "reference_sha256": "b3db17684a45a03050cfe2af23600221246d8d8b409193272a265bf650b89889",
+  "mix": null,
+  "pitch": 0,
+  "seed": 513,
+  "spoken": "画外对白",
+  "source_file": "剧集/第八十一回_无底洞杀猪盘/制作/v01/定声制作/配音记录/录音/SHOT-EP011-011_02_0.wav",
+  "source_sha256": "8d376955ecbd563410ae3b2da1367139e827beb685b3b97b0ceff5010c830a4c",
+  "take": "fit",
+  "tempo": 0.9954,
+  "cut_silence_seconds": [
+    [
+      0.99,
+      1.1
+    ]
+  ],
+  "duration_ms": 1733.0,
+  "start_ms": 40,
+  "end_ms": 1650,
+  "pauses_ms": [
+    [
+      840,
+      1130
+    ]
+  ],
+  "sample_rate": 24000,
+  "channels": 1,
+  "lufs": -18.3,
+  "dBTP": -4.1,
+  "sha256": "4166a05e9bd6dc927d5052517c184f36db3b561b08f090f050fb79836084d018",
+  "target_ms": 1600,
+  "shot_ms": 3800,
+  "legacy_group": "47",
+  "target_source": "EP008/定声制作/剪辑记录/定声时长需求.csv",
+  "target_clip": {
+    "id": "47",
+    "shot": "SHOT-EP011-011_02",
+    "name": "白衣女子",
+    "line": "现在就提，我等你。",
+    "when": "画外音",
+    "target_ms": "1600",
+    "s": "65",
+    "e": "113",
+    "voice_ms": "1590",
+    "ratio": "0.994"
+  },
+  "active_delta_ms": 10,
+  "selection": "按可见口型时窗校时，已复听及核对原句。"
+}

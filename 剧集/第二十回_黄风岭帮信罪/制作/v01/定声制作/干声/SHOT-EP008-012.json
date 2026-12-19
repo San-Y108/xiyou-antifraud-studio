@@ -1,0 +1,56 @@
+{
+  "shot": "SHOT-EP008-012",
+  "key": "008-012",
+  "role": "王老者",
+  "original_text": "昨晚借宿的猪长老，靠谱！",
+  "voice_id": "复试02-07D_王老者",
+  "voice_revision": "9170b99452acadc41847abc00eae417ac1659dffb37188661790e739256740d2",
+  "cast_code": "D",
+  "model": "Qwen3-TTS-12Hz-1.7B-Base-4bit-37e955a1de",
+  "reference_sha256": "d6b3bcb22c2f6d60964049438cd286f3869c95db209b25935210c371c271e5ae",
+  "mix": null,
+  "pitch": -0.65,
+  "seed": 635,
+  "spoken": "对白",
+  "source_file": "xiyou-postproduction/assets/声线库/复试02/试听/07D_王老者_称赞.wav",
+  "source_sha256": "c6b13082e13bbba37a211dfd32945fac55953e4808dcc5d639fa5503f552c567",
+  "take": "fit",
+  "tempo": 1.0517,
+  "cut_silence_seconds": [],
+  "duration_ms": 3183.0,
+  "start_ms": 40,
+  "end_ms": 3110,
+  "pauses_ms": [
+    [
+      260,
+      370
+    ],
+    [
+      2030,
+      2210
+    ]
+  ],
+  "sample_rate": 24000,
+  "channels": 1,
+  "lufs": -18.3,
+  "dBTP": -3.6,
+  "sha256": "8ff6ac2bdead43e2e5606503265f3b6b3d9ac963df7c8c1915ee30fa0af947ad",
+  "target_ms": 3067,
+  "shot_ms": 4800,
+  "legacy_group": "11",
+  "target_source": "EP008/定声制作/剪辑记录/定声时长需求.csv",
+  "target_clip": {
+    "id": "11",
+    "shot": "SHOT-EP008-012",
+    "name": "王老者",
+    "line": "昨晚借宿的猪长老，靠谱！",
+    "when": "画内",
+    "target_ms": "3067",
+    "s": "4",
+    "e": "96",
+    "voice_ms": "2850",
+    "ratio": "0.929"
+  },
+  "active_delta_ms": 3,
+  "selection": "按可见口型时窗调速，已复听及核对原句。"
+}

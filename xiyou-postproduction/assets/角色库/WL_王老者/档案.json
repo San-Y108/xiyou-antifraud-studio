@@ -1,0 +1,90 @@
+{
+  "id": "WL",
+  "role": "王老者",
+  "alias": [],
+  "group": "前集角色",
+  "art": "已审",
+  "look": "白发白须，水镜中举机。",
+  "direct": "由急到缓，头须不要遮没发音。",
+  "images": [
+    {
+      "path": "剧集/第二十回_黄风岭帮信罪/制作/v01/声线修订/选声剧照/王老者.jpg",
+      "purpose": "选声剧照，仅供识别",
+      "approvedSha256": "dd8888bb5a5160252ec8209230fdc9792b6593960f57db27c026a435e1fb9693",
+      "sha256": "dd8888bb5a5160252ec8209230fdc9792b6593960f57db27c026a435e1fb9693"
+    },
+    {
+      "path": "剧集/第二十回_黄风岭帮信罪/制作/v01/角色/公堂与白龙马.png",
+      "purpose": "已审合板，王老者在左一",
+      "approvedSha256": "579906a118cd600147102531383b7a10c10d5d3ba065f36f221e88a1e02b8a42",
+      "sha256": "579906a118cd600147102531383b7a10c10d5d3ba065f36f221e88a1e02b8a42"
+    }
+  ],
+  "appears": [
+    "EP008"
+  ],
+  "voicestatus": "已选",
+  "lines": [
+    {
+      "集": "EP008",
+      "镜号": "SHOT-EP008-007",
+      "声源": "对白",
+      "角色": "王老者",
+      "原署名": "王老者",
+      "原句": "妖道用“猪悟能”的码骗俺五千灵石，符一吹就变枯叶！",
+      "声线ID": "复试02-07D_王老者",
+      "状态": "成片已采用并复核",
+      "制片表": "剧集/第二十回_黄风岭帮信罪/制作/v01/对白与浮窗表.csv"
+    },
+    {
+      "集": "EP008",
+      "镜号": "SHOT-EP008-012",
+      "声源": "对白",
+      "角色": "王老者",
+      "原署名": "王老者",
+      "原句": "昨晚借宿的猪长老，靠谱！",
+      "声线ID": "复试02-07D_王老者",
+      "状态": "成片已采用并复核",
+      "制片表": "剧集/第二十回_黄风岭帮信罪/制作/v01/对白与浮窗表.csv"
+    }
+  ],
+  "samples": [
+    {
+      "path": "xiyou-postproduction/assets/声线库/复试02/试听/07D_王老者_称赞.wav",
+      "sha256": "c6b13082e13bbba37a211dfd32945fac55953e4808dcc5d639fa5503f552c567",
+      "text": "昨晚借宿的猪长老，靠谱！",
+      "emotion": "称赞"
+    }
+  ],
+  "voice_id": "复试02-07D_王老者",
+  "description": "松口气",
+  "code": "D",
+  "model": "Qwen3-TTS-12Hz-1.7B-Base-4bit-37e955a1de",
+  "pitch": -0.65,
+  "params": {
+    "seed": 635,
+    "temperature": 0.72,
+    "top_p": 0.93,
+    "top_k": 45,
+    "repetition_penalty": 1.5
+  },
+  "confirmedAt": "2026-12-19T03:16:20.317111+08:00",
+  "voicefile": "xiyou-postproduction/assets/声线库/已确认.json",
+  "reference": {
+    "path": "xiyou-postproduction/assets/声线库/复试02/定音/07D_王老者.wav",
+    "sha256": "d6b3bcb22c2f6d60964049438cd286f3869c95db209b25935210c371c271e5ae",
+    "text": "昨晚借宿的猪长老，靠谱！",
+    "source": "原11.wav",
+    "sourceMeta": {
+      "text": "昨晚借宿的猪长老，靠谱！",
+      "origin": "/Users/yanshuo/Desktop/真假西游记_Jcode协作/剧集/第二十回_黄风岭帮信罪/制作/v01/声线修订/分轨/人声.wav",
+      "times": [
+        [
+          47.001,
+          49.919000000000004
+        ]
+      ]
+    }
+  },
+  "roleDir": "xiyou-postproduction/assets/角色库/WL_王老者"
+}

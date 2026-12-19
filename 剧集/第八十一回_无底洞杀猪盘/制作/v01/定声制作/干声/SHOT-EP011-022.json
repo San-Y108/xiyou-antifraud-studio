@@ -1,0 +1,57 @@
+{
+  "shot": "SHOT-EP011-022",
+  "key": "011-022",
+  "role": "八戒",
+  "original_text": "那你……倒是回来呀。",
+  "voice_id": "复试02-01D_八戒",
+  "voice_revision": "9170b99452acadc41847abc00eae417ac1659dffb37188661790e739256740d2",
+  "cast_code": "D",
+  "model": "Qwen3-TTS-12Hz-1.7B-Base-4bit-37e955a1de",
+  "reference_sha256": "6ac65baccd9b1e2b781bf218c56206e668fc972b9ca94fd64df9480077135141",
+  "mix": null,
+  "pitch": 0,
+  "seed": 71,
+  "spoken": "对白",
+  "source_file": "xiyou-postproduction/assets/声线库/复试02/试听/01D_八戒_挽留.wav",
+  "source_sha256": "05b4d9fdd1943d79af9a634d46320ba52e8da71f2788fe1f2096bcb1d67ce2c5",
+  "take": "fit",
+  "tempo": 1.0095,
+  "cut_silence_seconds": [
+    [
+      0.8,
+      0.83
+    ]
+  ],
+  "duration_ms": 2153.0,
+  "start_ms": 40,
+  "end_ms": 2090,
+  "pauses_ms": [
+    [
+      730,
+      920
+    ]
+  ],
+  "sample_rate": 24000,
+  "channels": 1,
+  "lufs": -18.3,
+  "dBTP": -4.7,
+  "sha256": "d7812c6d57bbf9343f094334f01073596dbc9937c950d176a085bfbb29bd0121",
+  "target_ms": 2067,
+  "shot_ms": 3600,
+  "legacy_group": "55",
+  "target_source": "EP008/定声制作/剪辑记录/定声时长需求.csv",
+  "target_clip": {
+    "id": "55",
+    "shot": "SHOT-EP011-022",
+    "name": "八戒",
+    "line": "那你……倒是回来呀。",
+    "when": "画内",
+    "target_ms": "2067",
+    "s": "2",
+    "e": "64",
+    "voice_ms": "1970",
+    "ratio": "0.953"
+  },
+  "active_delta_ms": -17,
+  "selection": "按可见口型时窗校时，已复听及核对原句。"
+}

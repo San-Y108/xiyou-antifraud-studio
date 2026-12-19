@@ -1,0 +1,26 @@
+{
+  "id": "DM1",
+  "role": "山狸小妖",
+  "alias": [],
+  "group": "第三回",
+  "art": "已审",
+  "look": "矮胖、赭毛、棕黄补丁衣，站在合照左侧。",
+  "direct": "018 穿帮才出现，各一盏幽绿纸灯。尖叫归动作声，无独立台词。",
+  "images": [
+    {
+      "path": "剧集/第三回_地府注销校园贷/制作/v01/角色/破洞打光小妖_两只.png",
+      "purpose": "双人图共用，限定 018",
+      "approvedSha256": "d6eb2bce4af51a8be028db0bfc24e0816a6514fca3603bcd4992e092d25f913d",
+      "sha256": "d6eb2bce4af51a8be028db0bfc24e0816a6514fca3603bcd4992e092d25f913d"
+    }
+  ],
+  "appears": [
+    "EP005"
+  ],
+  "sfx": true,
+  "artRecord": "剧集/第三回_地府注销校园贷/制作/v01/制片记录/本批批复.json",
+  "voicestatus": "无台词",
+  "lines": [],
+  "samples": [],
+  "roleDir": "xiyou-postproduction/assets/角色库/DM1_山狸小妖"
+}

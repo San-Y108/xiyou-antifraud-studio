@@ -1,0 +1,100 @@
+{
+  "shot": "SHOT-EP005-012",
+  "key": "005-012",
+  "role": "悟空",
+  "original_text": "假判官？老孙魂字一千三百五十号亲勾过簿，真判官见俺都抖！",
+  "voice_id": "选角01-02B",
+  "voice_revision": "9170b99452acadc41847abc00eae417ac1659dffb37188661790e739256740d2",
+  "cast_code": "B",
+  "model": "Qwen3-TTS-12Hz-1.7B-CustomVoice-4bit-f35faf19b0",
+  "reference_sha256": null,
+  "mix": "Ryan*0.78+Eric*0.22",
+  "pitch": 0.6,
+  "seed": 2813,
+  "spoken": "对白",
+  "source_file": "剧集/第三回_地府注销校园贷/制作/v01/定声制作/配音记录/录音/SHOT-EP005-012_9.wav",
+  "source_sha256": "bd31fe9ab063119ca598b43e9d62f070665ef5bfa08dcf3afd75541fa4191b4c",
+  "take": "balanced",
+  "tempo": 1.0711,
+  "cut_silence_seconds": [
+    [
+      1.123,
+      1.718
+    ],
+    [
+      5.103,
+      6.218
+    ]
+  ],
+  "duration_ms": 6013.0,
+  "start_ms": 40,
+  "end_ms": 5960,
+  "pauses_ms": [
+    [
+      3810,
+      3910
+    ]
+  ],
+  "sample_rate": 24000,
+  "channels": 1,
+  "lufs": -18.3,
+  "dBTP": -1.9,
+  "sha256": "4ad96f6fabc56c8adca0c44658689da14164505720da544bc0f69ad1b98be651",
+  "target_ms": 5910,
+  "shot_ms": 6200,
+  "legacy_group": null,
+  "target_sha256": "7b2b7dbc44834c1fa3a74fe1420686ce1726c3c0dee712f9859e95fad3822ed3",
+  "active_delta_ms": 10,
+  "source_processed": "剧集/第三回_地府注销校园贷/制作/v01/定声制作/配音记录/试听/SHOT-EP005-012_b9.wav",
+  "source_processed_sha256": "aa1d992a5459a40856808ea273874c8878f986341178c52bc5c019f17d009bfa",
+  "retiming": [
+    {
+      "src": [
+        0,
+        1070
+      ],
+      "target": [
+        40,
+        750
+      ],
+      "tempo": 1.438603,
+      "actual": [
+        40,
+        740
+      ]
+    },
+    {
+      "src": [
+        1070,
+        4230
+      ],
+      "target": [
+        800,
+        3800
+      ],
+      "tempo": 1.006667,
+      "actual": [
+        800,
+        3810
+      ]
+    },
+    {
+      "src": [
+        4230,
+        6043
+      ],
+      "target": [
+        3910,
+        5950
+      ],
+      "tempo": 0.813725,
+      "actual": [
+        3910,
+        5960
+      ]
+    }
+  ],
+  "selection": "悟空 B 按驱动声节奏分段校时，亲勾过簿复听及同音复核。",
+  "driver_sha256": "7b2b7dbc44834c1fa3a74fe1420686ce1726c3c0dee712f9859e95fad3822ed3",
+  "source_take": "配音记录/试听/SHOT-EP005-012_balanced.wav"
+}

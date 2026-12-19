@@ -1,0 +1,57 @@
+{
+  "shot": "SHOT-EP011-001",
+  "key": "011-001",
+  "role": "白衣女子",
+  "original_text": "轻点儿！底下还有半个我呢！",
+  "voice_id": "复试02-12E_白衣女子",
+  "voice_revision": "9170b99452acadc41847abc00eae417ac1659dffb37188661790e739256740d2",
+  "cast_code": "E",
+  "model": "Qwen3-TTS-12Hz-1.7B-Base-4bit-37e955a1de",
+  "reference_sha256": "b3db17684a45a03050cfe2af23600221246d8d8b409193272a265bf650b89889",
+  "mix": null,
+  "pitch": 0,
+  "seed": 513,
+  "spoken": "对白",
+  "source_file": "剧集/第八十一回_无底洞杀猪盘/制作/v01/定声制作/配音记录/录音/SHOT-EP011-001_0.wav",
+  "source_sha256": "8843dd96fe523e9dee305c10851126597043a3780fda1e62c136f782f9e827fd",
+  "take": "fit",
+  "tempo": 0.9851,
+  "cut_silence_seconds": [
+    [
+      0.72,
+      0.89
+    ]
+  ],
+  "duration_ms": 2173.0,
+  "start_ms": 40,
+  "end_ms": 2100,
+  "pauses_ms": [
+    [
+      590,
+      870
+    ]
+  ],
+  "sample_rate": 24000,
+  "channels": 1,
+  "lufs": -18.3,
+  "dBTP": -3.9,
+  "sha256": "0d1e215ebdec6208da4912181c8fda665f2a63a1f3a6561c58169569516d5d31",
+  "target_ms": 2067,
+  "shot_ms": 2800,
+  "legacy_group": "35",
+  "target_source": "EP008/定声制作/剪辑记录/定声时长需求.csv",
+  "target_clip": {
+    "id": "35",
+    "shot": "SHOT-EP011-001",
+    "name": "白衣女子",
+    "line": "轻点儿！底下还有半个我呢！",
+    "when": "画内",
+    "target_ms": "2067",
+    "s": "3",
+    "e": "65",
+    "voice_ms": "1930",
+    "ratio": "0.934"
+  },
+  "active_delta_ms": -7,
+  "selection": "按可见口型时窗校时，已复听及核对原句。"
+}

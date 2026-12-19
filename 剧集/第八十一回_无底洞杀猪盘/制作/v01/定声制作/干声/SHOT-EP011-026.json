@@ -1,0 +1,81 @@
+{
+  "shot": "SHOT-EP011-026",
+  "key": "011-026",
+  "role": "八戒",
+  "original_text": "盘缠叫俺搭进去了……绝不补税，留证报案，亏空俺挑担赔！",
+  "voice_id": "复试02-01D_八戒",
+  "voice_revision": "9170b99452acadc41847abc00eae417ac1659dffb37188661790e739256740d2",
+  "cast_code": "D",
+  "model": "Qwen3-TTS-12Hz-1.7B-Base-4bit-37e955a1de",
+  "reference_sha256": "6ac65baccd9b1e2b781bf218c56206e668fc972b9ca94fd64df9480077135141",
+  "mix": null,
+  "pitch": 0,
+  "seed": 71,
+  "spoken": "对白",
+  "source_file": "剧集/第八十一回_无底洞杀猪盘/制作/v01/定声制作/配音记录/录音/SHOT-EP011-026_0.wav",
+  "source_sha256": "fe2ddaff6e650c2d72eb8eb1577b8aaa456c6f792e3660649ff26f81c8751ee5",
+  "take": "fit",
+  "tempo": 1.1615,
+  "cut_silence_seconds": [
+    [
+      0.67,
+      0.7
+    ],
+    [
+      2.01,
+      2.28
+    ],
+    [
+      3.48,
+      3.66
+    ],
+    [
+      4.76,
+      5.01
+    ]
+  ],
+  "duration_ms": 5313.0,
+  "start_ms": 40,
+  "end_ms": 5240,
+  "pauses_ms": [
+    [
+      570,
+      660
+    ],
+    [
+      1660,
+      1790
+    ],
+    [
+      2690,
+      2810
+    ],
+    [
+      3650,
+      3770
+    ]
+  ],
+  "sample_rate": 24000,
+  "channels": 1,
+  "lufs": -18.3,
+  "dBTP": -2.9,
+  "sha256": "c245e8c79185a188e9ffb7d258d4c497944c74b10d9cc9ce422e6c330d721a0d",
+  "target_ms": 5233,
+  "shot_ms": 5400,
+  "legacy_group": "58",
+  "target_source": "EP008/定声制作/剪辑记录/定声时长需求.csv",
+  "target_clip": {
+    "id": "58",
+    "shot": "SHOT-EP011-026",
+    "name": "八戒",
+    "line": "盘缠叫俺搭进去了……绝不补税，留证报案，亏空俺挑担赔！",
+    "when": "画内",
+    "target_ms": "5233",
+    "s": "1",
+    "e": "158",
+    "voice_ms": "5210",
+    "ratio": "0.996"
+  },
+  "active_delta_ms": -33,
+  "selection": "按可见口型时窗校时，已复听及核对原句。"
+}

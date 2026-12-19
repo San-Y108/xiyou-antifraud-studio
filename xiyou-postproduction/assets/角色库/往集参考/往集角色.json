@@ -1,0 +1,301 @@
+{
+  "schema": "xiyou-reference-1",
+  "path_base": "本 JSON 所在目录",
+  "purpose": "只作形象和演绎参考。混音中的声音不作定声、训练或合成样本。",
+  "coordinates": "原帧左上角为原点，单位为像素，依次为左、上、右、下，右下边界不含。原图有字幕或其他人物，禁止直接作为生成首帧。",
+  "sources": {
+    "27": {
+      "film": {
+        "path": "../../../样片/27/动态文字片尾版.mp4",
+        "sha256": "c9ce947cf311b324bfc8952490c1b109a9531d0babdaa08a0246acc2e339521f"
+      },
+      "srt": {
+        "path": "../../../样片/27/画皮修订版对白参考.srt",
+        "sha256": "0cfda705164f13eca16c6f8f396c091bd201b066291191f7e33973a4434347e1"
+      },
+      "legacy_original": "60-ip-q-gimmo-cli-skill/.chapter27-final-edit/edit.py，151–154 行，文件名时间取自修订前素材"
+    },
+    "73": {
+      "film": {
+        "path": "../../../样片/73/真假西游记_第七十三回_观音新配音版.mp4",
+        "sha256": "064b4fc4460739c21c1006ea28b7ca652367ab2fa64b054c05484478a91593e9"
+      },
+      "srt": {
+        "path": "../../../样片/73/真假西游记_第七十三回_观音新配音版.srt",
+        "sha256": "017d9aa3a04eb8e7516a9a0eb0a4518b6d18650168a4f7ade5190f69cfb7d575"
+      }
+    }
+  },
+  "roles": [
+    {
+      "role": "白骨精",
+      "episode": "27",
+      "voice_id": null,
+      "voice_confirmed": false,
+      "variants": [
+        {
+          "name": "退费少女",
+          "board_position": "左",
+          "notes": "粉橙古衣，少女扮成退费专员，轻快招呼。",
+          "frame": {
+            "path": "原帧/frame-8.6.jpg",
+            "sha256": "4266cb302493b46a16b288cf64c8c0e44baab3cb5c4cf2f4fbe298dfc7858446",
+            "width": 720,
+            "height": 1280,
+            "face_box_ltrb": [
+              193,
+              71,
+              558,
+              395
+            ],
+            "direct_input": false
+          },
+          "audio": {
+            "path": "旧片试听/27_退费少女.wav",
+            "sha256": "6851d854534d04e381d03e0f8b760b557994fc7d850bb69832c0209230a1eb60",
+            "line": "长老，佛法研修班可以退费了。",
+            "start_ms": 9460,
+            "end_ms_exclusive": 11660,
+            "channels": 2,
+            "sample_rate": 48000,
+            "usage": "混音试听，勿作合成参考"
+          }
+        },
+        {
+          "name": "灵山客服",
+          "board_position": "中",
+          "notes": "灰发古装老妇，借代理商误设催促，语气转硬。",
+          "frame": {
+            "path": "原帧/frame-23.8.jpg",
+            "sha256": "02c5294193a75c614ff4126ad730836138b74872f03e4e88a9561c0a6253d8b4",
+            "width": 720,
+            "height": 1280,
+            "face_box_ltrb": [
+              243,
+              438,
+              484,
+              694
+            ],
+            "direct_input": false
+          },
+          "audio": {
+            "path": "旧片试听/27_灵山客服.wav",
+            "sha256": "0a0adbf7453f8334cf9bbce23b09ae6b95c68c1d4b890aa21c9b9b4cbcb6f934",
+            "line": "您被误设成代理商。每月扣六百两。",
+            "start_ms": 26300,
+            "end_ms_exclusive": 30140,
+            "channels": 2,
+            "sample_rate": 48000,
+            "usage": "混音试听，勿作合成参考"
+          }
+        },
+        {
+          "name": "灵山银行专员",
+          "board_position": null,
+          "notes": "灰须高髻老者，低沉发号施令。勿混用黄风岭王老者。",
+          "frame": {
+            "path": "原帧/frame-37.8.jpg",
+            "sha256": "45a2fca2c5be90f912ce9991bf8e900b70b1fc746a67a1977a36bc2c49795277",
+            "width": 720,
+            "height": 1280,
+            "face_box_ltrb": [
+              30,
+              55,
+              700,
+              1020
+            ],
+            "direct_input": false
+          },
+          "audio": {
+            "path": "旧片试听/27_灵山银行专员.wav",
+            "sha256": "6c2c108a53143001d15beaefcff3f0afe6b69785a8b7ad03f0394f184cd50eef",
+            "line": "长老，开一下会议屏幕共享。我教您解除代理商绑定。",
+            "start_ms": 42770,
+            "end_ms_exclusive": 47640,
+            "channels": 2,
+            "sample_rate": 48000,
+            "usage": "混音试听，勿作合成参考"
+          }
+        },
+        {
+          "name": "半面骨相",
+          "board_position": "右侧为黑衣造型",
+          "notes": "黑衣半面白骨，冷笑收尾。",
+          "frame": {
+            "path": "原帧/frame-59.8.jpg",
+            "sha256": "8659e7d03608c48f2dcce16c52dc4be97a2a66d014f62e6f1a6b8cd70ed9be9c",
+            "width": 720,
+            "height": 1280,
+            "face_box_ltrb": [
+              207,
+              30,
+              699,
+              741
+            ],
+            "direct_input": false
+          },
+          "audio": {
+            "path": "旧片试听/27_半面骨相.wav",
+            "sha256": "3634fc45d29e70e81f9686c66dd360be0fc53f796c85ebd3c5600e45456390e1",
+            "line": "谢谢长老。",
+            "start_ms": 66000,
+            "end_ms_exclusive": 67400,
+            "channels": 2,
+            "sample_rate": 48000,
+            "usage": "混音试听，勿作合成参考"
+          }
+        }
+      ],
+      "reference_board": {
+        "path": "../../series/02_白骨精三种造型.png",
+        "sha256": "1c3dea534d62ffce4c7ae37872c5c60a62aadf12c4f54b62262783a077632e40"
+      }
+    },
+    {
+      "role": "蜘蛛精",
+      "episode": "73",
+      "voice_id": null,
+      "voice_confirmed": false,
+      "variants": [
+        {
+          "name": "假小龙女",
+          "board_position": "左",
+          "notes": "青绿衣裙，借小龙女身份示好。",
+          "approved_appearance": true,
+          "single_image": {
+            "path": "../../第73回人物/单人/假小龙女.png",
+            "sha256": "6e63bcdaa108b48ddb9700248d6e70fcaa6382b724f7912063775ca697041cd2"
+          },
+          "audio": {
+            "path": "旧片试听/73_假小龙女.wav",
+            "sha256": "4994c65a0fd3cd0a46bbe3398cbfdc5fbdd86158e009c6e4d7d2092b8a533281",
+            "line": "猪哥哥，我是小龙女，加我呀！这里不方便，点链接，换个地方聊嘛。",
+            "start_ms": 8190,
+            "end_ms_exclusive": 13150,
+            "channels": 1,
+            "sample_rate": 48000,
+            "usage": "混音试听，勿作合成参考"
+          }
+        },
+        {
+          "name": "蜘蛛精",
+          "board_position": "右",
+          "notes": "深紫衣裙、背后蛛足，威胁时语气转冷。",
+          "approved_appearance": true,
+          "single_image": {
+            "path": "../../第73回人物/单人/蜘蛛精.png",
+            "sha256": "72399219e29514e38d15b55830b6ec4ea3baeb951b2b711c721be5d33e5adeb3"
+          },
+          "audio": {
+            "path": "旧片试听/73_蜘蛛精.wav",
+            "sha256": "bf8921babbbcf97123a1d0a8cf74d1c2c0dc5d226c80e5e17e4a6c828b8c343e",
+            "line": "录屏和通讯录都在我手里。唐僧、玉帝、嫦娥，你也不想让他们看到吧？",
+            "start_ms": 38720,
+            "end_ms_exclusive": 46080,
+            "channels": 1,
+            "sample_rate": 48000,
+            "usage": "混音试听，勿作合成参考"
+          }
+        }
+      ],
+      "reference_board": {
+        "path": "../../第73回人物/01_小龙女与蜘蛛精.png",
+        "sha256": "1ec4b9f39b40b394b602b77dfbab8394f66d7a51fe7da91aa85aad401f847d72"
+      }
+    }
+  ],
+  "avatars": [
+    {
+      "role": "牛魔王",
+      "episode": "27",
+      "usage": "群聊头像",
+      "board": {
+        "path": "../../series/04_妖怪群聊头像.png",
+        "sha256": "6439c08a2c4fa2317adc1bf0c22623345c9a5f9f5b66a399febba9ab297e1f3e"
+      },
+      "board_position": "左",
+      "voice_id": null,
+      "voice_confirmed": false
+    },
+    {
+      "role": "金角大王",
+      "episode": "27",
+      "usage": "群聊头像",
+      "board": {
+        "path": "../../series/04_妖怪群聊头像.png",
+        "sha256": "6439c08a2c4fa2317adc1bf0c22623345c9a5f9f5b66a399febba9ab297e1f3e"
+      },
+      "board_position": "中",
+      "voice_id": null,
+      "voice_confirmed": false
+    },
+    {
+      "role": "银角大王",
+      "episode": "27",
+      "usage": "群聊头像",
+      "board": {
+        "path": "../../series/04_妖怪群聊头像.png",
+        "sha256": "6439c08a2c4fa2317adc1bf0c22623345c9a5f9f5b66a399febba9ab297e1f3e"
+      },
+      "board_position": "右",
+      "voice_id": null,
+      "voice_confirmed": false
+    },
+    {
+      "role": "弥勒佛",
+      "episode": "27",
+      "usage": "群聊头像",
+      "board": {
+        "path": "../../series/new-avatars.png",
+        "sha256": "1d0b47a2b9a3edf716d775f64f1e9790cb945681d6d03b1e30e04526ea388b7a"
+      },
+      "board_position": "左",
+      "voice_id": null,
+      "voice_confirmed": false
+    },
+    {
+      "role": "哪吒",
+      "episode": "27",
+      "usage": "群聊头像",
+      "board": {
+        "path": "../../series/new-avatars.png",
+        "sha256": "1d0b47a2b9a3edf716d775f64f1e9790cb945681d6d03b1e30e04526ea388b7a"
+      },
+      "board_position": "右",
+      "voice_id": null,
+      "voice_confirmed": false
+    },
+    {
+      "role": "玉帝",
+      "episode": "73",
+      "usage": "通讯录头像",
+      "board": {
+        "path": "../../第73回人物/03_通讯录头像.png",
+        "sha256": "bcacc73b030cc75d7e820fa807e0ed4dfd90b54a6f739a84e1669dd0745c57e0"
+      },
+      "board_position": "中",
+      "voice_id": null,
+      "voice_confirmed": false,
+      "single_image": {
+        "path": "../../第73回人物/单人/玉帝.png",
+        "sha256": "70858cd1d353f40fa0236f37bc3c6efb1d3479b7a02ad83d080f507f256825b4"
+      }
+    },
+    {
+      "role": "嫦娥",
+      "episode": "73",
+      "usage": "通讯录头像",
+      "board": {
+        "path": "../../第73回人物/03_通讯录头像.png",
+        "sha256": "bcacc73b030cc75d7e820fa807e0ed4dfd90b54a6f739a84e1669dd0745c57e0"
+      },
+      "board_position": "右",
+      "voice_id": null,
+      "voice_confirmed": false,
+      "single_image": {
+        "path": "../../第73回人物/单人/嫦娥.png",
+        "sha256": "0bbcd19f6f9898cce73a704ba723c42f4a0be8756e8ac98131d657075ebaa801"
+      }
+    }
+  ]
+}

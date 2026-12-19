@@ -1,0 +1,65 @@
+{
+  "shot": "SHOT-EP011-013",
+  "key": "011-013",
+  "role": "白衣女子",
+  "original_text": "漏洞今晚关！凑两万灵石，明儿就有家！",
+  "voice_id": "复试02-12E_白衣女子",
+  "voice_revision": "9170b99452acadc41847abc00eae417ac1659dffb37188661790e739256740d2",
+  "cast_code": "E",
+  "model": "Qwen3-TTS-12Hz-1.7B-Base-4bit-37e955a1de",
+  "reference_sha256": "b3db17684a45a03050cfe2af23600221246d8d8b409193272a265bf650b89889",
+  "mix": null,
+  "pitch": 0,
+  "seed": 513,
+  "spoken": "画外对白",
+  "source_file": "剧集/第八十一回_无底洞杀猪盘/制作/v01/定声制作/配音记录/录音/SHOT-EP011-013_0.wav",
+  "source_sha256": "2fe0259fdfcd4333e726ea01dbee3f4155a1892f61187aeb50183f5737c4dddd",
+  "take": "fit",
+  "tempo": 0.9672,
+  "cut_silence_seconds": [
+    [
+      1.12,
+      1.82
+    ],
+    [
+      3.12,
+      3.38
+    ]
+  ],
+  "duration_ms": 3623.0,
+  "start_ms": 30,
+  "end_ms": 3550,
+  "pauses_ms": [
+    [
+      1080,
+      1230
+    ],
+    [
+      2430,
+      2570
+    ]
+  ],
+  "sample_rate": 24000,
+  "channels": 1,
+  "lufs": -18.3,
+  "dBTP": -6.0,
+  "sha256": "53af16289cc0b1b35c67f2c887430297f0de521191ae83ff4f9a74dd9e4c7418",
+  "target_ms": 3533,
+  "shot_ms": 4000,
+  "legacy_group": "49",
+  "target_source": "EP008/定声制作/剪辑记录/定声时长需求.csv",
+  "target_clip": {
+    "id": "49",
+    "shot": "SHOT-EP011-013",
+    "name": "白衣女子",
+    "line": "漏洞今晚关！凑两万灵石，明儿就有家！",
+    "when": "画外音",
+    "target_ms": "3533",
+    "s": "1",
+    "e": "107",
+    "voice_ms": "3520",
+    "ratio": "0.996"
+  },
+  "active_delta_ms": -13,
+  "selection": "按可见口型时窗校时，已复听及核对原句。"
+}

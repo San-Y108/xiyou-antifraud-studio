@@ -1,0 +1,38 @@
+{
+  "shot": "SHOT-EP005-002",
+  "key": "005-002",
+  "role": "八戒",
+  "original_text": "俺刚拿仙籍考察帖，啥时借过校园贷？",
+  "voice_id": "复试02-01D_八戒",
+  "voice_revision": "9170b99452acadc41847abc00eae417ac1659dffb37188661790e739256740d2",
+  "cast_code": "D",
+  "model": "Qwen3-TTS-12Hz-1.7B-Base-4bit-37e955a1de",
+  "reference_sha256": "6ac65baccd9b1e2b781bf218c56206e668fc972b9ca94fd64df9480077135141",
+  "mix": null,
+  "pitch": 0,
+  "seed": null,
+  "spoken": "对白",
+  "source_file": "剧集/第三回_地府注销校园贷/制作/v01/制片记录/试读复核/SHOT-EP005-002-校时.wav",
+  "source_sha256": "d4d8d469ccec1f5d3e93242f74f2a8df1af8d6dcd44682220fe9cf85d2b90a83",
+  "take": "picked",
+  "tempo": 1.0,
+  "cut_silence_seconds": [],
+  "duration_ms": 3913.0,
+  "start_ms": 30,
+  "end_ms": 3850,
+  "pauses_ms": [
+    [
+      2010,
+      2120
+    ]
+  ],
+  "sample_rate": 24000,
+  "channels": 1,
+  "lufs": -18.3,
+  "dBTP": -3.9,
+  "sha256": "2195042542320f6babd6994ccc664f929b98e5328ad22f63c4dcba76f891ec92",
+  "target_ms": 3870,
+  "shot_ms": 4000,
+  "legacy_group": null,
+  "selection": "采用已选短句或完全相同的原句定声试读，已核哈希与时长"
+}

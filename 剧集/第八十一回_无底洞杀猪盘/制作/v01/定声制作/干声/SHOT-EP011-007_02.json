@@ -1,0 +1,57 @@
+{
+  "shot": "SHOT-EP011-007",
+  "key": "011-007_02",
+  "role": "白衣女子",
+  "original_text": "嘘，趁热吃。",
+  "voice_id": "复试02-12E_白衣女子",
+  "voice_revision": "9170b99452acadc41847abc00eae417ac1659dffb37188661790e739256740d2",
+  "cast_code": "E",
+  "model": "Qwen3-TTS-12Hz-1.7B-Base-4bit-37e955a1de",
+  "reference_sha256": "b3db17684a45a03050cfe2af23600221246d8d8b409193272a265bf650b89889",
+  "mix": null,
+  "pitch": 0,
+  "seed": 513,
+  "spoken": "画外对白",
+  "source_file": "剧集/第八十一回_无底洞杀猪盘/制作/v01/定声制作/配音记录/录音/SHOT-EP011-007_02_0.wav",
+  "source_sha256": "8708441b56eab4401103ca45a2fd0c4307c9f2d6d371a314c122d8d8c0d3f01f",
+  "take": "fit",
+  "tempo": 0.9881,
+  "cut_silence_seconds": [
+    [
+      0.64,
+      0.97
+    ]
+  ],
+  "duration_ms": 1483.0,
+  "start_ms": 50,
+  "end_ms": 1420,
+  "pauses_ms": [
+    [
+      580,
+      710
+    ]
+  ],
+  "sample_rate": 24000,
+  "channels": 1,
+  "lufs": -18.3,
+  "dBTP": -5.5,
+  "sha256": "8f072c32b019fa5bbf0dcdf7d66fe342d7e7fecec9168c50fb82fd3e314b1346",
+  "target_ms": 1367,
+  "shot_ms": 3800,
+  "legacy_group": "42",
+  "target_source": "EP008/定声制作/剪辑记录/定声时长需求.csv",
+  "target_clip": {
+    "id": "42",
+    "shot": "SHOT-EP011-007_02",
+    "name": "白衣女子",
+    "line": "嘘，趁热吃。",
+    "when": "画外音",
+    "target_ms": "1367",
+    "s": "68",
+    "e": "109",
+    "voice_ms": "1370",
+    "ratio": "1.002"
+  },
+  "active_delta_ms": 3,
+  "selection": "按可见口型时窗校时，已复听及核对原句。"
+}

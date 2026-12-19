@@ -1,0 +1,46 @@
+{
+  "shot": "SHOT-EP012-016",
+  "key": "012-016",
+  "role": "观音",
+  "original_text": "妖邪改诱人买金寄送！帮转涉诈黄金，涉嫌掩饰、隐瞒犯罪所得罪！",
+  "voice_id": "试声04-GYB_观音",
+  "voice_revision": "9170b99452acadc41847abc00eae417ac1659dffb37188661790e739256740d2",
+  "cast_code": "B",
+  "model": "Qwen3-TTS-12Hz-1.7B-Base-4bit-37e955a1de",
+  "reference_sha256": "9e06ec00871e4d7199a64a613ff4477ece898b1643eaecf1c7c174ae2aa25a2c",
+  "mix": null,
+  "pitch": -0.65,
+  "seed": 1261,
+  "spoken": "对白",
+  "source_file": "xiyou-postproduction/assets/声线库/试声04/试听/GY_观音_B_016_点醒.wav",
+  "source_sha256": "18ac021ce6b8d7084d43b878df1bf092be8467b26514026da9865f1da7c4be88",
+  "take": "picked",
+  "tempo": 1.0,
+  "cut_silence_seconds": [],
+  "duration_ms": 6103.0,
+  "start_ms": 40,
+  "end_ms": 6020,
+  "pauses_ms": [
+    [
+      1680,
+      1830
+    ],
+    [
+      3030,
+      3210
+    ],
+    [
+      4250,
+      4420
+    ]
+  ],
+  "sample_rate": 24000,
+  "channels": 1,
+  "lufs": -18.3,
+  "dBTP": -4.2,
+  "sha256": "18ac021ce6b8d7084d43b878df1bf092be8467b26514026da9865f1da7c4be88",
+  "target_ms": 6070,
+  "shot_ms": 6200,
+  "legacy_group": null,
+  "selection": "采用已选短句或完全相同的原句定声试读，已核哈希与时长"
+}

@@ -1,0 +1,56 @@
+{
+  "shot": "SHOT-EP009-014",
+  "key": "009-014",
+  "role": "沙僧",
+  "original_text": "师父快停！那客商掉鱼鳞，他在冰上兜圈呢！",
+  "voice_id": "复试02-04D_沙僧",
+  "voice_revision": "9170b99452acadc41847abc00eae417ac1659dffb37188661790e739256740d2",
+  "cast_code": "D",
+  "model": "Qwen3-TTS-12Hz-1.7B-Base-4bit-37e955a1de",
+  "reference_sha256": "68387dc01985ca9acc33ae58de568bdb895e45a6ee6d4f07b477911444e66a60",
+  "mix": null,
+  "pitch": -1.55,
+  "seed": 128,
+  "spoken": "对白",
+  "source_file": "xiyou-postproduction/assets/声线库/复试02/试听/04D_沙僧_示警.wav",
+  "source_sha256": "c2c8cade7cb72343e33266b0819b64c76b79776a76da1eed6b1cff41a9fb3c36",
+  "take": "fit",
+  "tempo": 0.9978,
+  "cut_silence_seconds": [],
+  "duration_ms": 3763.0,
+  "start_ms": 40,
+  "end_ms": 3690,
+  "pauses_ms": [
+    [
+      860,
+      1130
+    ],
+    [
+      2210,
+      2450
+    ]
+  ],
+  "sample_rate": 24000,
+  "channels": 1,
+  "lufs": -18.3,
+  "dBTP": -2.3,
+  "sha256": "98e1b9c4400ad6cb5d294e39dbedf527e7033c980ba8f62112cc98cf54149b38",
+  "target_ms": 3667,
+  "shot_ms": 4000,
+  "legacy_group": "29",
+  "target_source": "EP008/定声制作/剪辑记录/定声时长需求.csv",
+  "target_clip": {
+    "id": "29",
+    "shot": "SHOT-EP009-014",
+    "name": "沙僧",
+    "line": "师父快停！那客商掉鱼鳞，他在冰上兜圈呢！",
+    "when": "画内",
+    "target_ms": "3667",
+    "s": "10",
+    "e": "120",
+    "voice_ms": "3450",
+    "ratio": "0.941"
+  },
+  "active_delta_ms": -17,
+  "selection": "按可见口型时窗调速，已复听及核对原句。"
+}

@@ -1,0 +1,52 @@
+{
+  "shot": "SHOT-EP008-009",
+  "key": "008-009",
+  "role": "司律天官",
+  "original_text": "验通联记录，溯灵石流向！",
+  "voice_id": "复试02-09D_司律天官",
+  "voice_revision": "9170b99452acadc41847abc00eae417ac1659dffb37188661790e739256740d2",
+  "cast_code": "D",
+  "model": "Qwen3-TTS-12Hz-1.7B-Base-4bit-37e955a1de",
+  "reference_sha256": "2a0cca3f2666125d15be94b3a4707b8d0f22f03658b6e36e34391f48a733b0b3",
+  "mix": null,
+  "pitch": -0.4,
+  "seed": 31,
+  "spoken": "对白",
+  "source_file": "xiyou-postproduction/assets/声线库/复试02/试听/09D_司律天官_下令.wav",
+  "source_sha256": "72ed1d03cc1805db283e84bce08e89d344c9ac9932fc6a52865ef72e90f5fd8a",
+  "take": "fit",
+  "tempo": 0.9576,
+  "cut_silence_seconds": [],
+  "duration_ms": 2502.96,
+  "start_ms": 30,
+  "end_ms": 2420,
+  "pauses_ms": [
+    [
+      1020,
+      1290
+    ]
+  ],
+  "sample_rate": 24000,
+  "channels": 1,
+  "lufs": -18.3,
+  "dBTP": -4.4,
+  "sha256": "c41a8876221c831c42df70d18e1e6411d265b165815410eeceada8a419b5b46e",
+  "target_ms": 2400,
+  "shot_ms": 3400,
+  "legacy_group": "07",
+  "target_source": "EP008/定声制作/剪辑记录/定声时长需求.csv",
+  "target_clip": {
+    "id": "07",
+    "shot": "SHOT-EP008-009",
+    "name": "司律天官",
+    "line": "验通联记录，溯灵石流向！",
+    "when": "画内",
+    "target_ms": "2400",
+    "s": "2",
+    "e": "74",
+    "voice_ms": "2340",
+    "ratio": "0.975"
+  },
+  "active_delta_ms": -10,
+  "selection": "按可见口型时窗调速，已复听及核对原句。"
+}

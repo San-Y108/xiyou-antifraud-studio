@@ -1,0 +1,65 @@
+{
+  "shot": "SHOT-EP008-023",
+  "key": "008-023",
+  "role": "八戒",
+  "original_text": "俺全交、配合查！再熟也不借码了！",
+  "voice_id": "复试02-01D_八戒",
+  "voice_revision": "9170b99452acadc41847abc00eae417ac1659dffb37188661790e739256740d2",
+  "cast_code": "D",
+  "model": "Qwen3-TTS-12Hz-1.7B-Base-4bit-37e955a1de",
+  "reference_sha256": "6ac65baccd9b1e2b781bf218c56206e668fc972b9ca94fd64df9480077135141",
+  "mix": null,
+  "pitch": 0,
+  "seed": 71,
+  "spoken": "对白",
+  "source_file": "剧集/第二十回_黄风岭帮信罪/制作/v01/定声制作/配音记录/录音/SHOT-EP008-023_0.wav",
+  "source_sha256": "2dc49a6d9e48188bcde94651964faee1ee4ebba0eb49f80550cbc02fe06395a5",
+  "take": "fit",
+  "tempo": 1.0583,
+  "cut_silence_seconds": [
+    [
+      1.06,
+      1.27
+    ],
+    [
+      2.23,
+      2.57
+    ]
+  ],
+  "duration_ms": 3553.0,
+  "start_ms": 40,
+  "end_ms": 3490,
+  "pauses_ms": [
+    [
+      930,
+      1060
+    ],
+    [
+      1840,
+      1980
+    ]
+  ],
+  "sample_rate": 24000,
+  "channels": 1,
+  "lufs": -18.3,
+  "dBTP": -3.6,
+  "sha256": "7d83f333dc8b8d03282d8f2f6ddd8040e3e621e7759487997540a7c5ad1bb4de",
+  "target_ms": 3467,
+  "shot_ms": 4800,
+  "legacy_group": "19",
+  "target_source": "EP008/定声制作/剪辑记录/定声时长需求.csv",
+  "target_clip": {
+    "id": "19",
+    "shot": "SHOT-EP008-023",
+    "name": "八戒",
+    "line": "俺全交、配合查！再熟也不借码了！",
+    "when": "画内",
+    "target_ms": "3467",
+    "s": "1",
+    "e": "105",
+    "voice_ms": "3430",
+    "ratio": "0.989"
+  },
+  "active_delta_ms": -17,
+  "selection": "按可见口型时窗调速，已复听及核对原句。"
+}

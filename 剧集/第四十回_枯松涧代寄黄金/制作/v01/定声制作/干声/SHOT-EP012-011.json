@@ -1,0 +1,42 @@
+{
+  "shot": "SHOT-EP012-011",
+  "key": "012-011",
+  "role": "八戒",
+  "original_text": "哎哟！咋重如泰山，甩都甩不掉！",
+  "voice_id": "复试02-01D_八戒",
+  "voice_revision": "9170b99452acadc41847abc00eae417ac1659dffb37188661790e739256740d2",
+  "cast_code": "D",
+  "model": "Qwen3-TTS-12Hz-1.7B-Base-4bit-37e955a1de",
+  "reference_sha256": "6ac65baccd9b1e2b781bf218c56206e668fc972b9ca94fd64df9480077135141",
+  "mix": null,
+  "pitch": 0,
+  "seed": null,
+  "spoken": "对白",
+  "source_file": "剧集/第四十回_枯松涧代寄黄金/制作/v01/制片记录/试读复核/SHOT-EP012-011-校时.wav",
+  "source_sha256": "887190a0c2e35d133bb5f7fff3dd101fc0a91db83ef1058431414d8510cc5b7f",
+  "take": "picked",
+  "tempo": 1.0,
+  "cut_silence_seconds": [],
+  "duration_ms": 3493.0,
+  "start_ms": 40,
+  "end_ms": 3430,
+  "pauses_ms": [
+    [
+      540,
+      690
+    ],
+    [
+      2010,
+      2170
+    ]
+  ],
+  "sample_rate": 24000,
+  "channels": 1,
+  "lufs": -18.3,
+  "dBTP": -4.2,
+  "sha256": "8f25fd3380b67efe13ae3ed7e586c6a57b3103c3d0b0bb76b9caf33a2949185d",
+  "target_ms": 5670,
+  "shot_ms": 5800,
+  "legacy_group": null,
+  "selection": "按原话复听表演与轻重音、末字收口，已核定声 ID"
+}

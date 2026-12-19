@@ -1,0 +1,52 @@
+{
+  "shot": "SHOT-EP009-007",
+  "key": "009-007",
+  "role": "唐僧",
+  "original_text": "信息全对，还赔钱！",
+  "voice_id": "复试02-03D_唐僧",
+  "voice_revision": "9170b99452acadc41847abc00eae417ac1659dffb37188661790e739256740d2",
+  "cast_code": "D",
+  "model": "Qwen3-TTS-12Hz-1.7B-Base-4bit-37e955a1de",
+  "reference_sha256": "f012da32f503c3c772c6244476a8be4db5f305c2f28a77445ea63020d206a641",
+  "mix": null,
+  "pitch": 0,
+  "seed": 39,
+  "spoken": "对白",
+  "source_file": "xiyou-postproduction/assets/声线库/复试02/试听/03D_唐僧_惊喜.wav",
+  "source_sha256": "961ac4bbd8e148187ee625f3b08720e6b5cd82383977ccebb46bd04505db1183",
+  "take": "fit",
+  "tempo": 0.8993,
+  "cut_silence_seconds": [],
+  "duration_ms": 1953.04,
+  "start_ms": 40,
+  "end_ms": 1870,
+  "pauses_ms": [
+    [
+      910,
+      1220
+    ]
+  ],
+  "sample_rate": 24000,
+  "channels": 1,
+  "lufs": -18.3,
+  "dBTP": -3.1,
+  "sha256": "7611e01522e2f58181fc14b093820ff66c5474304c9d37aa34b33fdb1a69b5c6",
+  "target_ms": 1800,
+  "shot_ms": 2600,
+  "legacy_group": "25",
+  "target_source": "EP008/定声制作/剪辑记录/定声时长需求.csv",
+  "target_clip": {
+    "id": "25",
+    "shot": "SHOT-EP009-007",
+    "name": "唐僧",
+    "line": "信息全对，还赔钱！",
+    "when": "画内",
+    "target_ms": "1800",
+    "s": "11",
+    "e": "65",
+    "voice_ms": "1650",
+    "ratio": "0.917"
+  },
+  "active_delta_ms": 30,
+  "selection": "按可见口型时窗调速，已复听及核对原句。"
+}

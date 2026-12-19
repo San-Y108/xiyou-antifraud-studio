@@ -1,0 +1,51 @@
+{
+  "shot": "SHOT-EP011-017",
+  "key": "011-017",
+  "role": "白衣女子",
+  "original_text": "规矩扣不了！再转五千解冻，不然全作废！",
+  "voice_id": "复试02-12E_白衣女子",
+  "voice_revision": "9170b99452acadc41847abc00eae417ac1659dffb37188661790e739256740d2",
+  "cast_code": "E",
+  "model": "Qwen3-TTS-12Hz-1.7B-Base-4bit-37e955a1de",
+  "reference_sha256": "b3db17684a45a03050cfe2af23600221246d8d8b409193272a265bf650b89889",
+  "mix": null,
+  "pitch": 0,
+  "seed": 513,
+  "spoken": "画外对白",
+  "source_file": "剧集/第八十一回_无底洞杀猪盘/制作/v01/定声制作/配音记录/录音/SHOT-EP011-017_0.wav",
+  "source_sha256": "55c3956a416d6c9c32e442082250c8c906a845e03a4f50688d385516db601c32",
+  "take": "picked",
+  "tempo": 0.965,
+  "cut_silence_seconds": [
+    [
+      1.02,
+      1.18
+    ],
+    [
+      2.56,
+      2.63
+    ]
+  ],
+  "duration_ms": 3593.0,
+  "start_ms": 40,
+  "end_ms": 3520,
+  "pauses_ms": [
+    [
+      960,
+      1170
+    ],
+    [
+      2370,
+      2590
+    ]
+  ],
+  "sample_rate": 24000,
+  "channels": 1,
+  "lufs": -18.3,
+  "dBTP": -4.7,
+  "sha256": "1fdef12a735aaf3fd5e65d3c3427f3a78ef30a91081c6d3a032192d0dd67bc1f",
+  "target_ms": 4034,
+  "shot_ms": 4200,
+  "legacy_group": "52",
+  "selection": "画外保持自然断句及语速。"
+}

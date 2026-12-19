@@ -1,0 +1,93 @@
+{
+  "shot": "SHOT-EP009-006",
+  "key": "009-006",
+  "role": "鳜婆",
+  "original_text": "通天灵舟司！暴雪致八一八一停航，赔三百延误金！改对岸补舟，踏冰快走！",
+  "voice_id": "复试02-10D_鳜婆",
+  "voice_revision": "9170b99452acadc41847abc00eae417ac1659dffb37188661790e739256740d2",
+  "cast_code": "D",
+  "model": "Qwen3-TTS-12Hz-1.7B-Base-4bit-37e955a1de",
+  "reference_sha256": "7c3eb5cb9a072071074524bf876f75e01255250649c457c990965866ab2c9816",
+  "mix": null,
+  "pitch": -0.6,
+  "seed": 38,
+  "spoken": "画外对白",
+  "source_file": "剧集/第四十八回_通天河机票退改签/制作/v01/定声制作/配音记录/录音/SHOT-EP009-006_0.wav",
+  "source_sha256": "39c88704f98097ea9ef0df77b53062dab221ca2244c6f3357f76133e27a26e1e",
+  "take": "fit",
+  "tempo": 1.0797,
+  "cut_silence_seconds": [
+    [
+      1.14,
+      1.44
+    ],
+    [
+      2.41,
+      2.73
+    ],
+    [
+      3.89,
+      4.24
+    ],
+    [
+      5.77,
+      6.06
+    ],
+    [
+      7.16,
+      7.27
+    ]
+  ],
+  "duration_ms": 6443.0,
+  "start_ms": 40,
+  "end_ms": 6370,
+  "pauses_ms": [
+    [
+      990,
+      1130
+    ],
+    [
+      1900,
+      2030
+    ],
+    [
+      2980,
+      3100
+    ],
+    [
+      3730,
+      3840
+    ],
+    [
+      4380,
+      4530
+    ],
+    [
+      5400,
+      5530
+    ]
+  ],
+  "sample_rate": 24000,
+  "channels": 1,
+  "lufs": -18.3,
+  "dBTP": -1.7,
+  "sha256": "eeb4a5f9cd07fa983d6eec1f8951933d850bd67bdef8d75a02f06cfb2fbfbaa0",
+  "target_ms": 6367,
+  "shot_ms": 7000,
+  "legacy_group": "24",
+  "target_source": "EP008/定声制作/剪辑记录/定声时长需求.csv",
+  "target_clip": {
+    "id": "24",
+    "shot": "SHOT-EP009-006",
+    "name": "鳜婆",
+    "line": "通天灵舟司！暴雪致八一八一停航，赔三百延误金！改对岸补舟，踏冰快走！",
+    "when": "画外音",
+    "target_ms": "6367",
+    "s": "8",
+    "e": "199",
+    "voice_ms": "6390",
+    "ratio": "1.004"
+  },
+  "active_delta_ms": -37,
+  "selection": "按可见口型时窗调速，已复听及核对原句。"
+}

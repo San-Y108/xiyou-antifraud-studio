@@ -1,0 +1,342 @@
+{
+  "SHOT-EP005-001": {
+    "key": "005-001",
+    "shot": "SHOT-EP005-001",
+    "role": "假判官",
+    "voice_id": "试声04-JPA_假判官",
+    "original_text": "猪悟能！天河书院校园贷未注销，子时不清零，立黑生死簿！",
+    "wav": "干声/SHOT-EP005-001.wav",
+    "json": "干声/SHOT-EP005-001.json",
+    "asr": "配音记录/口述定位/SHOT-EP005-001.json",
+    "voice_check": "配音记录/声纹比对/SHOT-EP005-001.json",
+    "sha256": "d464ec45cd63d96c067f7f9eb1734e49486eed3332e37c61d634cda8a6b2ce2d",
+    "driver": "干声/SHOT-EP005-001.wav",
+    "driver_sha256": "d464ec45cd63d96c067f7f9eb1734e49486eed3332e37c61d634cda8a6b2ce2d",
+    "start_ms": 40,
+    "end_ms": 5720,
+    "pauses_ms": [
+      [
+        730,
+        850
+      ],
+      [
+        2320,
+        2440
+      ],
+      [
+        3170,
+        3320
+      ],
+      [
+        4410,
+        4560
+      ]
+    ],
+    "duration_ms": 5793.0,
+    "reason": "按原话复听表演与轻重音、末字收口，已核定声 ID"
+  },
+  "SHOT-EP005-002": {
+    "key": "005-002",
+    "shot": "SHOT-EP005-002",
+    "role": "八戒",
+    "voice_id": "复试02-01D_八戒",
+    "original_text": "俺刚拿仙籍考察帖，啥时借过校园贷？",
+    "wav": "干声/SHOT-EP005-002.wav",
+    "json": "干声/SHOT-EP005-002.json",
+    "asr": "配音记录/口述定位/SHOT-EP005-002.json",
+    "voice_check": "配音记录/声纹比对/SHOT-EP005-002.json",
+    "sha256": "2195042542320f6babd6994ccc664f929b98e5328ad22f63c4dcba76f891ec92",
+    "driver": "干声/SHOT-EP005-002.wav",
+    "driver_sha256": "2195042542320f6babd6994ccc664f929b98e5328ad22f63c4dcba76f891ec92",
+    "start_ms": 30,
+    "end_ms": 3850,
+    "pauses_ms": [
+      [
+        2010,
+        2120
+      ]
+    ],
+    "duration_ms": 3913.0,
+    "reason": "采用已选短句或完全相同的原句定声试读，已核哈希与时长"
+  },
+  "SHOT-EP005-003": {
+    "key": "005-003",
+    "shot": "SHOT-EP005-003",
+    "role": "假判官",
+    "voice_id": "试声04-JPA_假判官",
+    "original_text": "旧籍住址分毫不差！新规严查，误点也算，黑了征信考察立废！",
+    "wav": "干声/SHOT-EP005-003.wav",
+    "json": "干声/SHOT-EP005-003.json",
+    "asr": "配音记录/口述定位/SHOT-EP005-003.json",
+    "voice_check": "配音记录/声纹比对/SHOT-EP005-003.json",
+    "sha256": "ada669dc948ebec7d43e9dad60c54a8ebb382ce36fe24197392fcffe0216b88f",
+    "driver": "干声/SHOT-EP005-003.wav",
+    "driver_sha256": "ada669dc948ebec7d43e9dad60c54a8ebb382ce36fe24197392fcffe0216b88f",
+    "start_ms": 40,
+    "end_ms": 5740,
+    "pauses_ms": [
+      [
+        1740,
+        1870
+      ],
+      [
+        2860,
+        3010
+      ],
+      [
+        3810,
+        3900
+      ],
+      [
+        4770,
+        4890
+      ]
+    ],
+    "duration_ms": 5813.0,
+    "reason": "按原话复听表演与轻重音、末字收口，已核定声 ID"
+  },
+  "SHOT-EP005-004": {
+    "key": "005-004",
+    "shot": "SHOT-EP005-004",
+    "role": "八戒",
+    "voice_id": "复试02-01D_八戒",
+    "original_text": "坏了，当年贪嘴赊点心，莫非真误开了？",
+    "wav": "干声/SHOT-EP005-004.wav",
+    "json": "干声/SHOT-EP005-004.json",
+    "asr": "配音记录/口述定位/SHOT-EP005-004.json",
+    "voice_check": "配音记录/声纹比对/SHOT-EP005-004.json",
+    "sha256": "1122246e31cefe5b86f96c755d01cba7aba3cd45d320732917943d1771cdd6d6",
+    "driver": "干声/SHOT-EP005-004.wav",
+    "driver_sha256": "1122246e31cefe5b86f96c755d01cba7aba3cd45d320732917943d1771cdd6d6",
+    "start_ms": 50,
+    "end_ms": 3860,
+    "pauses_ms": [
+      [
+        390,
+        490
+      ],
+      [
+        2390,
+        2510
+      ]
+    ],
+    "duration_ms": 3933.0,
+    "reason": "采用已选短句或完全相同的原句定声试读，已核哈希与时长"
+  },
+  "SHOT-EP005-005": {
+    "key": "005-005",
+    "shot": "SHOT-EP005-005",
+    "role": "假判官",
+    "voice_id": "试声04-JPA_假判官",
+    "original_text": "别慌！旧学籍挂着三家钱庄额度，借空转入清零专户，验完秒退！",
+    "wav": "干声/SHOT-EP005-005.wav",
+    "json": "干声/SHOT-EP005-005.json",
+    "asr": "配音记录/口述定位/SHOT-EP005-005.json",
+    "voice_check": "配音记录/声纹比对/SHOT-EP005-005.json",
+    "sha256": "ca7b189c49efc97e51b49ea97820abea7ce13fd40bb5ff0cd83d66cc8823c1a9",
+    "driver": "干声/SHOT-EP005-005.wav",
+    "driver_sha256": "ca7b189c49efc97e51b49ea97820abea7ce13fd40bb5ff0cd83d66cc8823c1a9",
+    "start_ms": 30,
+    "end_ms": 5610,
+    "pauses_ms": [
+      [
+        480,
+        650
+      ],
+      [
+        2760,
+        2920
+      ],
+      [
+        4560,
+        4710
+      ]
+    ],
+    "duration_ms": 5682.96,
+    "reason": "采用已选短句或完全相同的原句定声试读，已核哈希与时长"
+  },
+  "SHOT-EP005-006": {
+    "key": "005-006",
+    "shot": "SHOT-EP005-006",
+    "role": "八戒",
+    "voice_id": "复试02-01D_八戒",
+    "original_text": "不花一文……那俺点！",
+    "wav": "干声/SHOT-EP005-006.wav",
+    "json": "干声/SHOT-EP005-006.json",
+    "asr": "配音记录/口述定位/SHOT-EP005-006.json",
+    "voice_check": "配音记录/声纹比对/SHOT-EP005-006.json",
+    "sha256": "551f22fc1fd597cd27e4b508578f0e5b4f7e24ee9ff85d95921116da847b8e7e",
+    "driver": "干声/SHOT-EP005-006.wav",
+    "driver_sha256": "551f22fc1fd597cd27e4b508578f0e5b4f7e24ee9ff85d95921116da847b8e7e",
+    "start_ms": 40,
+    "end_ms": 2070,
+    "pauses_ms": [
+      [
+        1020,
+        1250
+      ]
+    ],
+    "duration_ms": 2143.0,
+    "reason": "采用已选短句或完全相同的原句定声试读，已核哈希与时长"
+  },
+  "SHOT-EP005-008": {
+    "key": "005-008",
+    "shot": "SHOT-EP005-008",
+    "role": "假判官",
+    "voice_id": "试声04-JPA_假判官",
+    "original_text": "快点确认！再拖一息，墨笔落簿！",
+    "wav": "干声/SHOT-EP005-008.wav",
+    "json": "干声/SHOT-EP005-008.json",
+    "asr": "配音记录/口述定位/SHOT-EP005-008.json",
+    "voice_check": "配音记录/声纹比对/SHOT-EP005-008.json",
+    "sha256": "b9db1e827862e1557c3f1734d3ddd1ffe203a19616075caf84a08429a5375222",
+    "driver": "干声/SHOT-EP005-008.wav",
+    "driver_sha256": "b9db1e827862e1557c3f1734d3ddd1ffe203a19616075caf84a08429a5375222",
+    "start_ms": 40,
+    "end_ms": 2970,
+    "pauses_ms": [
+      [
+        850,
+        990
+      ],
+      [
+        1920,
+        2050
+      ]
+    ],
+    "duration_ms": 3033.04,
+    "reason": "采用已选短句或完全相同的原句定声试读，已核哈希与时长"
+  },
+  "SHOT-EP005-010": {
+    "key": "005-010",
+    "shot": "SHOT-EP005-010",
+    "role": "唐僧",
+    "voice_id": "复试02-03D_唐僧",
+    "original_text": "借三万六真债填假账，这叫销贷还是现借现送？",
+    "wav": "干声/SHOT-EP005-010.wav",
+    "json": "干声/SHOT-EP005-010.json",
+    "asr": "配音记录/口述定位/SHOT-EP005-010.json",
+    "voice_check": "配音记录/声纹比对/SHOT-EP005-010.json",
+    "sha256": "d2bdb9b454fe4b82adcbafa556e34358d474941ab110ec3cc2b895a9ff98d7f9",
+    "driver": "干声/SHOT-EP005-010.wav",
+    "driver_sha256": "d2bdb9b454fe4b82adcbafa556e34358d474941ab110ec3cc2b895a9ff98d7f9",
+    "start_ms": 40,
+    "end_ms": 3610,
+    "pauses_ms": [
+      [
+        1610,
+        1840
+      ],
+      [
+        2550,
+        2680
+      ]
+    ],
+    "duration_ms": 3683.0,
+    "reason": "采用已选短句或完全相同的原句定声试读，已核哈希与时长"
+  },
+  "SHOT-EP005-011": {
+    "key": "005-011",
+    "shot": "SHOT-EP005-011",
+    "role": "假判官",
+    "voice_id": "试声04-JPA_假判官",
+    "original_text": "少插嘴！敢拦阴司，一并勾黑生死簿！",
+    "wav": "干声/SHOT-EP005-011.wav",
+    "json": "干声/SHOT-EP005-011.json",
+    "asr": "配音记录/口述定位/SHOT-EP005-011.json",
+    "voice_check": "配音记录/声纹比对/SHOT-EP005-011.json",
+    "sha256": "77ffff35ac626395103cbeff50f06877362a53cb5a675c92635c867575dc793e",
+    "driver": "干声/SHOT-EP005-011.wav",
+    "driver_sha256": "77ffff35ac626395103cbeff50f06877362a53cb5a675c92635c867575dc793e",
+    "start_ms": 50,
+    "end_ms": 3420,
+    "pauses_ms": [
+      [
+        1840,
+        1960
+      ]
+    ],
+    "duration_ms": 3493.04,
+    "reason": "采用已选短句或完全相同的原句定声试读，已核哈希与时长"
+  },
+  "SHOT-EP005-012": {
+    "key": "005-012",
+    "shot": "SHOT-EP005-012",
+    "role": "悟空",
+    "voice_id": "选角01-02B",
+    "original_text": "假判官？老孙魂字一千三百五十号亲勾过簿，真判官见俺都抖！",
+    "wav": "配音记录/采用版/SHOT-EP005-012.wav",
+    "json": "配音记录/采用版/SHOT-EP005-012.json",
+    "asr": "配音记录/采用版/口述定位/SHOT-EP005-012.json",
+    "voice_check": "配音记录/声纹比对/SHOT-EP005-012_balanced.json",
+    "sha256": "4ad96f6fabc56c8adca0c44658689da14164505720da544bc0f69ad1b98be651",
+    "driver": "干声/SHOT-EP005-012.wav",
+    "driver_sha256": "7b2b7dbc44834c1fa3a74fe1420686ce1726c3c0dee712f9859e95fad3822ed3",
+    "start_ms": 40,
+    "end_ms": 5960,
+    "pauses_ms": [
+      [
+        3810,
+        3910
+      ]
+    ],
+    "duration_ms": 6013.0,
+    "reason": "悟空 B 按驱动声节奏分段校时，亲勾过簿复听及同音复核。"
+  },
+  "SHOT-EP005-014": {
+    "key": "005-014",
+    "shot": "SHOT-EP005-014",
+    "role": "沙僧",
+    "voice_id": "复试02-04D_沙僧",
+    "original_text": "征信归官方统管，谁都无权私改！勾簿是神话，借钱清额度全是诈骗！",
+    "wav": "干声/SHOT-EP005-014.wav",
+    "json": "干声/SHOT-EP005-014.json",
+    "asr": "配音记录/口述定位/SHOT-EP005-014.json",
+    "voice_check": "配音记录/声纹比对/SHOT-EP005-014.json",
+    "sha256": "430f1c2de048ed8f4d20216f159514df9061e2e6573d0b8ac35f7a5f7393f91d",
+    "driver": "干声/SHOT-EP005-014.wav",
+    "driver_sha256": "430f1c2de048ed8f4d20216f159514df9061e2e6573d0b8ac35f7a5f7393f91d",
+    "start_ms": 40,
+    "end_ms": 6240,
+    "pauses_ms": [
+      [
+        1420,
+        1660
+      ],
+      [
+        2900,
+        3120
+      ],
+      [
+        4090,
+        4320
+      ]
+    ],
+    "duration_ms": 6303.0,
+    "reason": "采用已选短句或完全相同的原句定声试读，已核哈希与时长"
+  },
+  "SHOT-EP005-016": {
+    "key": "005-016",
+    "shot": "SHOT-EP005-016",
+    "role": "八戒",
+    "voice_id": "复试02-01D_八戒",
+    "original_text": "幸亏没转出！往后谁提销贷改征信，直接挂断！",
+    "wav": "干声/SHOT-EP005-016.wav",
+    "json": "干声/SHOT-EP005-016.json",
+    "asr": "配音记录/口述定位/SHOT-EP005-016.json",
+    "voice_check": "配音记录/声纹比对/SHOT-EP005-016.json",
+    "sha256": "f8d62eb9a957135a0af9a83adcda33737cd7a5f88b90a9f7db78bd731548eed3",
+    "driver": "干声/SHOT-EP005-016.wav",
+    "driver_sha256": "f8d62eb9a957135a0af9a83adcda33737cd7a5f88b90a9f7db78bd731548eed3",
+    "start_ms": 40,
+    "end_ms": 4510,
+    "pauses_ms": [
+      [
+        3460,
+        3560
+      ]
+    ],
+    "duration_ms": 4573.0,
+    "reason": "采用已选短句或完全相同的原句定声试读，已核哈希与时长"
+  }
+}

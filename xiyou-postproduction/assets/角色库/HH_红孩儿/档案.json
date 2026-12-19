@@ -1,0 +1,253 @@
+{
+  "id": "HH",
+  "role": "红孩儿",
+  "alias": [
+    "圣婴大王",
+    "圣婴"
+  ],
+  "group": "第四十回",
+  "art": "已审",
+  "look": "二稿。鬓侧剃青、三簇冲天发、额心火纹、挑眉虎牙。绣金龙红兜肚，真身另加龙凤战裙，赤足。",
+  "direct": "001 佯哭求助，008 电话催促，010–012 脸色转狠，022 才露龙凤战裙和左手火尖枪，015 后段才戴箍，019 侧跪。全程同一音色。赤足须核五趾、脚踝、膝盖、接地与遮挡，禁用旧图。",
+  "images": [
+    {
+      "path": "剧集/第四十回_枯松涧代寄黄金/制作/v01/角色/红孩儿_装弱_二稿.png",
+      "purpose": "童态 · 装弱",
+      "approvedSha256": "0148b35e3a5388d4932734a0597b9564799f84ffed8bb1afcaa44930825bac55",
+      "sha256": "0148b35e3a5388d4932734a0597b9564799f84ffed8bb1afcaa44930825bac55"
+    },
+    {
+      "path": "剧集/第四十回_枯松涧代寄黄金/制作/v01/角色/红孩儿_兜肚发难_二稿.png",
+      "purpose": "010–012 · 只变表情",
+      "approvedSha256": "be451e47fa9767798e0ebae1a5a07cfccc2ea4068117d2d8eb2729b461326ed9",
+      "sha256": "be451e47fa9767798e0ebae1a5a07cfccc2ea4068117d2d8eb2729b461326ed9"
+    },
+    {
+      "path": "剧集/第四十回_枯松涧代寄黄金/制作/v01/角色/红孩儿_圣婴真身_二稿.png",
+      "purpose": "022、013、015 开镜 · 左手枪",
+      "approvedSha256": "f7706b1e551d32688ade40559fa6772ef1ff7d326a7f704a943dbe00afd2b5a5",
+      "sha256": "f7706b1e551d32688ade40559fa6772ef1ff7d326a7f704a943dbe00afd2b5a5"
+    },
+    {
+      "path": "剧集/第四十回_枯松涧代寄黄金/制作/v01/角色/红孩儿_伏法_二稿.png",
+      "purpose": "015 后段与 019 · 空手垂首",
+      "approvedSha256": "7e893a47f57963e1a90875d9cd09378cd245f19bb7091a0938132ec49d456cb7",
+      "sha256": "7e893a47f57963e1a90875d9cd09378cd245f19bb7091a0938132ec49d456cb7"
+    }
+  ],
+  "appears": [
+    "EP012"
+  ],
+  "artRecord": "剧集/第四十回_枯松涧代寄黄金/制作/v01/制片记录/本批批复.json",
+  "inspect": [
+    {
+      "label": "四态对照",
+      "path": "剧集/第四十回_枯松涧代寄黄金/制作/v01/送审/红孩儿_四态二稿.jpg"
+    },
+    {
+      "label": "足部复核",
+      "path": "剧集/第四十回_枯松涧代寄黄金/制作/v01/送审/红孩儿_足部复核.jpg"
+    }
+  ],
+  "voicestatus": "已选",
+  "lines": [
+    {
+      "集": "EP012",
+      "镜号": "SHOT-EP012-001",
+      "声源": "对白",
+      "角色": "红孩儿",
+      "原署名": "红孩儿",
+      "原句": "救命啊！山贼抢完包袱把俺吊树上，脚都摔崴啦！",
+      "声线ID": "试声04-HHA_红孩儿",
+      "状态": "成片已采用并复核",
+      "制片表": "剧集/第四十回_枯松涧代寄黄金/制作/v01/对白与浮窗表.csv"
+    },
+    {
+      "集": "EP012",
+      "镜号": "SHOT-EP012-003",
+      "声源": "对白",
+      "角色": "红孩儿",
+      "原署名": "红孩儿",
+      "原句": "家里急等足金救命，藏茶盒怕再遇贼！您接单钱秒到，给六百佣金！",
+      "声线ID": "试声04-HHA_红孩儿",
+      "状态": "成片已采用并复核",
+      "制片表": "剧集/第四十回_枯松涧代寄黄金/制作/v01/对白与浮窗表.csv"
+    },
+    {
+      "集": "EP012",
+      "镜号": "SHOT-EP012-008",
+      "声源": "画外音",
+      "角色": "红孩儿",
+      "原署名": "红孩儿",
+      "原句": "快交车夫！别拆盒、别多嘴！",
+      "声线ID": "试声04-HHA_红孩儿",
+      "状态": "成片已采用并复核",
+      "制片表": "剧集/第四十回_枯松涧代寄黄金/制作/v01/对白与浮窗表.csv"
+    },
+    {
+      "集": "EP012",
+      "镜号": "SHOT-EP012-022",
+      "声源": "对白",
+      "角色": "红孩儿",
+      "原署名": "红孩儿",
+      "原句": "拿了佣金上了贼船，还想脱身？赃款换足金，官府也查不着！",
+      "声线ID": "试声04-HHA_红孩儿",
+      "状态": "成片已采用并复核",
+      "制片表": "剧集/第四十回_枯松涧代寄黄金/制作/v01/对白与浮窗表.csv"
+    }
+  ],
+  "samples": [
+    {
+      "path": "xiyou-postproduction/assets/声线库/试声04/试听/HH_红孩儿_A_022_翻脸.wav",
+      "sha256": "227c298b0d31db8ed86a12949582d4ae6f264fcf8096bee491764a24c1ef3691",
+      "text": "拿了佣金上了贼船，还想脱身？赃款换足金，官府也查不着！",
+      "emotion": "翻脸"
+    },
+    {
+      "path": "xiyou-postproduction/assets/声线库/试声04/试听/HH_红孩儿_A_001_装哭.wav",
+      "sha256": "c3f2000c1e42d702f6ee3f33148c9a81f3d913e8a2a85eec3222403b27471081",
+      "text": "救命啊！山贼抢完包袱把俺吊树上，脚都摔崴啦！",
+      "emotion": "装哭"
+    }
+  ],
+  "auditionPage": "真假西游记_四人试声.html#HH",
+  "options": [
+    {
+      "id": "试声04-HHA_红孩儿",
+      "code": "A",
+      "description": "小霸王",
+      "actingNote": "童音亮，重音有棱角。听“还想脱身”怎么挑衅。",
+      "reference": {
+        "path": "xiyou-postproduction/assets/声线库/试声04/定音/HH_红孩儿_A.wav",
+        "sha256": "d1602e3f2d104891bba1be49068edb7e54d12e2b7d3b609374ac033eb7604533",
+        "text": "拿了佣金上了贼船，还想脱身？赃款换足金，官府也查不着！",
+        "shot": null,
+        "emotion": "定音参考"
+      },
+      "samples": [
+        {
+          "path": "xiyou-postproduction/assets/声线库/试声04/试听/HH_红孩儿_A_022_翻脸.wav",
+          "sha256": "227c298b0d31db8ed86a12949582d4ae6f264fcf8096bee491764a24c1ef3691",
+          "text": "拿了佣金上了贼船，还想脱身？赃款换足金，官府也查不着！",
+          "shot": "SHOT-EP012-022",
+          "emotion": "翻脸"
+        },
+        {
+          "path": "xiyou-postproduction/assets/声线库/试声04/试听/HH_红孩儿_A_001_装哭.wav",
+          "sha256": "c3f2000c1e42d702f6ee3f33148c9a81f3d913e8a2a85eec3222403b27471081",
+          "text": "救命啊！山贼抢完包袱把俺吊树上，脚都摔崴啦！",
+          "shot": "SHOT-EP012-001",
+          "emotion": "装哭"
+        }
+      ]
+    },
+    {
+      "id": "试声04-HHB_红孩儿",
+      "code": "B",
+      "description": "急脾气",
+      "actingNote": "气口短，像在压火。装哭时多一点喘息。",
+      "reference": {
+        "path": "xiyou-postproduction/assets/声线库/试声04/定音/HH_红孩儿_B.wav",
+        "sha256": "1d867b4f1f6fd49b0586e092af1f4804e40b1530005efe54e2abff9be431105f",
+        "text": "快交车夫！别拆盒、别多嘴！",
+        "shot": null,
+        "emotion": "定音参考"
+      },
+      "samples": [
+        {
+          "path": "xiyou-postproduction/assets/声线库/试声04/试听/HH_红孩儿_B_022_翻脸.wav",
+          "sha256": "d2c3cd87364f678b4809f3912f55b7c711c16d85a37a80efde3e632991d5b515",
+          "text": "拿了佣金上了贼船，还想脱身？赃款换足金，官府也查不着！",
+          "shot": "SHOT-EP012-022",
+          "emotion": "翻脸"
+        },
+        {
+          "path": "xiyou-postproduction/assets/声线库/试声04/试听/HH_红孩儿_B_001_装哭.wav",
+          "sha256": "887e8d4487d1a5579beedab5a047083ec250f621ef8063fc264dc1ec26f1be4f",
+          "text": "救命啊！山贼抢完包袱把俺吊树上，脚都摔崴啦！",
+          "shot": "SHOT-EP012-001",
+          "emotion": "装哭"
+        }
+      ]
+    },
+    {
+      "id": "试声04-HHC_红孩儿",
+      "code": "C",
+      "description": "笑里藏坏",
+      "actingNote": "声线偏低，先哄后诈。留意收尾的得意劲。",
+      "reference": {
+        "path": "xiyou-postproduction/assets/声线库/试声04/定音/HH_红孩儿_C.wav",
+        "sha256": "430db7dab75bb9663eac824e7e0825d49e20abc41908b45d6cafcda932670290",
+        "text": "拿了佣金上了贼船，还想脱身？赃款换足金，官府也查不着！",
+        "shot": null,
+        "emotion": "定音参考"
+      },
+      "samples": [
+        {
+          "path": "xiyou-postproduction/assets/声线库/试声04/试听/HH_红孩儿_C_022_翻脸.wav",
+          "sha256": "fbad8c885a28e2733e897a5d658c463cb664ef00e29d2b16d01f5667010552d0",
+          "text": "拿了佣金上了贼船，还想脱身？赃款换足金，官府也查不着！",
+          "shot": "SHOT-EP012-022",
+          "emotion": "翻脸"
+        },
+        {
+          "path": "xiyou-postproduction/assets/声线库/试声04/试听/HH_红孩儿_C_001_装哭.wav",
+          "sha256": "8ecdeda28731c0d5ef03a64b686f5c421dd19a5347ec004ae493f85728d703bf",
+          "text": "救命啊！山贼抢完包袱把俺吊树上，脚都摔崴啦！",
+          "shot": "SHOT-EP012-001",
+          "emotion": "装哭"
+        }
+      ]
+    }
+  ],
+  "voice_id": "试声04-HHA_红孩儿",
+  "description": "小霸王",
+  "code": "A",
+  "model": "Qwen3-TTS-12Hz-1.7B-Base-4bit-37e955a1de",
+  "pitch": -1.4,
+  "params": {
+    "seed": 2353,
+    "temperature": 0.72,
+    "top_p": 0.93,
+    "top_k": 45,
+    "repetition_penalty": 1.5
+  },
+  "confirmedAt": "2026-12-19T15:56:09.457075+08:00",
+  "voicefile": "xiyou-postproduction/assets/声线库/已确认.json",
+  "reference": {
+    "path": "xiyou-postproduction/assets/声线库/试声04/定音/HH_红孩儿_A.wav",
+    "sha256": "d1602e3f2d104891bba1be49068edb7e54d12e2b7d3b609374ac033eb7604533",
+    "text": "拿了佣金上了贼船，还想脱身？赃款换足金，官府也查不着！",
+    "source": "HH9",
+    "sourceMeta": {
+      "role": "HH",
+      "name": "红孩儿",
+      "model": "Qwen3-TTS-12Hz-1.7B-VoiceDesign-4bit-5c390979e4",
+      "seed": 317,
+      "text": "拿了佣金上了贼船，还想脱身？赃款换足金，官府也查不着！",
+      "shot": "SHOT-EP012-022",
+      "note": "狞笑",
+      "secs": 6.88,
+      "job": {
+        "role": "HH",
+        "tag": "HH9",
+        "shot": "022",
+        "seed": 317,
+        "prompt": "小男生童声，男孩子，九岁左右，活泼、有冲劲。野性十足，嚣张又有趣的语气，声音脆且明亮，像在瞪眼威胁别人。中国动画电影配音，标准普通话，台词紧凑、口齿清楚，只有一个人说话，干声。"
+      },
+      "params": {
+        "text": "拿了佣金上了贼船，还想脱身？赃款换足金，官府也查不着！",
+        "temperature": 0.78,
+        "top_k": 45,
+        "top_p": 0.93,
+        "repetition_penalty": 1.08,
+        "max_tokens": 216,
+        "verbose": false,
+        "instruct": "小男生童声，男孩子，九岁左右，活泼、有冲劲。野性十足，嚣张又有趣的语气，声音脆且明亮，像在瞪眼威胁别人。中国动画电影配音，标准普通话，台词紧凑、口齿清楚，只有一个人说话，干声。",
+        "language": "chinese"
+      },
+      "sha256": "f065e8b7b2e6354ec28afe63b6e03335b9a5a848e87158a08782d26dae22cb83"
+    }
+  },
+  "roleDir": "xiyou-postproduction/assets/角色库/HH_红孩儿"
+}

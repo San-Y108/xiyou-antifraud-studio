@@ -1,0 +1,52 @@
+{
+  "shot": "SHOT-EP011-030",
+  "key": "011-030",
+  "role": "悟空",
+  "original_text": "骗完呆子，还想再榨五千？",
+  "voice_id": "选角01-02B",
+  "voice_revision": "9170b99452acadc41847abc00eae417ac1659dffb37188661790e739256740d2",
+  "cast_code": "B",
+  "model": "Qwen3-TTS-12Hz-1.7B-CustomVoice-4bit-f35faf19b0",
+  "reference_sha256": null,
+  "mix": "Ryan*0.78+Eric*0.22",
+  "pitch": 0.6,
+  "seed": 469,
+  "spoken": "对白",
+  "source_file": "剧集/第八十一回_无底洞杀猪盘/制作/v01/定声制作/配音记录/录音/SHOT-EP011-030_1.wav",
+  "source_sha256": "f7a89d8610afe833485137930e69d64b9a83933fbe428939ea7cae4a44e7f86e",
+  "take": "fit1",
+  "tempo": 1.0454,
+  "cut_silence_seconds": [],
+  "duration_ms": 2083.0,
+  "start_ms": 40,
+  "end_ms": 2010,
+  "pauses_ms": [
+    [
+      830,
+      980
+    ]
+  ],
+  "sample_rate": 24000,
+  "channels": 1,
+  "lufs": -18.3,
+  "dBTP": -2.0,
+  "sha256": "16e0180fc9decb598ad5bc5305257453691b34e542ab769556ddecfc3e714292",
+  "target_ms": 1967,
+  "shot_ms": 2800,
+  "legacy_group": "53",
+  "target_source": "EP008/定声制作/剪辑记录/定声时长需求.csv",
+  "target_clip": {
+    "id": "53",
+    "shot": "SHOT-EP011-030",
+    "name": "悟空",
+    "line": "骗完呆子，还想再榨五千？",
+    "when": "画内",
+    "target_ms": "1967",
+    "s": "24",
+    "e": "83",
+    "voice_ms": "1990",
+    "ratio": "1.012"
+  },
+  "active_delta_ms": 3,
+  "selection": "原定声喝止语气重录，保留完整开头骗字。"
+}

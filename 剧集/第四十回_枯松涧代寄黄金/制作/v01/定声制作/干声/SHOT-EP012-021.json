@@ -1,0 +1,50 @@
+{
+  "shot": "SHOT-EP012-021",
+  "key": "012-021",
+  "role": "飞舆车夫",
+  "original_text": "慢着！一盒茶叶坠底发沉，还不随车去荒岭——开箱验视，我已报官！",
+  "voice_id": "试声04-CFA_飞舆车夫",
+  "voice_revision": "9170b99452acadc41847abc00eae417ac1659dffb37188661790e739256740d2",
+  "cast_code": "A",
+  "model": "Qwen3-TTS-12Hz-1.7B-Base-4bit-37e955a1de",
+  "reference_sha256": "2bc64dcadac55a2d11b60838c6b4d7d182e1c35b925f65f17a6a0a1a201077b8",
+  "mix": null,
+  "pitch": -1.5,
+  "seed": 1127,
+  "spoken": "对白",
+  "source_file": "xiyou-postproduction/assets/声线库/试声04/试听/CF_飞舆车夫_A_021_喝停.wav",
+  "source_sha256": "3ccec934eb6d1a1fab9cd0cd120c1a81706b1f079aae8ad60354a9ab8f492877",
+  "take": "picked",
+  "tempo": 1.0,
+  "cut_silence_seconds": [],
+  "duration_ms": 4813.0,
+  "start_ms": 30,
+  "end_ms": 4730,
+  "pauses_ms": [
+    [
+      340,
+      480
+    ],
+    [
+      1710,
+      1850
+    ],
+    [
+      2850,
+      2970
+    ],
+    [
+      3970,
+      4130
+    ]
+  ],
+  "sample_rate": 24000,
+  "channels": 1,
+  "lufs": -18.3,
+  "dBTP": -2.4,
+  "sha256": "3ccec934eb6d1a1fab9cd0cd120c1a81706b1f079aae8ad60354a9ab8f492877",
+  "target_ms": 5070,
+  "shot_ms": 5200,
+  "legacy_group": null,
+  "selection": "采用已选短句或完全相同的原句定声试读，已核哈希与时长"
+}

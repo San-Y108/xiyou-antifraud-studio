@@ -1,0 +1,598 @@
+{
+  "SHOT-EP011-001": {
+    "key": "011-001",
+    "shot": "SHOT-EP011-001",
+    "role": "白衣女子",
+    "voice_id": "复试02-12E_白衣女子",
+    "original_text": "轻点儿！底下还有半个我呢！",
+    "wav": "干声/SHOT-EP011-001.wav",
+    "json": "干声/SHOT-EP011-001.json",
+    "asr": "配音记录/口述定位/SHOT-EP011-001.json",
+    "voice_check": "配音记录/声纹比对/SHOT-EP011-001.json",
+    "sha256": "0d1e215ebdec6208da4912181c8fda665f2a63a1f3a6561c58169569516d5d31",
+    "driver": "干声/SHOT-EP011-001.wav",
+    "driver_sha256": "0d1e215ebdec6208da4912181c8fda665f2a63a1f3a6561c58169569516d5d31",
+    "start_ms": 40,
+    "end_ms": 2100,
+    "pauses_ms": [
+      [
+        590,
+        870
+      ]
+    ],
+    "duration_ms": 2173.0,
+    "reason": "按可见口型时窗校时，已复听及核对原句。"
+  },
+  "SHOT-EP011-002": {
+    "key": "011-002",
+    "shot": "SHOT-EP011-002",
+    "role": "白衣女子",
+    "voice_id": "复试02-12E_白衣女子",
+    "original_text": "恩公叫什么？",
+    "wav": "干声/SHOT-EP011-002.wav",
+    "json": "干声/SHOT-EP011-002.json",
+    "asr": "配音记录/口述定位/SHOT-EP011-002.json",
+    "voice_check": "配音记录/声纹比对/SHOT-EP011-002.json",
+    "sha256": "cb69725652dde33bb63598d05dc4470f7c6765771bc89c403e1903c6fe8b1853",
+    "driver": "干声/SHOT-EP011-002.wav",
+    "driver_sha256": "cb69725652dde33bb63598d05dc4470f7c6765771bc89c403e1903c6fe8b1853",
+    "start_ms": 40,
+    "end_ms": 1230,
+    "pauses_ms": [
+      [
+        510,
+        740
+      ]
+    ],
+    "duration_ms": 1303.0,
+    "reason": "按可见口型时窗校时，已复听及核对原句。"
+  },
+  "SHOT-EP011-003_01": {
+    "key": "011-003_01",
+    "shot": "SHOT-EP011-003",
+    "role": "八戒",
+    "voice_id": "复试02-01D_八戒",
+    "original_text": "他们都叫俺呆子。",
+    "wav": "干声/SHOT-EP011-003_01.wav",
+    "json": "干声/SHOT-EP011-003_01.json",
+    "asr": "配音记录/口述定位/SHOT-EP011-003_01.json",
+    "voice_check": "配音记录/声纹比对/SHOT-EP011-003_01.json",
+    "sha256": "f645f824f97fa6e6fbc47bcbce192f60cfffa839494996ca552c7a07b6efa3e9",
+    "driver": "干声/SHOT-EP011-003_01.wav",
+    "driver_sha256": "f645f824f97fa6e6fbc47bcbce192f60cfffa839494996ca552c7a07b6efa3e9",
+    "start_ms": 40,
+    "end_ms": 1410,
+    "pauses_ms": [],
+    "duration_ms": 1473.0,
+    "reason": "按可见口型时窗校时，已复听及核对原句。"
+  },
+  "SHOT-EP011-003_02": {
+    "key": "011-003_02",
+    "shot": "SHOT-EP011-003",
+    "role": "白衣女子",
+    "voice_id": "复试02-12E_白衣女子",
+    "original_text": "我问的是你的名字。",
+    "wav": "配音记录/采用版/SHOT-EP011-003_02.wav",
+    "json": "配音记录/采用版/SHOT-EP011-003_02.json",
+    "asr": "配音记录/采用版/口述定位/SHOT-EP011-003_02.json",
+    "voice_check": "配音记录/声纹比对/SHOT-EP011-003_02_ask.json",
+    "sha256": "2280ee0ff122c6315354502b31d1a4276706c7550f214c2554fa47c58466a496",
+    "driver": "干声/SHOT-EP011-003_02.wav",
+    "driver_sha256": "af2fae6aca694ce62ba3b9f940a1acd26d88a7700fd56a1b87d91427e29778a6",
+    "start_ms": 30,
+    "end_ms": 1830,
+    "pauses_ms": [
+      [
+        900,
+        1060
+      ]
+    ],
+    "duration_ms": 1893.04,
+    "reason": "白衣女子重录，去除开口前叹气，首字直入。"
+  },
+  "SHOT-EP011-003_03": {
+    "key": "011-003_03",
+    "shot": "SHOT-EP011-003",
+    "role": "八戒",
+    "voice_id": "复试02-01D_八戒",
+    "original_text": "……悟能。",
+    "wav": "干声/SHOT-EP011-003_03.wav",
+    "json": "干声/SHOT-EP011-003_03.json",
+    "asr": "配音记录/口述定位/SHOT-EP011-003_03.json",
+    "voice_check": "配音记录/声纹比对/SHOT-EP011-003_03.json",
+    "sha256": "90acb0450975f4e1a3b9d83351366edded7599b1e099e9e6fc092b23deb7165b",
+    "driver": "干声/SHOT-EP011-003_03.wav",
+    "driver_sha256": "90acb0450975f4e1a3b9d83351366edded7599b1e099e9e6fc092b23deb7165b",
+    "start_ms": 210,
+    "end_ms": 920,
+    "pauses_ms": [],
+    "duration_ms": 1023.0,
+    "reason": "保留原定声自然低沉的悟能，碰口型调整至710毫秒。"
+  },
+  "SHOT-EP011-029": {
+    "key": "011-029",
+    "shot": "SHOT-EP011-029",
+    "role": "白衣女子",
+    "voice_id": "复试02-12E_白衣女子",
+    "original_text": "悟能，寺规避嫌我不敢见人，谁给你留饭呀？",
+    "wav": "干声/SHOT-EP011-029.wav",
+    "json": "干声/SHOT-EP011-029.json",
+    "asr": "配音记录/口述定位/SHOT-EP011-029.json",
+    "voice_check": "配音记录/声纹比对/SHOT-EP011-029.json",
+    "sha256": "dafbd0e793430b21b7073fe65913801e4fe06835ec198620335ea8b235ea359d",
+    "driver": "干声/SHOT-EP011-029.wav",
+    "driver_sha256": "dafbd0e793430b21b7073fe65913801e4fe06835ec198620335ea8b235ea359d",
+    "start_ms": 40,
+    "end_ms": 3830,
+    "pauses_ms": [
+      [
+        620,
+        720
+      ],
+      [
+        2370,
+        2480
+      ]
+    ],
+    "duration_ms": 3893.0,
+    "reason": "按可见口型时窗校时，已复听及核对原句。"
+  },
+  "SHOT-EP011-007_01": {
+    "key": "011-007_01",
+    "shot": "SHOT-EP011-007",
+    "role": "八戒",
+    "voice_id": "复试02-01D_八戒",
+    "original_text": "你咋知道俺爱吃糖包？",
+    "wav": "干声/SHOT-EP011-007_01.wav",
+    "json": "干声/SHOT-EP011-007_01.json",
+    "asr": "配音记录/口述定位/SHOT-EP011-007_01.json",
+    "voice_check": "配音记录/声纹比对/SHOT-EP011-007_01.json",
+    "sha256": "bc03ee30a766d0d8178e332762aa77fcbed7b53df519feecde4be1183876fdf4",
+    "driver": "干声/SHOT-EP011-007_01.wav",
+    "driver_sha256": "bc03ee30a766d0d8178e332762aa77fcbed7b53df519feecde4be1183876fdf4",
+    "start_ms": 130,
+    "end_ms": 1750,
+    "pauses_ms": [],
+    "duration_ms": 1813.0,
+    "reason": "按可见口型时窗校时，已复听及核对原句。"
+  },
+  "SHOT-EP011-007_02": {
+    "key": "011-007_02",
+    "shot": "SHOT-EP011-007",
+    "role": "白衣女子",
+    "voice_id": "复试02-12E_白衣女子",
+    "original_text": "嘘，趁热吃。",
+    "wav": "干声/SHOT-EP011-007_02.wav",
+    "json": "干声/SHOT-EP011-007_02.json",
+    "asr": "配音记录/口述定位/SHOT-EP011-007_02.json",
+    "voice_check": "配音记录/声纹比对/SHOT-EP011-007_02.json",
+    "sha256": "8f072c32b019fa5bbf0dcdf7d66fe342d7e7fecec9168c50fb82fd3e314b1346",
+    "driver": "干声/SHOT-EP011-007_02.wav",
+    "driver_sha256": "8f072c32b019fa5bbf0dcdf7d66fe342d7e7fecec9168c50fb82fd3e314b1346",
+    "start_ms": 50,
+    "end_ms": 1420,
+    "pauses_ms": [
+      [
+        580,
+        710
+      ]
+    ],
+    "duration_ms": 1483.0,
+    "reason": "按可见口型时窗校时，已复听及核对原句。"
+  },
+  "SHOT-EP011-008_01": {
+    "key": "011-008_01",
+    "shot": "SHOT-EP011-008",
+    "role": "白衣女子",
+    "voice_id": "复试02-12E_白衣女子",
+    "original_text": "取完经，高老庄给我也留间房？",
+    "wav": "干声/SHOT-EP011-008_01.wav",
+    "json": "干声/SHOT-EP011-008_01.json",
+    "asr": "配音记录/口述定位/SHOT-EP011-008_01.json",
+    "voice_check": "配音记录/声纹比对/SHOT-EP011-008_01.json",
+    "sha256": "eca6e3ed9228a7602db84e1cd2fb04107f1ae903711776e4257fdc0f362e69b6",
+    "driver": "干声/SHOT-EP011-008_01.wav",
+    "driver_sha256": "eca6e3ed9228a7602db84e1cd2fb04107f1ae903711776e4257fdc0f362e69b6",
+    "start_ms": 40,
+    "end_ms": 2740,
+    "pauses_ms": [
+      [
+        800,
+        1050
+      ]
+    ],
+    "duration_ms": 2803.0,
+    "reason": "按可见口型时窗校时，已复听及核对原句。"
+  },
+  "SHOT-EP011-008_02": {
+    "key": "011-008_02",
+    "shot": "SHOT-EP011-008",
+    "role": "八戒",
+    "voice_id": "复试02-01D_八戒",
+    "original_text": "俺那点私房，只够买扇门。",
+    "wav": "干声/SHOT-EP011-008_02.wav",
+    "json": "干声/SHOT-EP011-008_02.json",
+    "asr": "配音记录/口述定位/SHOT-EP011-008_02.json",
+    "voice_check": "配音记录/声纹比对/SHOT-EP011-008_02.json",
+    "sha256": "38dcd4fa0fd84240a2749bf5321e4ea4ed2bb561d8e69c4657c1366576ead2e9",
+    "driver": "干声/SHOT-EP011-008_02.wav",
+    "driver_sha256": "38dcd4fa0fd84240a2749bf5321e4ea4ed2bb561d8e69c4657c1366576ead2e9",
+    "start_ms": 40,
+    "end_ms": 2870,
+    "pauses_ms": [
+      [
+        1240,
+        1510
+      ]
+    ],
+    "duration_ms": 2933.0,
+    "reason": "按可见口型时窗校时，已复听及核对原句。"
+  },
+  "SHOT-EP011-010": {
+    "key": "011-010",
+    "shot": "SHOT-EP011-010",
+    "role": "白衣女子",
+    "voice_id": "复试02-12E_白衣女子",
+    "original_text": "傻悟能，我在灵石阁掌过账，知结算漏洞，先投百枚攒家底！",
+    "wav": "干声/SHOT-EP011-010.wav",
+    "json": "干声/SHOT-EP011-010.json",
+    "asr": "配音记录/口述定位/SHOT-EP011-010.json",
+    "voice_check": "配音记录/声纹比对/SHOT-EP011-010.json",
+    "sha256": "983c3630bbf885de918a2d51be328e60786860651d1f6fab28fdab02f97f6835",
+    "driver": "干声/SHOT-EP011-010.wav",
+    "driver_sha256": "983c3630bbf885de918a2d51be328e60786860651d1f6fab28fdab02f97f6835",
+    "start_ms": 40,
+    "end_ms": 5340,
+    "pauses_ms": [
+      [
+        870,
+        1050
+      ],
+      [
+        2450,
+        2670
+      ],
+      [
+        3650,
+        3880
+      ]
+    ],
+    "duration_ms": 5403.0,
+    "reason": "按可见口型时窗校时，已复听及核对原句。"
+  },
+  "SHOT-EP011-011_01": {
+    "key": "011-011_01",
+    "shot": "SHOT-EP011-011",
+    "role": "八戒",
+    "voice_id": "复试02-01D_八戒",
+    "original_text": "真能提出来？",
+    "wav": "干声/SHOT-EP011-011_01.wav",
+    "json": "干声/SHOT-EP011-011_01.json",
+    "asr": "配音记录/口述定位/SHOT-EP011-011_01.json",
+    "voice_check": "配音记录/声纹比对/SHOT-EP011-011_01.json",
+    "sha256": "14056d4708b30ca1aa20ac8958bef18c80ce17b7f3571a0937d148387f5d5bf8",
+    "driver": "干声/SHOT-EP011-011_01.wav",
+    "driver_sha256": "14056d4708b30ca1aa20ac8958bef18c80ce17b7f3571a0937d148387f5d5bf8",
+    "start_ms": 40,
+    "end_ms": 1110,
+    "pauses_ms": [],
+    "duration_ms": 1172.96,
+    "reason": "按可见口型时窗校时，已复听及核对原句。"
+  },
+  "SHOT-EP011-011_02": {
+    "key": "011-011_02",
+    "shot": "SHOT-EP011-011",
+    "role": "白衣女子",
+    "voice_id": "复试02-12E_白衣女子",
+    "original_text": "现在就提，我等你。",
+    "wav": "干声/SHOT-EP011-011_02.wav",
+    "json": "干声/SHOT-EP011-011_02.json",
+    "asr": "配音记录/口述定位/SHOT-EP011-011_02.json",
+    "voice_check": "配音记录/声纹比对/SHOT-EP011-011_02.json",
+    "sha256": "4166a05e9bd6dc927d5052517c184f36db3b561b08f090f050fb79836084d018",
+    "driver": "干声/SHOT-EP011-011_02.wav",
+    "driver_sha256": "4166a05e9bd6dc927d5052517c184f36db3b561b08f090f050fb79836084d018",
+    "start_ms": 40,
+    "end_ms": 1650,
+    "pauses_ms": [
+      [
+        840,
+        1130
+      ]
+    ],
+    "duration_ms": 1733.0,
+    "reason": "按可见口型时窗校时，已复听及核对原句。"
+  },
+  "SHOT-EP011-012": {
+    "key": "011-012",
+    "shot": "SHOT-EP011-012",
+    "role": "八戒",
+    "voice_id": "复试02-01D_八戒",
+    "original_text": "真多了五十！",
+    "wav": "干声/SHOT-EP011-012.wav",
+    "json": "干声/SHOT-EP011-012.json",
+    "asr": "配音记录/口述定位/SHOT-EP011-012.json",
+    "voice_check": "配音记录/声纹比对/SHOT-EP011-012.json",
+    "sha256": "cf4dcf12927bdb193611cde8b4b7ad823b096d60667a6fad20a6d06c1af1c1c6",
+    "driver": "干声/SHOT-EP011-012.wav",
+    "driver_sha256": "cf4dcf12927bdb193611cde8b4b7ad823b096d60667a6fad20a6d06c1af1c1c6",
+    "start_ms": 50,
+    "end_ms": 1140,
+    "pauses_ms": [],
+    "duration_ms": 1202.96,
+    "reason": "按可见口型时窗校时，已复听及核对原句。"
+  },
+  "SHOT-EP011-013": {
+    "key": "011-013",
+    "shot": "SHOT-EP011-013",
+    "role": "白衣女子",
+    "voice_id": "复试02-12E_白衣女子",
+    "original_text": "漏洞今晚关！凑两万灵石，明儿就有家！",
+    "wav": "干声/SHOT-EP011-013.wav",
+    "json": "干声/SHOT-EP011-013.json",
+    "asr": "配音记录/口述定位/SHOT-EP011-013.json",
+    "voice_check": "配音记录/声纹比对/SHOT-EP011-013.json",
+    "sha256": "53af16289cc0b1b35c67f2c887430297f0de521191ae83ff4f9a74dd9e4c7418",
+    "driver": "干声/SHOT-EP011-013.wav",
+    "driver_sha256": "53af16289cc0b1b35c67f2c887430297f0de521191ae83ff4f9a74dd9e4c7418",
+    "start_ms": 30,
+    "end_ms": 3550,
+    "pauses_ms": [
+      [
+        1080,
+        1230
+      ],
+      [
+        2430,
+        2570
+      ]
+    ],
+    "duration_ms": 3623.0,
+    "reason": "按可见口型时窗校时，已复听及核对原句。"
+  },
+  "SHOT-EP011-014": {
+    "key": "011-014",
+    "shot": "SHOT-EP011-014",
+    "role": "八戒",
+    "voice_id": "复试02-01D_八戒",
+    "original_text": "就借一宿，天亮翻倍还！",
+    "wav": "干声/SHOT-EP011-014.wav",
+    "json": "干声/SHOT-EP011-014.json",
+    "asr": "配音记录/口述定位/SHOT-EP011-014.json",
+    "voice_check": "配音记录/声纹比对/SHOT-EP011-014.json",
+    "sha256": "2a2c6a99aa583b0c0e92c5db283eec0d664c94fbcf9c05677c5fb0162bd19116",
+    "driver": "干声/SHOT-EP011-014.wav",
+    "driver_sha256": "2a2c6a99aa583b0c0e92c5db283eec0d664c94fbcf9c05677c5fb0162bd19116",
+    "start_ms": 40,
+    "end_ms": 1900,
+    "pauses_ms": [],
+    "duration_ms": 1973.0,
+    "reason": "按可见口型时窗校时，已复听及核对原句。"
+  },
+  "SHOT-EP011-016": {
+    "key": "011-016",
+    "shot": "SHOT-EP011-016",
+    "role": "八戒",
+    "voice_id": "复试02-01D_八戒",
+    "original_text": "从那二十万里扣呀！",
+    "wav": "干声/SHOT-EP011-016.wav",
+    "json": "干声/SHOT-EP011-016.json",
+    "asr": "配音记录/口述定位/SHOT-EP011-016.json",
+    "voice_check": "配音记录/声纹比对/SHOT-EP011-016.json",
+    "sha256": "6051834f9fc60024e18415f80dc8f7da90ead0c914fdf9e88e40aad4120d7276",
+    "driver": "干声/SHOT-EP011-016.wav",
+    "driver_sha256": "6051834f9fc60024e18415f80dc8f7da90ead0c914fdf9e88e40aad4120d7276",
+    "start_ms": 40,
+    "end_ms": 1940,
+    "pauses_ms": [],
+    "duration_ms": 2002.96,
+    "reason": "按可见口型时窗校时，已复听及核对原句。"
+  },
+  "SHOT-EP011-017": {
+    "key": "011-017",
+    "shot": "SHOT-EP011-017",
+    "role": "白衣女子",
+    "voice_id": "复试02-12E_白衣女子",
+    "original_text": "规矩扣不了！再转五千解冻，不然全作废！",
+    "wav": "干声/SHOT-EP011-017.wav",
+    "json": "干声/SHOT-EP011-017.json",
+    "asr": "配音记录/口述定位/SHOT-EP011-017.json",
+    "voice_check": "配音记录/声纹比对/SHOT-EP011-017.json",
+    "sha256": "1fdef12a735aaf3fd5e65d3c3427f3a78ef30a91081c6d3a032192d0dd67bc1f",
+    "driver": "干声/SHOT-EP011-017.wav",
+    "driver_sha256": "1fdef12a735aaf3fd5e65d3c3427f3a78ef30a91081c6d3a032192d0dd67bc1f",
+    "start_ms": 40,
+    "end_ms": 3520,
+    "pauses_ms": [
+      [
+        960,
+        1170
+      ],
+      [
+        2370,
+        2590
+      ]
+    ],
+    "duration_ms": 3593.0,
+    "reason": "画外保持自然断句及语速。"
+  },
+  "SHOT-EP011-030": {
+    "key": "011-030",
+    "shot": "SHOT-EP011-030",
+    "role": "悟空",
+    "voice_id": "选角01-02B",
+    "original_text": "骗完呆子，还想再榨五千？",
+    "wav": "干声/SHOT-EP011-030.wav",
+    "json": "干声/SHOT-EP011-030.json",
+    "asr": "配音记录/口述定位/SHOT-EP011-030.json",
+    "voice_check": "配音记录/声纹比对/SHOT-EP011-030.json",
+    "sha256": "16e0180fc9decb598ad5bc5305257453691b34e542ab769556ddecfc3e714292",
+    "driver": "干声/SHOT-EP011-030.wav",
+    "driver_sha256": "16e0180fc9decb598ad5bc5305257453691b34e542ab769556ddecfc3e714292",
+    "start_ms": 40,
+    "end_ms": 2010,
+    "pauses_ms": [
+      [
+        830,
+        980
+      ]
+    ],
+    "duration_ms": 2083.0,
+    "reason": "原定声喝止语气重录，保留完整开头骗字。"
+  },
+  "SHOT-EP011-021": {
+    "key": "011-021",
+    "shot": "SHOT-EP011-021",
+    "role": "白衣女子",
+    "voice_id": "复试02-12E_白衣女子",
+    "original_text": "……明儿咱就有家了。",
+    "wav": "干声/SHOT-EP011-021.wav",
+    "json": "干声/SHOT-EP011-021.json",
+    "asr": "配音记录/口述定位/SHOT-EP011-021.json",
+    "voice_check": "配音记录/声纹比对/SHOT-EP011-021.json",
+    "sha256": "effb10e5aa4ed0b1bd8ce89b323754a8864763b2446fb6e73c34e5c2c1b16601",
+    "driver": "干声/SHOT-EP011-021.wav",
+    "driver_sha256": "effb10e5aa4ed0b1bd8ce89b323754a8864763b2446fb6e73c34e5c2c1b16601",
+    "start_ms": 40,
+    "end_ms": 1320,
+    "pauses_ms": [],
+    "duration_ms": 1393.0,
+    "reason": "按可见口型时窗校时，已复听及核对原句。"
+  },
+  "SHOT-EP011-022": {
+    "key": "011-022",
+    "shot": "SHOT-EP011-022",
+    "role": "八戒",
+    "voice_id": "复试02-01D_八戒",
+    "original_text": "那你……倒是回来呀。",
+    "wav": "干声/SHOT-EP011-022.wav",
+    "json": "干声/SHOT-EP011-022.json",
+    "asr": "配音记录/口述定位/SHOT-EP011-022.json",
+    "voice_check": "配音记录/声纹比对/SHOT-EP011-022.json",
+    "sha256": "d7812c6d57bbf9343f094334f01073596dbc9937c950d176a085bfbb29bd0121",
+    "driver": "干声/SHOT-EP011-022.wav",
+    "driver_sha256": "d7812c6d57bbf9343f094334f01073596dbc9937c950d176a085bfbb29bd0121",
+    "start_ms": 40,
+    "end_ms": 2090,
+    "pauses_ms": [
+      [
+        730,
+        920
+      ]
+    ],
+    "duration_ms": 2153.0,
+    "reason": "按可见口型时窗校时，已复听及核对原句。"
+  },
+  "SHOT-EP011-023": {
+    "key": "011-023",
+    "shot": "SHOT-EP011-023",
+    "role": "八戒",
+    "voice_id": "复试02-01D_八戒",
+    "original_text": "前两晚的粥……也是你？",
+    "wav": "干声/SHOT-EP011-023.wav",
+    "json": "干声/SHOT-EP011-023.json",
+    "asr": "配音记录/口述定位/SHOT-EP011-023.json",
+    "voice_check": "配音记录/声纹比对/SHOT-EP011-023.json",
+    "sha256": "36b1839c567beccc748a1460da7b395bd0407322824a1bba117004a6144757e2",
+    "driver": "干声/SHOT-EP011-023.wav",
+    "driver_sha256": "36b1839c567beccc748a1460da7b395bd0407322824a1bba117004a6144757e2",
+    "start_ms": 40,
+    "end_ms": 2200,
+    "pauses_ms": [
+      [
+        1120,
+        1310
+      ]
+    ],
+    "duration_ms": 2273.0,
+    "reason": "按可见口型时窗校时，已复听及核对原句。"
+  },
+  "SHOT-EP011-024": {
+    "key": "011-024",
+    "shot": "SHOT-EP011-024",
+    "role": "悟空",
+    "voice_id": "选角01-02B",
+    "original_text": "嗯。今儿也捎了俩糖包。",
+    "wav": "干声/SHOT-EP011-024.wav",
+    "json": "干声/SHOT-EP011-024.json",
+    "asr": "配音记录/口述定位/SHOT-EP011-024.json",
+    "voice_check": "配音记录/声纹比对/SHOT-EP011-024.json",
+    "sha256": "9249cebf692ecfa76ece3eb68889b5f89de4fe5b39ffd9f6406d5451fa06695d",
+    "driver": "干声/SHOT-EP011-024.wav",
+    "driver_sha256": "9249cebf692ecfa76ece3eb68889b5f89de4fe5b39ffd9f6406d5451fa06695d",
+    "start_ms": 40,
+    "end_ms": 2270,
+    "pauses_ms": [
+      [
+        370,
+        570
+      ],
+      [
+        1020,
+        1220
+      ]
+    ],
+    "duration_ms": 2332.96,
+    "reason": "按可见口型时窗校时，已复听及核对原句。"
+  },
+  "SHOT-EP011-026": {
+    "key": "011-026",
+    "shot": "SHOT-EP011-026",
+    "role": "八戒",
+    "voice_id": "复试02-01D_八戒",
+    "original_text": "盘缠叫俺搭进去了……绝不补税，留证报案，亏空俺挑担赔！",
+    "wav": "干声/SHOT-EP011-026.wav",
+    "json": "干声/SHOT-EP011-026.json",
+    "asr": "配音记录/口述定位/SHOT-EP011-026.json",
+    "voice_check": "配音记录/声纹比对/SHOT-EP011-026.json",
+    "sha256": "c245e8c79185a188e9ffb7d258d4c497944c74b10d9cc9ce422e6c330d721a0d",
+    "driver": "干声/SHOT-EP011-026.wav",
+    "driver_sha256": "c245e8c79185a188e9ffb7d258d4c497944c74b10d9cc9ce422e6c330d721a0d",
+    "start_ms": 40,
+    "end_ms": 5240,
+    "pauses_ms": [
+      [
+        570,
+        660
+      ],
+      [
+        1660,
+        1790
+      ],
+      [
+        2690,
+        2810
+      ],
+      [
+        3650,
+        3770
+      ]
+    ],
+    "duration_ms": 5313.0,
+    "reason": "按可见口型时窗校时，已复听及核对原句。"
+  },
+  "SHOT-EP011-027": {
+    "key": "011-027",
+    "shot": "SHOT-EP011-027",
+    "role": "沙僧",
+    "voice_id": "复试02-04D_沙僧",
+    "original_text": "留好凭据，咱一块报案。",
+    "wav": "干声/SHOT-EP011-027.wav",
+    "json": "干声/SHOT-EP011-027.json",
+    "asr": "配音记录/口述定位/SHOT-EP011-027.json",
+    "voice_check": "配音记录/声纹比对/SHOT-EP011-027.json",
+    "sha256": "6e7f9cae43b6f85297cba0ccaa508ed274433625b126170470be56f86679a2d5",
+    "driver": "干声/SHOT-EP011-027.wav",
+    "driver_sha256": "6e7f9cae43b6f85297cba0ccaa508ed274433625b126170470be56f86679a2d5",
+    "start_ms": 70,
+    "end_ms": 2260,
+    "pauses_ms": [
+      [
+        1010,
+        1330
+      ]
+    ],
+    "duration_ms": 2332.96,
+    "reason": "按可见口型时窗校时，已复听及核对原句。"
+  }
+}

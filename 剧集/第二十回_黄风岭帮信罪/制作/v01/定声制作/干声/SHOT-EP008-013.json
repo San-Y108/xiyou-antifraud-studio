@@ -1,0 +1,52 @@
+{
+  "shot": "SHOT-EP008-013",
+  "key": "008-013",
+  "role": "高才",
+  "original_text": "扫东家码转四千九百五，剩五十归您！",
+  "voice_id": "复试02-05D_高才",
+  "voice_revision": "9170b99452acadc41847abc00eae417ac1659dffb37188661790e739256740d2",
+  "cast_code": "D",
+  "model": "Qwen3-TTS-12Hz-1.7B-Base-4bit-37e955a1de",
+  "reference_sha256": "8e8939959896bcc9876d12e3b72531153d644a7d7b95f183c7f8172a7b8c0876",
+  "mix": null,
+  "pitch": 0,
+  "seed": 33,
+  "spoken": "画外对白",
+  "source_file": "剧集/第二十回_黄风岭帮信罪/制作/v01/定声制作/配音记录/录音/SHOT-EP008-013_0.wav",
+  "source_sha256": "7e4046aba301796f0c2ab6a9d2309bc41e48aac9d25bca6faacab830f1781c81",
+  "take": "fit",
+  "tempo": 0.9961,
+  "cut_silence_seconds": [],
+  "duration_ms": 3723.0,
+  "start_ms": 40,
+  "end_ms": 3660,
+  "pauses_ms": [
+    [
+      1160,
+      1260
+    ]
+  ],
+  "sample_rate": 24000,
+  "channels": 1,
+  "lufs": -18.3,
+  "dBTP": -2.9,
+  "sha256": "ccd942182691c0a309e1f828ca264d95a8cf3e367af63f3250b04475ca269294",
+  "target_ms": 3633,
+  "shot_ms": 4400,
+  "legacy_group": "12",
+  "target_source": "EP008/定声制作/剪辑记录/定声时长需求.csv",
+  "target_clip": {
+    "id": "12",
+    "shot": "SHOT-EP008-013",
+    "name": "高才",
+    "line": "扫东家码转四千九百五，剩五十归您！",
+    "when": "画外音",
+    "target_ms": "3633",
+    "s": "4",
+    "e": "113",
+    "voice_ms": "3650",
+    "ratio": "1.005"
+  },
+  "active_delta_ms": -13,
+  "selection": "按可见口型时窗调速，已复听及核对原句。"
+}

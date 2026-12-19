@@ -1,0 +1,42 @@
+{
+  "shot": "SHOT-EP005-008",
+  "key": "005-008",
+  "role": "假判官",
+  "original_text": "快点确认！再拖一息，墨笔落簿！",
+  "voice_id": "试声04-JPA_假判官",
+  "voice_revision": "9170b99452acadc41847abc00eae417ac1659dffb37188661790e739256740d2",
+  "cast_code": "A",
+  "model": "Qwen3-TTS-12Hz-1.7B-Base-4bit-37e955a1de",
+  "reference_sha256": "d3da0cd0c62000d763cbe4628407cc6c7681a6bbd190167d08851fb0246dcbb3",
+  "mix": null,
+  "pitch": -0.45,
+  "seed": 2386,
+  "spoken": "画外音",
+  "source_file": "xiyou-postproduction/assets/声线库/试声04/试听/JP_假判官_A_008_急催.wav",
+  "source_sha256": "b9db1e827862e1557c3f1734d3ddd1ffe203a19616075caf84a08429a5375222",
+  "take": "picked",
+  "tempo": 1.0,
+  "cut_silence_seconds": [],
+  "duration_ms": 3033.04,
+  "start_ms": 40,
+  "end_ms": 2970,
+  "pauses_ms": [
+    [
+      850,
+      990
+    ],
+    [
+      1920,
+      2050
+    ]
+  ],
+  "sample_rate": 24000,
+  "channels": 1,
+  "lufs": -18.3,
+  "dBTP": -2.2,
+  "sha256": "b9db1e827862e1557c3f1734d3ddd1ffe203a19616075caf84a08429a5375222",
+  "target_ms": 3270,
+  "shot_ms": 3400,
+  "legacy_group": null,
+  "selection": "采用已选短句或完全相同的原句定声试读，已核哈希与时长"
+}

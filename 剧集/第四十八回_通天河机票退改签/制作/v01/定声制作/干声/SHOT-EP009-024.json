@@ -1,0 +1,69 @@
+{
+  "shot": "SHOT-EP009-024",
+  "key": "009-024",
+  "role": "八戒",
+  "original_text": "贪三百差点喂鱼！走，回灵舟台登舟！",
+  "voice_id": "复试02-01D_八戒",
+  "voice_revision": "9170b99452acadc41847abc00eae417ac1659dffb37188661790e739256740d2",
+  "cast_code": "D",
+  "model": "Qwen3-TTS-12Hz-1.7B-Base-4bit-37e955a1de",
+  "reference_sha256": "6ac65baccd9b1e2b781bf218c56206e668fc972b9ca94fd64df9480077135141",
+  "mix": null,
+  "pitch": 0,
+  "seed": 364,
+  "spoken": "对白",
+  "source_file": "剧集/第四十八回_通天河机票退改签/制作/v01/定声制作/配音记录/录音/SHOT-EP009-024_1.wav",
+  "source_sha256": "6cb60b1ace0061e415426f5c22c20cbf49cc6e8dc03ccebc094c21a944d3dde0",
+  "take": "fit1",
+  "tempo": 1.107,
+  "cut_silence_seconds": [
+    [
+      2.033,
+      2.417
+    ],
+    [
+      2.803,
+      3.178
+    ],
+    [
+      4.162,
+      4.197
+    ]
+  ],
+  "duration_ms": 3513.0,
+  "start_ms": 30,
+  "end_ms": 3450,
+  "pauses_ms": [
+    [
+      1780,
+      1890
+    ],
+    [
+      3020,
+      3120
+    ]
+  ],
+  "sample_rate": 24000,
+  "channels": 1,
+  "lufs": -18.3,
+  "dBTP": -3.8,
+  "sha256": "98f5d6151c7a85dde883702925f142689d8f1a776f3a464688ed01e0f93778b6",
+  "target_ms": 3433,
+  "shot_ms": 5000,
+  "legacy_group": "34",
+  "target_source": "EP008/定声制作/剪辑记录/定声时长需求.csv",
+  "target_clip": {
+    "id": "34",
+    "shot": "SHOT-EP009-024",
+    "name": "八戒",
+    "line": "贪三百差点喂鱼！走，回灵舟台登舟！",
+    "when": "画内",
+    "target_ms": "3433",
+    "s": "2",
+    "e": "105",
+    "voice_ms": "3910",
+    "ratio": "1.139"
+  },
+  "active_delta_ms": -13,
+  "selection": "按可见口型时窗调速，已复听及核对原句。"
+}

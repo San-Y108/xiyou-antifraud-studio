@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="zh-CN">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light">
+<title>真假西游记 · 四位新角色试声</title>
+<style>
+:root{--paper:#f6f2e9;--green:#153b36;--ink:#192e2b;--dim:#635e55;--bronze:#a4452d;--edge:#ded5c6;--song:'Songti SC','STSong','SimSun',serif}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.5 -apple-system,BlinkMacSystemFont,'PingFang SC',sans-serif}
+button{font:inherit;cursor:pointer;border:1px solid var(--edge);background:transparent;color:inherit;border-radius:8px;padding:9px 14px}button:hover:not(:disabled){border-color:#897154}button:focus-visible,a:focus-visible{outline:3px solid #ca9136;outline-offset:3px}button:disabled{opacity:.46;cursor:default}
+a{color:inherit;text-underline-offset:4px}.shell{width:min(1136px,93vw);margin:auto}.row,header .shell,.bar,.footrow,.footctrl,.lineactions,.choice,.options,.intro{display:flex;gap:14px;align-items:center}header{background:var(--green);color:#fff9eb}header .shell, .bar,.footrow{justify-content:space-between}header .shell{padding:16px 0}header b{font:700 24px var(--song);letter-spacing:4px}header a,header span{font-size:13px;color:#f6e8cd}header .stamp{display:inline-grid;place-items:center;width:34px;height:34px;background:#ab4e37;color:#fffbe9;border:2px solid #b76650;outline:1px solid #ebaf85;outline-offset:-4px;font:700 13px var(--song);border-radius:5px}main{padding:24px 0 30px}.meta{font-size:13px;color:var(--dim)}.bar h1{font:700 29px/1.2 var(--song);letter-spacing:1px;margin:0 0 6px}.pill{font-size:13px;white-space:nowrap;border-radius:40px;padding:5px 12px;background:#e7e5d8;color:#234a44}.bar strong{color:var(--bronze);font:700 25px Georgia,serif}.rolebar{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:18px 0}
+.rolebar button{text-align:left;padding:8px;display:flex;align-items:center;gap:10px;min-width:0;background:#fdfbf5}.rolebar button[aria-current=true]{background:var(--green);color:white;border-color:var(--green)}.rolebar img{display:block;width:46px;height:49px;object-fit:cover;object-position:50% 17%;border-radius:5px}.rolebar b{flex:1;font-size:16px}.rolebar i{font:700 16px Georgia;color:var(--bronze);padding-right:5px}.rolebar button[aria-current=true] i{color:#ffd28c}.rolebar small{display:block;font-size:11px;font-weight:400;opacity:.8}
+.material{display:grid;grid-template-columns:278px minmax(0,1fr);gap:31px;margin-bottom:20px}
+figure{margin:0;overflow:hidden;border-radius:9px;background:#153531;position:relative;display:flex;align-items:center;justify-content:center;min-height:396px}figure img{width:100%;height:100%;position:absolute;inset:0;object-fit:cover;object-position:50% 19%}figcaption{position:absolute;z-index:1;bottom:0;left:0;right:0;padding:55px 20px 15px;background:linear-gradient(transparent,rgba(16,28,27,.88));color:#fff8e7}.chapter{font-size:12px;letter-spacing:2px}#hero{font:700 30px var(--song)}.bar .lineactions,.lineactions{flex-wrap:wrap;gap:8px}.lineactions button,.options button{padding:6px 12px;font-size:14px}.options{gap:7px;flex-wrap:wrap}.options button.on{border-color:var(--green);background:var(--green);color:#fffefa}.tip{font-size:13px;line-height:1.5;margin:5px 0 0;color:var(--dim)}
+#quote{font:700 clamp(20px,1.86vw,25px)/1.55 var(--song);margin:10px 0 5px;min-height:40px;letter-spacing:.55px}#ref{color:var(--bronze);border-color:#cbac94}.intro{justify-content:space-between;flex-wrap:wrap;gap:9px;margin:13px 0 11px}.intro b{font-weight:600;font-size:14px}.lineactions .main,.main{border-color:var(--green);background:var(--green);color:#fffdfa}
+.choice{display:grid;grid-template-columns:43px minmax(125px,1.25fr) minmax(90px,1fr) 41px 84px;gap:12px;padding:11px 13px;background:#fffcf6;border:1px solid var(--edge);border-radius:10px;margin:8px 0;position:relative}
+.choice .label b{display:block;font-size:16px}.label b i{font:700 17px Georgia;color:var(--bronze);margin-right:11px}.choice .label small{display:block;color:var(--dim);font-size:12px;line-height:1.5;margin-top:3px}
+.choice .play{display:grid;place-items:center;background:var(--green);width:40px;height:40px;border-radius:50%;padding:0;border:none;color:#fffbef}
+.play svg{width:21px;height:21px;fill:currentColor}.choice.playing{border-color:#b15e40}.choice.playing .play{background:var(--bronze)}
+.choice .pick{border-color:#b9ad9d;white-space:nowrap;padding:8px 5px;font-size:14px}.choice .pick[aria-pressed=true]{background:var(--green);border-color:var(--green);color:white}.choice.chosen{border-color:var(--green);background:#edf3ea}
+.choice time{font:13px Georgia;font-variant-numeric:tabular-nums;color:var(--dim)}.wave{width:100%;padding:0;height:39px;border:0;background:transparent;display:flex;align-items:center;gap:2px}.wave i{display:block;flex:1;background:#9aad9e;min-width:0;border-radius:2px}.wave i.done{background:#a94831}.choice.playing .wave i:not(.done){background:#dbc3a9}
+#status{min-height:22px;font-size:13px;color:#8d3d25;margin:8px 0}.footer{border-top:1px solid #c9bdaa;padding:16px 0}.footrow{flex-wrap:wrap}.footctrl{gap:8px;flex-wrap:wrap}.footrow strong{letter-spacing:.25px}.footrow button{padding:8px 15px;font-size:14px}#result{font-weight:600}#hint{font-size:12px;color:var(--dim);margin-top:5px}.footrow .sub{flex:1;min-width:250px}
+dialog{padding:24px;max-width:90vw;background:var(--paper);border:1px solid var(--edge);border-radius:12px;color:var(--green)}dialog h2{font:700 24px var(--song);margin:0 0 12px}dialog::backdrop{background:#101d1ad0}dialog p{max-width:370px}dialog .row{justify-content:flex-end}#picklist{font-size:18px}#feedback{color:#92422a;font-size:13px}
+@media(max-width:1000px){.material{grid-template-columns:225px minmax(0,1fr);gap:20px}.choice{grid-template-columns:40px minmax(150px,1.2fr) minmax(78px,1fr) 37px 71px;gap:8px;padding:10px}.wave{gap:1px}}
+@media(max-width:820px){.material{grid-template-columns:1fr;gap:12px}figure{min-height:160px;max-height:210px}figure img{width:39%;right:0;left:auto;object-fit:cover;object-position:50% 18%}figcaption{padding:15px 22px;top:0;right:26%;background:linear-gradient(90deg,#153531 0,#153531 82%,transparent);display:flex;flex-direction:column;justify-content:center}.rolebar b{font-size:14px}.rolebar button{gap:6px}.rolebar img{width:34px;height:40px}.rolebar{gap:6px}.footctrl{flex:1}.footctrl button{flex:1;white-space:nowrap}.bar h1{font-size:25px}}
+@media(max-width:640px){header b{font-size:18px;letter-spacing:2px}header .stamp,header span,.rolebar small{display:none}header .shell{padding:14px 0}.bar h1{font-size:23px}.meta{font-size:12px}.pill{padding:4px 9px}.rolebar{margin:12px 0}.rolebar button{padding:8px 2px 6px;gap:3px;flex-wrap:wrap;justify-content:center}.rolebar b{text-align:center;flex:0 0 100%;font-size:13px}.rolebar i{position:absolute;right:4px;top:2px;font-size:14px;padding:0}.rolebar button{position:relative}.rolebar img{width:39px;height:39px}.rolebar button[aria-current=true] b{font-weight:700}
+main{padding:16px 0 10px}.intro{margin:10px 0 7px;gap:5px}.intro b{display:none}figure{min-height:126px}.bar strong{font-size:20px}#hero{font-size:27px}.chapter{font-size:11px}.material{gap:10px;margin:0}.bar .lineactions,.lineactions,.options{gap:6px}.options button,.lineactions button{padding:6px 10px;font-size:13px}#quote{font-size:19px;min-height:0}#caption{letter-spacing:0}.tip{font-size:12px}.choice{grid-template-columns:37px minmax(0,1fr) 68px;gap:7px 11px;padding:10px}.choice .play{width:36px;height:36px;grid-area:1/1}.label{grid-area:1/2}.choice .label b{font-size:15px}.choice .label small{font-size:12px}.choice time{grid-area:2/1;text-align:center;font-size:12px}.choice .pick{grid-area:1/3/3/4}.choice .wave{grid-area:2/2;height:20px;min-width:0}.footctrl{width:100%;gap:4px}.footctrl button{padding:8px 5px;font-size:13px}.footrow .sub{flex:auto}.row{gap:8px}.footrow{gap:10px}.footer{padding-top:11px}#status{margin:5px 0}}
+</style></head>
+<body>
+<header><div class="shell"><div class="row"><span class="stamp">声</span><b>真假西游记</b><span>系列声线　/　试声 04</span></div><a id="archive">全部角色 ↗</a></div></header>
+<main class="shell">
+<div class="bar"><div><h1>四位新角色试声</h1><div class="meta">同一句原台词，三种演法。点击播放，满意再选。</div></div><span class="pill"><strong id="count">0</strong> / 4 已选</span></div>
+<nav aria-label="按角色选择" class="rolebar"></nav>
+<div class="material"><figure><img id="portrait" alt=""><figcaption><div id="caption" class="chapter"></div><div id="hero"></div></figcaption></figure>
+<div><div class="options" id="tabs"></div><div id="quote"></div><div class="tip" id="note"></div>
+<div class="intro"><b>对比同一段台词</b><div class="lineactions"><button id="ref">听第七十三回</button><button id="pair">连听不同情绪</button><button class="main" id="trio">依次听 A / B / C</button></div></div>
+<div id="options"></div><div id="status" aria-live="polite"></div></div></div>
+<section class="footer"><div class="footrow"><div class="sub"><div id="result"></div><div id="hint"></div></div><div class="footctrl"><button id="review">连听已选</button><button id="copy">复制选择</button><button id="save" class="main">导出选择</button></div></div><div id="feedback" aria-live="polite"></div></section>
+</main><dialog id="confirm"><h2>确认角色声线</h2><p id="picklist"></p><p id="explain"></p><div class="row"><button id="cancel">再听听</button><button id="submit" class="main"></button></div></dialog>
+<script>
+const pack=/*DATA*/{},roles=pack.roles,$=s=>document.querySelector(s),all=s=>[...document.querySelectorAll(s)],online=location.hostname==='127.0.0.1',storage='xiyou-four-'+pack.digest+(online?'-online':'-offline')
+let i=0,l=0,rev='',saved={},temp={},mode='',serial=0,ready=false,player=new Audio()
+const svg=t=>'<svg aria-hidden="true" viewBox="0 0 24 24"><path d="'+(t?'M6 5h4v14H6zM14 5h4v14h-4z':'M7 4v16l13-8z')+'"/></svg>'
+const picked=()=>roles.filter(r=>temp[r.name]&&r.items.some(t=>t.code===temp[r.name]))
+const changed=()=>picked().filter(r=>temp[r.name]!==saved[r.name])
+const payload=rs=>Object.fromEntries(rs.map(r=>[r.name,temp[r.name]]))
+const describe=rs=>rs.map(r=>r.name+' '+temp[r.name]).join('，')
+const status=s=>$('#status').textContent=s
+const feedback=s=>$('#feedback').textContent=s
+const picture=(r,m)=>r.photos[Math.min(m,r.photos.length-1)]
+function jsonGet(k){try{return JSON.parse(localStorage.getItem(k))}catch{return null}}
+function memo(){try{localStorage.setItem(storage,JSON.stringify({rev,choices:temp}))}catch{}}
+function refresh(){
+ const r=roles[i],n=picked().length
+ $('#count').textContent=n;$('#result').textContent=n?describe(picked()):'还没有选定声线'
+ $('#hint').textContent=online?'确认保存后写入本机人物档案。不会开拍或扣费。':'复制选择发回对话，或导出选择单。此页面不会写入人物档案。'
+ all('nav button').forEach((x,j)=>{let v=temp[roles[j].name];x.setAttribute('aria-current',i===j);x.querySelector('i').textContent=v||''})
+ all('.choice').forEach((x,j)=>{let t=r.items[j],on=t.code===temp[r.name],b=x.querySelector('.pick');b.setAttribute('aria-pressed',on);b.textContent=on?(saved[r.name]===t.code?'已确认':'已选 '+t.code):'选 '+t.code;b.disabled=!ready;x.classList.toggle('chosen',on)})
+ $('#review').disabled=$('#copy').disabled=!n
+ $('#save').disabled=!ready||!n||online&&!changed().length
+ $('#save').textContent=online?'保存到工作流':'导出选择'
+ $('#trio').textContent=mode==='abc'?'停止连听':'依次听 A / B / C'
+ $('#pair').textContent=mode==='pair'?'停止连听':'连听不同情绪'
+ $('#review').textContent=mode==='review'?'停止连听':'连听已选'
+ $('#ref').textContent=mode==='ref'?'停止对照':'听第七十三回'
+}
+function draw(){
+ const r=roles[i]
+ $('#portrait').src=picture(r,l);$('#portrait').alt=r.name;$('#hero').textContent=r.name;$('#caption').textContent=r.chapter+'　·　'+r.shots[l].slice(5)
+ $('#quote').textContent='“'+r.lines[l]+'”'
+ $('#note').textContent=r.hints[l]
+ $('#tabs').innerHTML=r.types.map((t,k)=>'<button class="'+(k===l?'on':'')+'" aria-pressed="'+(k===l)+'">'+t+'</button>').join('')
+ all('#tabs button').forEach((x,j)=>x.onclick=()=>move(i,j))
+ $('#pair').hidden=r.lines.length===1;$('#ref').hidden=!r.ref
+ $('#options').innerHTML=r.items.map((v,k)=>{let f=v.files[l];return '<div class="choice"><button class="play" aria-label="播放 '+r.name+v.code+'">'+svg(false)+'</button><div class="label"><b><i>'+v.code+'</i>'+v.label+'</b><small>'+v.note+'</small></div><button class="wave" aria-label="从指定位置播放 '+v.code+'">'+f.peaks.map(a=>'<i style="height:'+Math.max(10,Math.round(95*a))+'%"></i>').join('')+'</button><time>'+f.length.toFixed(1)+' s</time><button class="pick" aria-label="选择 '+r.name+v.code+'"></button></div>'}).join('')
+ all('.choice').forEach((x,j)=>{
+  x.querySelector('.pick').onclick=()=>{if(!ready)return;const code=r.items[j].code;if(temp[r.name]===code){if(saved[r.name])temp[r.name]=saved[r.name];else delete temp[r.name]}else temp[r.name]=code
+   memo();refresh();feedback('');if(!mode)status(temp[r.name]?r.name+'　'+temp[r.name]+(saved[r.name]===temp[r.name]?'　已确认':'　暂选'):'已撤销暂选')}
+  x.querySelector('.play').onclick=()=>x.classList.contains('playing')?stop():play([[i,j,l]],'one')
+  x.querySelector('.wave').onclick=e=>{let b=e.currentTarget.getBoundingClientRect();play([[i,j,l]],'one',e.detail?Math.min(.98,Math.max(0,(e.clientX-b.left)/b.width)):0)}
+ })
+ refresh()
+}
+function stop(){serial++;player.onended=player.onerror=player.ontimeupdate=null;player.pause();mode='';all('.choice.playing').forEach(el=>{el.classList.remove('playing');el.querySelector('.play').innerHTML=svg(false)});refresh();status('')}
+function move(n,k=0){stop();i=n;l=k;draw();if(i!==undefined)history.replaceState(null,'','#'+roles[i].id)}
+function play(seq,kind,offset=0){
+ if(kind===mode&&kind!=='one')return stop()
+ stop();mode=kind;const id=serial
+ function next(){
+  if(id!==serial)return
+  if(!seq.length){stop();status('试听结束');return}
+  let [n,k,m]=seq.shift();i=n;l=m;draw()
+  let r=roles[n],v=r.items[k],f=kind==='ref'?r.ref:v.files[m],el=all('.choice')[k]
+  if(kind!=='ref'){el.classList.add('playing');el.querySelector('.play').innerHTML=svg(true)}
+  status(kind==='ref'?'第七十三回 · 观音旧声对照':'正在试听　'+r.name+' '+v.code+'　·　'+r.types[m])
+  player.src=f.audio;player.currentTime=offset*f.length;offset=0
+  const bars=[...el.querySelectorAll('.wave i')]
+  player.ontimeupdate=()=>{if(id===serial&&kind!=='ref')bars.forEach((b,j)=>b.classList.toggle('done',j/bars.length<player.currentTime/f.length))}
+  const err=()=>{if(id===serial){stop();status('请用浏览器打开本地页面后重新播放。')}}
+  player.onended=()=>setTimeout(next,seq.length?400:0);player.onerror=err;player.play().catch(err)
+ }
+ next()
+}
+$('nav').innerHTML=roles.map(r=>'<button><img alt="" src="'+r.photos[0]+'"><b>'+r.name+'<small>'+r.chapter+'</small></b><i></i></button>').join('')
+all('nav button').forEach((el,j)=>el.onclick=()=>move(j))
+$('#trio').onclick=()=>play(roles[i].items.map((v,j)=>[i,j,l]),'abc')
+$('#pair').onclick=()=>play(roles[i].items.flatMap((v,j)=>roles[i].types.map((x,k)=>[i,j,k])),'pair')
+$('#ref').onclick=()=>play([[i,0,0]],'ref')
+$('#review').onclick=()=>play(picked().map(r=>[roles.indexOf(r),r.items.findIndex(x=>x.code===temp[r.name]),0]),'review')
+$('#copy').onclick=async()=>{let t=describe(picked());try{await navigator.clipboard.writeText(t);feedback('已复制，可直接发回对话。')}catch{prompt('复制以下选择',t)}}
+$('#archive').href=online?'all':'真假西游记_角色选声.html'
+$('#save').onclick=()=>{stop();$('#picklist').textContent=describe(online?changed():picked());$('#explain').textContent=online?'只更新上述角色的确认记录。未选择的角色保持原样。此操作不会提交动画。':'导出本次选择的编号，发回对话后再写入本机档案。';$('#submit').textContent=online?'确认保存':'下载选择单';$('#confirm').showModal()}
+$('#cancel').onclick=()=>$('#confirm').close()
+$('#submit').onclick=async()=>{
+ $('#confirm').close();let obj={digest:pack.digest,rev,choices:payload(online?changed():picked())}
+ if(!online){let a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(obj,null,2)],{type:'application/json'}));a.download='真假西游记_四人选声.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),3000);feedback('已导出。请将选择单发回对话。');return}
+ ready=false;refresh()
+ try{const r=await fetch('save',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({...obj,rev})}),s=await r.json()
+ if(!r.ok){ready=true;throw Error(s.error||'请刷新后再试')}
+ saved=s.choices;rev=s.rev;temp=Object.fromEntries(roles.filter(x=>saved[x.name]).map(x=>[x.name,saved[x.name]]));ready=true;memo();feedback(s.warning||'已保存。已更新本机角色选声和档案，开拍仍需确认。')}
+ catch(e){feedback('保存失败，'+e.message+'。可复制选择发回对话。')}refresh()
+}
+addEventListener('keydown',e=>{if($('#confirm').open)return;if(e.key==='Escape')stop()})
+;(async()=>{try{
+ if(online){let r=await fetch('state'),st=await r.json();if(!r.ok||st.digest!==pack.digest)throw Error('选声版本有变化');saved=st.choices;rev=st.rev}
+ else{saved=pack.saved;rev=pack.rev}
+ let d=jsonGet(storage)
+ for(const r of roles){let x=d?.rev===rev?d.choices?.[r.name]:null;x=x||saved[r.name];if(r.items.some(z=>z.code===x))temp[r.name]=x}
+ i=Math.max(0,roles.findIndex(r=>r.id===location.hash.slice(1)));ready=true;draw()
+ }catch{draw();feedback('未能读取当前档案，请关闭后从工作区重新打开。')}})()
+</script></body></html>

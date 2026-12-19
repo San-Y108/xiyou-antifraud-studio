@@ -1,0 +1,46 @@
+{
+  "shot": "SHOT-EP012-001",
+  "key": "012-001",
+  "role": "红孩儿",
+  "original_text": "救命啊！山贼抢完包袱把俺吊树上，脚都摔崴啦！",
+  "voice_id": "试声04-HHA_红孩儿",
+  "voice_revision": "9170b99452acadc41847abc00eae417ac1659dffb37188661790e739256740d2",
+  "cast_code": "A",
+  "model": "Qwen3-TTS-12Hz-1.7B-Base-4bit-37e955a1de",
+  "reference_sha256": "d1602e3f2d104891bba1be49068edb7e54d12e2b7d3b609374ac033eb7604533",
+  "mix": null,
+  "pitch": -1.4,
+  "seed": 2353,
+  "spoken": "对白",
+  "source_file": "xiyou-postproduction/assets/声线库/试声04/试听/HH_红孩儿_A_001_装哭.wav",
+  "source_sha256": "c3f2000c1e42d702f6ee3f33148c9a81f3d913e8a2a85eec3222403b27471081",
+  "take": "picked",
+  "tempo": 1.0,
+  "cut_silence_seconds": [],
+  "duration_ms": 4303.0,
+  "start_ms": 40,
+  "end_ms": 4230,
+  "pauses_ms": [
+    [
+      730,
+      820
+    ],
+    [
+      2160,
+      2250
+    ],
+    [
+      3130,
+      3240
+    ]
+  ],
+  "sample_rate": 24000,
+  "channels": 1,
+  "lufs": -18.3,
+  "dBTP": -4.4,
+  "sha256": "c3f2000c1e42d702f6ee3f33148c9a81f3d913e8a2a85eec3222403b27471081",
+  "target_ms": 4270,
+  "shot_ms": 4400,
+  "legacy_group": null,
+  "selection": "采用已选短句或完全相同的原句定声试读，已核哈希与时长"
+}

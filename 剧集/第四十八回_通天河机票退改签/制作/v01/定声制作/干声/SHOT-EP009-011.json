@@ -1,0 +1,52 @@
+{
+  "shot": "SHOT-EP009-011",
+  "key": "009-011",
+  "role": "鳜婆",
+  "original_text": "开灵石钱包验额度，赔款秒到！",
+  "voice_id": "复试02-10D_鳜婆",
+  "voice_revision": "9170b99452acadc41847abc00eae417ac1659dffb37188661790e739256740d2",
+  "cast_code": "D",
+  "model": "Qwen3-TTS-12Hz-1.7B-Base-4bit-37e955a1de",
+  "reference_sha256": "7c3eb5cb9a072071074524bf876f75e01255250649c457c990965866ab2c9816",
+  "mix": null,
+  "pitch": -0.6,
+  "seed": 38,
+  "spoken": "对白",
+  "source_file": "xiyou-postproduction/assets/声线库/复试02/试听/10D_鳜婆_诱导.wav",
+  "source_sha256": "abdccc66b2774d39adf0422eec028a08ef9b9e20c1219bc166fa93cf903fbb7d",
+  "take": "clip",
+  "tempo": 0.82,
+  "cut_silence_seconds": [],
+  "duration_ms": 3383.04,
+  "start_ms": 40,
+  "end_ms": 3320,
+  "pauses_ms": [
+    [
+      1890,
+      2210
+    ]
+  ],
+  "sample_rate": 24000,
+  "channels": 1,
+  "lufs": -18.3,
+  "dBTP": -2.2,
+  "sha256": "a761e067adb3d24ce080b61eb6e29c67bea9f20b9de9551291d586913b1c062a",
+  "target_ms": 3267,
+  "shot_ms": 4000,
+  "legacy_group": "28",
+  "target_source": "EP008/定声制作/剪辑记录/定声时长需求.csv",
+  "target_clip": {
+    "id": "28",
+    "shot": "SHOT-EP009-011",
+    "name": "鳜婆",
+    "line": "开灵石钱包验额度，赔款秒到！",
+    "when": "画内",
+    "target_ms": "3267",
+    "s": "0",
+    "e": "98",
+    "voice_ms": "2710",
+    "ratio": "0.83"
+  },
+  "active_delta_ms": 13,
+  "selection": "按可见口型时窗调速，已复听及核对原句。"
+}

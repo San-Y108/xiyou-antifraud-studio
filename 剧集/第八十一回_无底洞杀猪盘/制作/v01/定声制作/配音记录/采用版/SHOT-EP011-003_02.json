@@ -1,0 +1,45 @@
+{
+  "shot": "SHOT-EP011-003",
+  "key": "011-003_02",
+  "role": "白衣女子",
+  "original_text": "我问的是你的名字。",
+  "voice_id": "复试02-12E_白衣女子",
+  "voice_revision": "9170b99452acadc41847abc00eae417ac1659dffb37188661790e739256740d2",
+  "cast_code": "E",
+  "model": "Qwen3-TTS-12Hz-1.7B-Base-4bit-37e955a1de",
+  "reference_sha256": "b3db17684a45a03050cfe2af23600221246d8d8b409193272a265bf650b89889",
+  "mix": null,
+  "pitch": 0,
+  "seed": 1392,
+  "spoken": "对白",
+  "source_file": "剧集/第八十一回_无底洞杀猪盘/制作/v01/定声制作/配音记录/录音/SHOT-EP011-003_02_3.wav",
+  "source_sha256": "0e95d3900b1de2ce8d67770c94b71f66f8585a950e79438ba174e7cf549b58bf",
+  "take": "ask",
+  "tempo": 0.865,
+  "cut_silence_seconds": [
+    [
+      0.854,
+      1.076
+    ]
+  ],
+  "duration_ms": 1893.04,
+  "start_ms": 30,
+  "end_ms": 1830,
+  "pauses_ms": [
+    [
+      900,
+      1060
+    ]
+  ],
+  "sample_rate": 24000,
+  "channels": 1,
+  "lufs": -18.3,
+  "dBTP": -5.5,
+  "sha256": "2280ee0ff122c6315354502b31d1a4276706c7550f214c2554fa47c58466a496",
+  "target_ms": 1800,
+  "shot_ms": 5400,
+  "legacy_group": "38",
+  "selection": "白衣女子重录，去除开口前叹气，首字直入。",
+  "driver_sha256": "af2fae6aca694ce62ba3b9f940a1acd26d88a7700fd56a1b87d91427e29778a6",
+  "source_take": "配音记录/试听/SHOT-EP011-003_02_ask.wav"
+}

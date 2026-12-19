@@ -1,0 +1,2129 @@
+{
+  "root": "所有 path 相对于项目根目录。以已确认.json 控制定声，成片干声仅供对照。",
+  "voiceRevision": "9170b99452acadc41847abc00eae417ac1659dffb37188661790e739256740d2",
+  "castRevision": "207fd9b94e60641c38ada3c5a386e420729cd79dabd7a6a6ae163fb84bd2abcc",
+  "baselineRevision": "f3474cabd88bbfa6b7f4e94c701828cc5bc73efcf3838977c9855a962f8b6bb5",
+  "alias": {
+    "悟空": "悟空",
+    "WK": "悟空",
+    "孙悟空": "悟空",
+    "行者": "悟空",
+    "孙行者": "悟空",
+    "大圣": "悟空",
+    "敲木鱼小和尚（悟空化身）": "悟空",
+    "八戒": "八戒",
+    "BJ": "八戒",
+    "猪八戒": "八戒",
+    "悟能": "八戒",
+    "猪悟能": "八戒",
+    "唐僧": "唐僧",
+    "TS": "唐僧",
+    "唐三藏": "唐僧",
+    "唐长老": "唐僧",
+    "三藏": "唐僧",
+    "玄奘": "唐僧",
+    "沙僧": "沙僧",
+    "SS": "沙僧",
+    "沙悟净": "沙僧",
+    "悟净": "沙僧",
+    "沙和尚": "沙僧",
+    "观音": "观音",
+    "GY": "观音",
+    "真观音": "观音",
+    "观音菩萨": "观音",
+    "高才": "高才",
+    "GC": "高才",
+    "虎先锋": "虎先锋",
+    "HX": "虎先锋",
+    "虎先锋（锦袍掌柜化身）": "虎先锋",
+    "虎先锋（假道士化身）": "虎先锋",
+    "王老者": "王老者",
+    "WL": "王老者",
+    "天兵": "天兵",
+    "TB": "天兵",
+    "司律天官": "司律天官",
+    "TG": "司律天官",
+    "鳜婆": "鳜婆",
+    "GP": "鳜婆",
+    "斑衣鳜婆": "鳜婆",
+    "灵感大王": "灵感大王",
+    "LG": "灵感大王",
+    "白衣女子": "白衣女子",
+    "BY": "白衣女子",
+    "金鼻白毛老鼠精": "白衣女子",
+    "白毛老鼠精": "白衣女子",
+    "假判官": "假判官",
+    "JP": "假判官",
+    "山狸小妖": "山狸小妖",
+    "DM1": "山狸小妖",
+    "山鼠小妖": "山鼠小妖",
+    "DM2": "山鼠小妖",
+    "红孩儿": "红孩儿",
+    "HH": "红孩儿",
+    "圣婴大王": "红孩儿",
+    "圣婴": "红孩儿",
+    "飞舆车夫": "飞舆车夫",
+    "CF": "飞舆车夫",
+    "车夫": "飞舆车夫",
+    "白龙马": "白龙马",
+    "LM": "白龙马",
+    "小鱼精与红伞客商": "小鱼精与红伞客商",
+    "小鱼精": "小鱼精与红伞客商",
+    "红伞客商": "小鱼精与红伞客商",
+    "红伞客商（鱼精化身）": "小鱼精与红伞客商"
+  },
+  "roles": {
+    "悟空": {
+      "id": "WK",
+      "alias": [
+        "孙悟空",
+        "行者",
+        "孙行者",
+        "大圣",
+        "敲木鱼小和尚（悟空化身）"
+      ],
+      "detail": "xiyou-postproduction/assets/角色库/WK_悟空/复用.md",
+      "look": "金棕竖发与金箍，黄袍、灰巾、虎皮裙。",
+      "acting": "嘴角利落，质问、冷笑、赞许共用同一人。头箍和毛色不漂。空手镜不能带金箍棒。第八十一回敲木鱼的小和尚是悟空化身，不能把白衣女子或白鼠带进该首帧。",
+      "images": [
+        {
+          "path": "xiyou-postproduction/assets/角色库/WK_悟空/造型/悟空.png",
+          "source": "xiyou-postproduction/assets/第73回人物/单人/悟空.png",
+          "sha256": "c0324bffab20b08e1939e31fb01ea8f074a3c679fc0a2e85a61863a72a659c87",
+          "use": "单人",
+          "note": "单人定型"
+        },
+        {
+          "path": "xiyou-postproduction/assets/角色库/WK_悟空/仅作参考/无底洞四形.png",
+          "source": "剧集/第八十一回_无底洞杀猪盘/制作/v01/角色/无底洞四形.png",
+          "sha256": "5af37af818350810a53ec85b555a327d798dffdacd8a15d89f584184b9eed545",
+          "use": "合板",
+          "note": "已审合板，第八十一回左二木鱼小和尚，仅悟空化身"
+        }
+      ],
+      "voice_id": "选角01-02B",
+      "voice_label": "高亢灵动",
+      "settings": "xiyou-postproduction/assets/声线库/已确认.json",
+      "samples": [
+        {
+          "path": "xiyou-postproduction/assets/角色库/WK_悟空/定声/确认试听01_02_悟空_B_喝止.wav",
+          "source": "xiyou-postproduction/assets/声线库/选角01/02_悟空_B_喝止.wav",
+          "sha256": "133b97ee26c997d8cc75b0dbb48679ad944d2de4381290a3e691d047558a0627",
+          "text": "骗完呆子，还想再榨五千？",
+          "emotion": "喝止"
+        },
+        {
+          "path": "xiyou-postproduction/assets/角色库/WK_悟空/定声/确认试听02_02_悟空_B_安慰.wav",
+          "source": "xiyou-postproduction/assets/声线库/选角01/02_悟空_B_安慰.wav",
+          "sha256": "ae0e77f4ca54b4f72d39a559c73c71c7a6c9d973418edc3b6c33545f0a926940",
+          "text": "嗯。今儿也捎了俩糖包。",
+          "emotion": "安慰"
+        }
+      ],
+      "takes": [
+        {
+          "key": "SHOT-EP005-012",
+          "ep": "EP005",
+          "shot": "SHOT-EP005-012",
+          "voice_id": "选角01-02B",
+          "text": "假判官？老孙魂字一千三百五十号亲勾过簿，真判官见俺都抖！",
+          "meta": "剧集/第三回_地府注销校园贷/制作/v01/定声制作/配音记录/采用版/SHOT-EP005-012.json",
+          "start_ms": "53720.0",
+          "end_ms": "59640.0",
+          "path": "xiyou-postproduction/assets/角色库/WK_悟空/成片干声/SHOT-EP005-012.wav",
+          "source": "剧集/第三回_地府注销校园贷/制作/v01/定声制作/配音记录/采用版/SHOT-EP005-012.wav",
+          "sha256": "4ad96f6fabc56c8adca0c44658689da14164505720da544bc0f69ad1b98be651",
+          "current": true
+        },
+        {
+          "key": "SHOT-EP008-006",
+          "ep": "EP008",
+          "shot": "SHOT-EP008-006",
+          "voice_id": "选角01-02B",
+          "text": "金蝉脱壳！师父被掳，你先说清，俺去拿妖救人！",
+          "meta": "剧集/第二十回_黄风岭帮信罪/制作/v01/定声制作/配音记录/采用版/SHOT-EP008-006.json",
+          "start_ms": "19966.667",
+          "end_ms": "24516.667",
+          "path": "xiyou-postproduction/assets/角色库/WK_悟空/成片干声/SHOT-EP008-006.wav",
+          "source": "剧集/第二十回_黄风岭帮信罪/制作/v01/定声制作/配音记录/采用版/SHOT-EP008-006.wav",
+          "sha256": "e8bf86f66ab82e6feab050d54759ee364d53a309cd824b44fcc4064c6c68940c",
+          "current": true
+        },
+        {
+          "key": "SHOT-EP008-019",
+          "ep": "EP008",
+          "shot": "SHOT-EP008-019",
+          "voice_id": "选角01-02B",
+          "text": "他躲山脚数黑钱撞上俺！明着剥皮脱壳，暗里借码洗钱！",
+          "meta": "剧集/第二十回_黄风岭帮信罪/制作/v01/定声制作/干声/SHOT-EP008-019.json",
+          "start_ms": "72966.667",
+          "end_ms": "77556.667",
+          "path": "xiyou-postproduction/assets/角色库/WK_悟空/成片干声/SHOT-EP008-019.wav",
+          "source": "剧集/第二十回_黄风岭帮信罪/制作/v01/定声制作/干声/SHOT-EP008-019.wav",
+          "sha256": "00beeb108f706fde0644d001868bd5f78bb40eb325bdc5b6b2bd53d3358a2f38",
+          "current": true
+        },
+        {
+          "key": "SHOT-EP009-004",
+          "ep": "EP009",
+          "shot": "SHOT-EP009-004",
+          "voice_id": "选角01-02B",
+          "text": "白露封河？俺上灵舟台瞧瞧！",
+          "meta": "剧集/第四十八回_通天河机票退改签/制作/v01/定声制作/干声/SHOT-EP009-004.json",
+          "start_ms": "17466.667",
+          "end_ms": "19736.667",
+          "path": "xiyou-postproduction/assets/角色库/WK_悟空/成片干声/SHOT-EP009-004.wav",
+          "source": "剧集/第四十八回_通天河机票退改签/制作/v01/定声制作/干声/SHOT-EP009-004.wav",
+          "sha256": "7ee096a839a1774683cdb6b7e56aec3e2603e11e63a936e512bbf189bf01dc5c",
+          "current": true
+        },
+        {
+          "key": "SHOT-EP009-018",
+          "ep": "EP009",
+          "shot": "SHOT-EP009-018",
+          "voice_id": "选角01-02B",
+          "text": "白露大晴天，就这河飘妖雪！灵舟好端端在陈家庄等呢！",
+          "meta": "剧集/第四十八回_通天河机票退改签/制作/v01/定声制作/干声/SHOT-EP009-018.json",
+          "start_ms": "67573.333",
+          "end_ms": "72723.333",
+          "path": "xiyou-postproduction/assets/角色库/WK_悟空/成片干声/SHOT-EP009-018.wav",
+          "source": "剧集/第四十八回_通天河机票退改签/制作/v01/定声制作/干声/SHOT-EP009-018.wav",
+          "sha256": "dc566f58a3a5bbb6cedcd4f4f4a908783f0e085a022cb140926dc561d48bccbc",
+          "current": true
+        },
+        {
+          "key": "SHOT-EP011-030",
+          "ep": "EP011",
+          "shot": "SHOT-EP011-030",
+          "voice_id": "选角01-02B",
+          "text": "骗完呆子，还想再榨五千？",
+          "meta": "剧集/第八十一回_无底洞杀猪盘/制作/v01/定声制作/干声/SHOT-EP011-030.json",
+          "start_ms": "76298.333",
+          "end_ms": "78268.333",
+          "path": "xiyou-postproduction/assets/角色库/WK_悟空/成片干声/SHOT-EP011-030.wav",
+          "source": "剧集/第八十一回_无底洞杀猪盘/制作/v01/定声制作/干声/SHOT-EP011-030.wav",
+          "sha256": "16e0180fc9decb598ad5bc5305257453691b34e542ab769556ddecfc3e714292",
+          "current": true
+        },
+        {
+          "key": "SHOT-EP011-024",
+          "ep": "EP011",
+          "shot": "SHOT-EP011-024",
+          "voice_id": "选角01-02B",
+          "text": "嗯。今儿也捎了俩糖包。",
+          "meta": "剧集/第八十一回_无底洞杀猪盘/制作/v01/定声制作/干声/SHOT-EP011-024.json",
+          "start_ms": "98935.0",
+          "end_ms": "101165.0",
+          "path": "xiyou-postproduction/assets/角色库/WK_悟空/成片干声/SHOT-EP011-024.wav",
+          "source": "剧集/第八十一回_无底洞杀猪盘/制作/v01/定声制作/干声/SHOT-EP011-024.wav",
+          "sha256": "9249cebf692ecfa76ece3eb68889b5f89de4fe5b39ffd9f6406d5451fa06695d",
+          "current": true
+        },
+        {
+          "key": "SHOT-EP012-004",
+          "ep": "EP012",
+          "shot": "SHOT-EP012-004",
+          "voice_id": "选角01-02B",
+          "text": "荒山孤童买足金，还藏茶盒、不随车寄荒岭？有诈！",
+          "meta": "剧集/第四十回_枯松涧代寄黄金/制作/v01/定声制作/干声/SHOT-EP012-004.json",
+          "start_ms": "18598.0",
+          "end_ms": "22868.0",
+          "path": "xiyou-postproduction/assets/角色库/WK_悟空/成片干声/SHOT-EP012-004.wav",
+          "source": "剧集/第四十回_枯松涧代寄黄金/制作/v01/定声制作/干声/SHOT-EP012-004.wav",
+          "sha256": "00ecdd53e9987731d7f89586a0f321701ebfb34e39b4b9689d18efaeecfe74ea",
+          "current": true
+        },
+        {
+          "key": "SHOT-EP012-014",
+          "ep": "EP012",
+          "shot": "SHOT-EP012-014",
+          "voice_id": "选角01-02B",
+          "text": "好妖童！重身法坑呆子，还喷真火抢赃！",
+          "meta": "剧集/第四十回_枯松涧代寄黄金/制作/v01/定声制作/配音记录/采用版/SHOT-EP012-014.json",
+          "start_ms": "69370.0",
+          "end_ms": "73220.0",
+          "path": "xiyou-postproduction/assets/角色库/WK_悟空/成片干声/SHOT-EP012-014.wav",
+          "source": "剧集/第四十回_枯松涧代寄黄金/制作/v01/定声制作/配音记录/采用版/SHOT-EP012-014.wav",
+          "sha256": "268828cf7e48b06ebcc3d604c39e270b6146d9797aa740f8283027dc6cba7cd3",
+          "current": true
+        },
+        {
+          "key": "SHOT-EP012-018",
+          "ep": "EP012",
+          "shot": "SHOT-EP012-018",
+          "voice_id": "选角01-02B",
+          "text": "多亏车夫哥慧眼拦下！遇寄现金黄金，立刻停手报官！",
+          "meta": "剧集/第四十回_枯松涧代寄黄金/制作/v01/定声制作/配音记录/采用版/SHOT-EP012-018.json",
+          "start_ms": "91148.0",
+          "end_ms": "95358.0",
+          "path": "xiyou-postproduction/assets/角色库/WK_悟空/成片干声/SHOT-EP012-018.wav",
+          "source": "剧集/第四十回_枯松涧代寄黄金/制作/v01/定声制作/配音记录/采用版/SHOT-EP012-018.wav",
+          "sha256": "26e6d1f8492e8776201f403c626009a3598304607ee5205452b4937e8e605dff",
+          "current": true
+        }
+      ],
+      "mix": "Ryan*0.78+Eric*0.22",
+      "example": "xiyou-postproduction/assets/角色库/WK_悟空/成片干声/SHOT-EP005-012.wav"
+    },
+    "八戒": {
+      "id": "BJ",
+      "alias": [
+        "猪八戒",
+        "悟能",
+        "猪悟能"
+      ],
+      "detail": "xiyou-postproduction/assets/角色库/BJ_八戒/复用.md",
+      "look": "大扇耳、黑帽金纹、金黄云纹围巾和墨绿金边外袍。",
+      "acting": "憨厚中有喜感，慌张只改呼吸。注意大嘴唇闭合、握机手与外袍。表情表不能整张送入首帧。固定黑帽金纹、金黄云纹巾、兽首腰扣。装盒时袖色和金边不断，换装必须有可见过程。",
+      "images": [
+        {
+          "path": "xiyou-postproduction/assets/角色库/BJ_八戒/造型/八戒.png",
+          "source": "xiyou-postproduction/assets/第73回人物/单人/八戒.png",
+          "sha256": "5fbe3e71397f1a9f9369136700a756e13ddd5ddc6b73c243c507a4223505c943",
+          "use": "单人",
+          "note": "单人定型"
+        },
+        {
+          "path": "xiyou-postproduction/assets/角色库/BJ_八戒/仅作参考/02_八戒表情.png",
+          "source": "剧集/第三回_地府注销校园贷/制作/v01/角色/02_八戒表情.png",
+          "sha256": "7232ef682d2ff07f6b67754da83428d8415f8b21fb0e41218b8ad22417770daf",
+          "use": "表情",
+          "note": "表情表，仅取情绪"
+        }
+      ],
+      "voice_id": "复试02-01D_八戒",
+      "voice_label": "圆厚带笑",
+      "settings": "xiyou-postproduction/assets/声线库/已确认.json",
+      "samples": [
+        {
+          "path": "xiyou-postproduction/assets/角色库/BJ_八戒/定声/确认试听01_01D_八戒_抢功.wav",
+          "source": "xiyou-postproduction/assets/声线库/复试02/试听/01D_八戒_抢功.wav",
+          "sha256": "e0175821eff39e3d95c99b9d767ff8b537d03795012761b08981a9b944856002",
+          "text": "猴哥让让，头功归俺！",
+          "emotion": "抢功"
+        },
+        {
+          "path": "xiyou-postproduction/assets/角色库/BJ_八戒/定声/确认试听02_01D_八戒_挽留.wav",
+          "source": "xiyou-postproduction/assets/声线库/复试02/试听/01D_八戒_挽留.wav",
+          "sha256": "05b4d9fdd1943d79af9a634d46320ba52e8da71f2788fe1f2096bcb1d67ce2c5",
+          "text": "那你……倒是回来呀。",
+          "emotion": "挽留"
+        }
+      ],
+      "takes": [
+        {
+          "key": "SHOT-EP005-002",
+          "ep": "EP005",
+          "shot": "SHOT-EP005-002",
+          "voice_id": "复试02-01D_八戒",
+          "text": "俺刚拿仙籍考察帖，啥时借过校园贷？",
+          "meta": "剧集/第三回_地府注销校园贷/制作/v01/定声制作/干声/SHOT-EP005-002.json",
+          "start_ms": "10730.0",
+          "end_ms": "14550.0",
+          "path": "xiyou-postproduction/assets/角色库/BJ_八戒/成片干声/SHOT-EP005-002.wav",
+          "source": "剧集/第三回_地府注销校园贷/制作/v01/定声制作/干声/SHOT-EP005-002.wav",
+          "sha256": "2195042542320f6babd6994ccc664f929b98e5328ad22f63c4dcba76f891ec92",
+          "current": true
+        },
+        {
+          "key": "SHOT-EP005-004",
+          "ep": "EP005",
+          "shot": "SHOT-EP005-004",
+          "voice_id": "复试02-01D_八戒",
+          "text": "坏了，当年贪嘴赊点心，莫非真误开了？",
+          "meta": "剧集/第三回_地府注销校园贷/制作/v01/定声制作/干声/SHOT-EP005-004.json",
+          "start_ms": "20565.0",
+          "end_ms": "24375.0",
+          "path": "xiyou-postproduction/assets/角色库/BJ_八戒/成片干声/SHOT-EP005-004.wav",
+          "source": "剧集/第三回_地府注销校园贷/制作/v01/定声制作/干声/SHOT-EP005-004.wav",
+          "sha256": "1122246e31cefe5b86f96c755d01cba7aba3cd45d320732917943d1771cdd6d6",
+          "current": true
+        },
+        {
+          "key": "SHOT-EP005-006",
+          "ep": "EP005",
+          "shot": "SHOT-EP005-006",
+          "voice_id": "复试02-01D_八戒",
+          "text": "不花一文……那俺点！",
+          "meta": "剧集/第三回_地府注销校园贷/制作/v01/定声制作/干声/SHOT-EP005-006.json",
+          "start_ms": "30800.0",
+          "end_ms": "32830.0",
+          "path": "xiyou-postproduction/assets/角色库/BJ_八戒/成片干声/SHOT-EP005-006.wav",
+          "source": "剧集/第三回_地府注销校园贷/制作/v01/定声制作/干声/SHOT-EP005-006.wav",
+          "sha256": "551f22fc1fd597cd27e4b508578f0e5b4f7e24ee9ff85d95921116da847b8e7e",
+          "current": true
+        },
+        {
+          "key": "SHOT-EP005-016",
+          "ep": "EP005",
+          "shot": "SHOT-EP005-016",
+          "voice_id": "复试02-01D_八戒",
+          "text": "幸亏没转出！往后谁提销贷改征信，直接挂断！",
+          "meta": "剧集/第三回_地府注销校园贷/制作/v01/定声制作/干声/SHOT-EP005-016.json",
+          "start_ms": "75990.0",
+          "end_ms": "80460.0",
+          "path": "xiyou-postproduction/assets/角色库/BJ_八戒/成片干声/SHOT-EP005-016.wav",
+          "source": "剧集/第三回_地府注销校园贷/制作/v01/定声制作/干声/SHOT-EP005-016.wav",
+          "sha256": "f8d62eb9a957135a0af9a83adcda33737cd7a5f88b90a9f7db78bd731548eed3",
+          "current": true
+        },
+        {
+          "key": "SHOT-EP008-001",
+          "ep": "EP008",
+          "shot": "SHOT-EP008-001",
+          "voice_id": "复试02-01D_八戒",
+          "text": "猴哥让让，头功归俺！",
+          "meta": "剧集/第二十回_黄风岭帮信罪/制作/v01/定声制作/干声/SHOT-EP008-001.json",
+          "start_ms": "5233.333",
+          "end_ms": "7353.333",
+          "path": "xiyou-postproduction/assets/角色库/BJ_八戒/成片干声/SHOT-EP008-001.wav",
+          "source": "剧集/第二十回_黄风岭帮信罪/制作/v01/定声制作/干声/SHOT-EP008-001.wav",
+          "sha256": "6705d1524f0ba157184ef8ed8f25e613475d0f0712d630b9fa8abbf4a47bb033",
+          "current": true
+        },
+        {
+          "key": "SHOT-EP008-003",
+          "ep": "EP008",
+          "shot": "SHOT-EP008-003",
+          "voice_id": "复试02-01D_八戒",
+          "text": "冤枉！俺啥也没干！",
+          "meta": "剧集/第二十回_黄风岭帮信罪/制作/v01/定声制作/干声/SHOT-EP008-003.json",
+          "start_ms": "12218.667",
+          "end_ms": "13688.667",
+          "path": "xiyou-postproduction/assets/角色库/BJ_八戒/成片干声/SHOT-EP008-003.wav",
+          "source": "剧集/第二十回_黄风岭帮信罪/制作/v01/定声制作/干声/SHOT-EP008-003.wav",
+          "sha256": "dae1a313cbbb82e84819937b3e2b0e05826640c78777be89a671f787871b1b78",
+          "current": true
+        },
+        {
+          "key": "SHOT-EP008-008",
+          "ep": "EP008",
+          "shot": "SHOT-EP008-008",
+          "voice_id": "复试02-01D_八戒",
+          "text": "高老庄高才借的码，俺没卖符！",
+          "meta": "剧集/第二十回_黄风岭帮信罪/制作/v01/定声制作/干声/SHOT-EP008-008.json",
+          "start_ms": "29925.333",
+          "end_ms": "32685.333",
+          "path": "xiyou-postproduction/assets/角色库/BJ_八戒/成片干声/SHOT-EP008-008.wav",
+          "source": "剧集/第二十回_黄风岭帮信罪/制作/v01/定声制作/干声/SHOT-EP008-008.wav",
+          "sha256": "08fdb6926f5bcb80e72ac003daac23dc4920e056f97488f6133c6819cbe6c444",
+          "current": true
+        },
+        {
+          "key": "SHOT-EP008-011_01",
+          "ep": "EP008",
+          "shot": "SHOT-EP008-011",
+          "voice_id": "复试02-01D_八戒",
+          "text": "媳妇念俺？……可借码不犯天条吧？",
+          "meta": "剧集/第二十回_黄风岭帮信罪/制作/v01/定声制作/干声/SHOT-EP008-011_01.json",
+          "start_ms": "40983.333",
+          "end_ms": "44133.333",
+          "path": "xiyou-postproduction/assets/角色库/BJ_八戒/成片干声/SHOT-EP008-011_01.wav",
+          "source": "剧集/第二十回_黄风岭帮信罪/制作/v01/定声制作/干声/SHOT-EP008-011_01.wav",
+          "sha256": "d6847bad955bcfb4be0c3b1e4858ffdfa6cf8e38e22fb730ad0b1f3dd721a56c",
+          "current": true
+        },
+        {
+          "key": "SHOT-EP008-020",
+          "ep": "EP008",
+          "shot": "SHOT-EP008-020",
+          "voice_id": "复试02-01D_八戒",
+          "text": "真凶抓了，俺没事了吧？",
+          "meta": "剧集/第二十回_黄风岭帮信罪/制作/v01/定声制作/干声/SHOT-EP008-020.json",
+          "start_ms": "78466.667",
+          "end_ms": "80296.667",
+          "path": "xiyou-postproduction/assets/角色库/BJ_八戒/成片干声/SHOT-EP008-020.wav",
+          "source": "剧集/第二十回_黄风岭帮信罪/制作/v01/定声制作/干声/SHOT-EP008-020.wav",
+          "sha256": "fb8d3426933c99e021b0ccfddd0ac2f900f86b57cd03f0ef6f17b546a621ee87",
+          "current": true
+        },
+        {
+          "key": "SHOT-EP008-023",
+          "ep": "EP008",
+          "shot": "SHOT-EP008-023",
+          "voice_id": "复试02-01D_八戒",
+          "text": "俺全交、配合查！再熟也不借码了！",
+          "meta": "剧集/第二十回_黄风岭帮信罪/制作/v01/定声制作/干声/SHOT-EP008-023.json",
+          "start_ms": "89791.667",
+          "end_ms": "93241.667",
+          "path": "xiyou-postproduction/assets/角色库/BJ_八戒/成片干声/SHOT-EP008-023.wav",
+          "source": "剧集/第二十回_黄风岭帮信罪/制作/v01/定声制作/干声/SHOT-EP008-023.wav",
+          "sha256": "7d83f333dc8b8d03282d8f2f6ddd8040e3e621e7759487997540a7c5ad1bb4de",
+          "current": true
+        },
+        {
+          "key": "SHOT-EP009-008",
+          "ep": "EP009",
+          "shot": "SHOT-EP009-008",
+          "voice_id": "复试02-01D_八戒",
+          "text": "冰硬得很！横好锡杖，掉坑能架住！",
+          "meta": "剧集/第四十八回_通天河机票退改签/制作/v01/定声制作/干声/SHOT-EP009-008.json",
+          "start_ms": "34666.667",
+          "end_ms": "38286.667",
+          "path": "xiyou-postproduction/assets/角色库/BJ_八戒/成片干声/SHOT-EP009-008.wav",
+          "source": "剧集/第四十八回_通天河机票退改签/制作/v01/定声制作/干声/SHOT-EP009-008.wav",
+          "sha256": "685c17ba9c270e4cd34fa129776b24eb40baacd1a17d760130260d77a39a721b",
+          "current": true
+        },
+        {
+          "key": "SHOT-EP009-024",
+          "ep": "EP009",
+          "shot": "SHOT-EP009-024",
+          "voice_id": "复试02-01D_八戒",
+          "text": "贪三百差点喂鱼！走，回灵舟台登舟！",
+          "meta": "剧集/第四十八回_通天河机票退改签/制作/v01/定声制作/干声/SHOT-EP009-024.json",
+          "start_ms": "90366.667",
+          "end_ms": "93786.667",
+          "path": "xiyou-postproduction/assets/角色库/BJ_八戒/成片干声/SHOT-EP009-024.wav",
+          "source": "剧集/第四十八回_通天河机票退改签/制作/v01/定声制作/干声/SHOT-EP009-024.wav",
+          "sha256": "98f5d6151c7a85dde883702925f142689d8f1a776f3a464688ed01e0f93778b6",
+          "current": true
+        },
+        {
+          "key": "SHOT-EP011-003_01",
+          "ep": "EP011",
+          "shot": "SHOT-EP011-003",
+          "voice_id": "复试02-01D_八戒",
+          "text": "他们都叫俺呆子。",
+          "meta": "剧集/第八十一回_无底洞杀猪盘/制作/v01/定声制作/干声/SHOT-EP011-003_01.json",
+          "start_ms": "11573.333",
+          "end_ms": "12943.333",
+          "path": "xiyou-postproduction/assets/角色库/BJ_八戒/成片干声/SHOT-EP011-003_01.wav",
+          "source": "剧集/第八十一回_无底洞杀猪盘/制作/v01/定声制作/干声/SHOT-EP011-003_01.wav",
+          "sha256": "f645f824f97fa6e6fbc47bcbce192f60cfffa839494996ca552c7a07b6efa3e9",
+          "current": true
+        },
+        {
+          "key": "SHOT-EP011-003_03",
+          "ep": "EP011",
+          "shot": "SHOT-EP011-003",
+          "voice_id": "复试02-01D_八戒",
+          "text": "……悟能。",
+          "meta": "剧集/第八十一回_无底洞杀猪盘/制作/v01/定声制作/干声/SHOT-EP011-003_03.json",
+          "start_ms": "15978.333",
+          "end_ms": "16688.333",
+          "path": "xiyou-postproduction/assets/角色库/BJ_八戒/成片干声/SHOT-EP011-003_03.wav",
+          "source": "剧集/第八十一回_无底洞杀猪盘/制作/v01/定声制作/干声/SHOT-EP011-003_03.wav",
+          "sha256": "90acb0450975f4e1a3b9d83351366edded7599b1e099e9e6fc092b23deb7165b",
+          "current": true
+        },
+        {
+          "key": "SHOT-EP011-007_01",
+          "ep": "EP011",
+          "shot": "SHOT-EP011-007",
+          "voice_id": "复试02-01D_八戒",
+          "text": "你咋知道俺爱吃糖包？",
+          "meta": "剧集/第八十一回_无底洞杀猪盘/制作/v01/定声制作/干声/SHOT-EP011-007_01.json",
+          "start_ms": "29940.0",
+          "end_ms": "31560.0",
+          "path": "xiyou-postproduction/assets/角色库/BJ_八戒/成片干声/SHOT-EP011-007_01.wav",
+          "source": "剧集/第八十一回_无底洞杀猪盘/制作/v01/定声制作/干声/SHOT-EP011-007_01.wav",
+          "sha256": "bc03ee30a766d0d8178e332762aa77fcbed7b53df519feecde4be1183876fdf4",
+          "current": true
+        },
+        {
+          "key": "SHOT-EP011-008_02",
+          "ep": "EP011",
+          "shot": "SHOT-EP011-008",
+          "voice_id": "复试02-01D_八戒",
+          "text": "俺那点私房，只够买扇门。",
+          "meta": "剧集/第八十一回_无底洞杀猪盘/制作/v01/定声制作/干声/SHOT-EP011-008_02.json",
+          "start_ms": "36660.0",
+          "end_ms": "39490.0",
+          "path": "xiyou-postproduction/assets/角色库/BJ_八戒/成片干声/SHOT-EP011-008_02.wav",
+          "source": "剧集/第八十一回_无底洞杀猪盘/制作/v01/定声制作/干声/SHOT-EP011-008_02.wav",
+          "sha256": "38dcd4fa0fd84240a2749bf5321e4ea4ed2bb561d8e69c4657c1366576ead2e9",
+          "current": true
+        },
+        {
+          "key": "SHOT-EP011-011_01",
+          "ep": "EP011",
+          "shot": "SHOT-EP011-011",
+          "voice_id": "复试02-01D_八戒",
+          "text": "真能提出来？",
+          "meta": "剧集/第八十一回_无底洞杀猪盘/制作/v01/定声制作/干声/SHOT-EP011-011_01.json",
+          "start_ms": "49165.0",
+          "end_ms": "50235.0",
+          "path": "xiyou-postproduction/assets/角色库/BJ_八戒/成片干声/SHOT-EP011-011_01.wav",
+          "source": "剧集/第八十一回_无底洞杀猪盘/制作/v01/定声制作/干声/SHOT-EP011-011_01.wav",
+          "sha256": "14056d4708b30ca1aa20ac8958bef18c80ce17b7f3571a0937d148387f5d5bf8",
+          "current": true
+        },
+        {
+          "key": "SHOT-EP011-012",
+          "ep": "EP011",
+          "shot": "SHOT-EP011-012",
+          "voice_id": "复试02-01D_八戒",
+          "text": "真多了五十！",
+          "meta": "剧集/第八十一回_无底洞杀猪盘/制作/v01/定声制作/干声/SHOT-EP011-012.json",
+          "start_ms": "54371.667",
+          "end_ms": "55461.667",
+          "path": "xiyou-postproduction/assets/角色库/BJ_八戒/成片干声/SHOT-EP011-012.wav",
+          "source": "剧集/第八十一回_无底洞杀猪盘/制作/v01/定声制作/干声/SHOT-EP011-012.wav",
+          "sha256": "cf4dcf12927bdb193611cde8b4b7ad823b096d60667a6fad20a6d06c1af1c1c6",
+          "current": true
+        },
+        {
+          "key": "SHOT-EP011-014",
+          "ep": "EP011",
+          "shot": "SHOT-EP011-014",
+          "voice_id": "复试02-01D_八戒",
+          "text": "就借一宿，天亮翻倍还！",
+          "meta": "剧集/第八十一回_无底洞杀猪盘/制作/v01/定声制作/干声/SHOT-EP011-014.json",
+          "start_ms": "60986.667",
+          "end_ms": "62846.667",
+          "path": "xiyou-postproduction/assets/角色库/BJ_八戒/成片干声/SHOT-EP011-014.wav",
+          "source": "剧集/第八十一回_无底洞杀猪盘/制作/v01/定声制作/干声/SHOT-EP011-014.wav",
+          "sha256": "2a2c6a99aa583b0c0e92c5db283eec0d664c94fbcf9c05677c5fb0162bd19116",
+          "current": true
+        },
+        {
+          "key": "SHOT-EP011-016",
+          "ep": "EP011",
+          "shot": "SHOT-EP011-016",
+          "voice_id": "复试02-01D_八戒",
+          "text": "从那二十万里扣呀！",
+          "meta": "剧集/第八十一回_无底洞杀猪盘/制作/v01/定声制作/干声/SHOT-EP011-016.json",
+          "start_ms": "67190.0",
+          "end_ms": "69090.0",
+          "path": "xiyou-postproduction/assets/角色库/BJ_八戒/成片干声/SHOT-EP011-016.wav",
+          "source": "剧集/第八十一回_无底洞杀猪盘/制作/v01/定声制作/干声/SHOT-EP011-016.wav",
+          "sha256": "6051834f9fc60024e18415f80dc8f7da90ead0c914fdf9e88e40aad4120d7276",
+          "current": true
+        },
+        {
+          "key": "SHOT-EP011-022",
+          "ep": "EP011",
+          "shot": "SHOT-EP011-022",
+          "voice_id": "复试02-01D_八戒",
+          "text": "那你……倒是回来呀。",
+          "meta": "剧集/第八十一回_无底洞杀猪盘/制作/v01/定声制作/干声/SHOT-EP011-022.json",
+          "start_ms": "90175.0",
+          "end_ms": "92225.0",
+          "path": "xiyou-postproduction/assets/角色库/BJ_八戒/成片干声/SHOT-EP011-022.wav",
+          "source": "剧集/第八十一回_无底洞杀猪盘/制作/v01/定声制作/干声/SHOT-EP011-022.wav",
+          "sha256": "d7812c6d57bbf9343f094334f01073596dbc9937c950d176a085bfbb29bd0121",
+          "current": true
+        },
+        {
+          "key": "SHOT-EP011-023",
+          "ep": "EP011",
+          "shot": "SHOT-EP011-023",
+          "voice_id": "复试02-01D_八戒",
+          "text": "前两晚的粥……也是你？",
+          "meta": "剧集/第八十一回_无底洞杀猪盘/制作/v01/定声制作/干声/SHOT-EP011-023.json",
+          "start_ms": "95930.0",
+          "end_ms": "98090.0",
+          "path": "xiyou-postproduction/assets/角色库/BJ_八戒/成片干声/SHOT-EP011-023.wav",
+          "source": "剧集/第八十一回_无底洞杀猪盘/制作/v01/定声制作/干声/SHOT-EP011-023.wav",
+          "sha256": "36b1839c567beccc748a1460da7b395bd0407322824a1bba117004a6144757e2",
+          "current": true
+        },
+        {
+          "key": "SHOT-EP011-026",
+          "ep": "EP011",
+          "shot": "SHOT-EP011-026",
+          "voice_id": "复试02-01D_八戒",
+          "text": "盘缠叫俺搭进去了……绝不补税，留证报案，亏空俺挑担赔！",
+          "meta": "剧集/第八十一回_无底洞杀猪盘/制作/v01/定声制作/干声/SHOT-EP011-026.json",
+          "start_ms": "103750.0",
+          "end_ms": "108950.0",
+          "path": "xiyou-postproduction/assets/角色库/BJ_八戒/成片干声/SHOT-EP011-026.wav",
+          "source": "剧集/第八十一回_无底洞杀猪盘/制作/v01/定声制作/干声/SHOT-EP011-026.wav",
+          "sha256": "c245e8c79185a188e9ffb7d258d4c497944c74b10d9cc9ce422e6c330d721a0d",
+          "current": true
+        },
+        {
+          "key": "SHOT-EP012-005",
+          "ep": "EP012",
+          "shot": "SHOT-EP012-005",
+          "voice_id": "复试02-01D_八戒",
+          "text": "背娃下坡就办！又没借收款码，跑腿买金犯啥事？",
+          "meta": "剧集/第四十回_枯松涧代寄黄金/制作/v01/定声制作/干声/SHOT-EP012-005.json",
+          "start_ms": "23310.0",
+          "end_ms": "28210.0",
+          "path": "xiyou-postproduction/assets/角色库/BJ_八戒/成片干声/SHOT-EP012-005.wav",
+          "source": "剧集/第四十回_枯松涧代寄黄金/制作/v01/定声制作/干声/SHOT-EP012-005.wav",
+          "sha256": "dfa13e2aefce2d497ab039c88ba48525217660e163425caf48ee85c83a67e47d",
+          "current": true
+        },
+        {
+          "key": "SHOT-EP012-010",
+          "ep": "EP012",
+          "shot": "SHOT-EP012-010",
+          "voice_id": "复试02-01D_八戒",
+          "text": "别呀，俺拆给你看……",
+          "meta": "剧集/第四十回_枯松涧代寄黄金/制作/v01/定声制作/干声/SHOT-EP012-010.json",
+          "start_ms": "48565.0",
+          "end_ms": "50455.0",
+          "path": "xiyou-postproduction/assets/角色库/BJ_八戒/成片干声/SHOT-EP012-010.wav",
+          "source": "剧集/第四十回_枯松涧代寄黄金/制作/v01/定声制作/干声/SHOT-EP012-010.wav",
+          "sha256": "3a1a1b86de6a0ffbd3e1251cedc0575d47bdf3ed66a307285c900c2f447fe8d4",
+          "current": true
+        },
+        {
+          "key": "SHOT-EP012-011",
+          "ep": "EP012",
+          "shot": "SHOT-EP012-011",
+          "voice_id": "复试02-01D_八戒",
+          "text": "哎哟！咋重如泰山，甩都甩不掉！",
+          "meta": "剧集/第四十回_枯松涧代寄黄金/制作/v01/定声制作/干声/SHOT-EP012-011.json",
+          "start_ms": "53180.0",
+          "end_ms": "56570.0",
+          "path": "xiyou-postproduction/assets/角色库/BJ_八戒/成片干声/SHOT-EP012-011.wav",
+          "source": "剧集/第四十回_枯松涧代寄黄金/制作/v01/定声制作/干声/SHOT-EP012-011.wav",
+          "sha256": "8f25fd3380b67efe13ae3ed7e586c6a57b3103c3d0b0bb76b9caf33a2949185d",
+          "current": true
+        },
+        {
+          "key": "SHOT-EP012-017",
+          "ep": "EP012",
+          "shot": "SHOT-EP012-017",
+          "voice_id": "复试02-01D_八戒",
+          "text": "膝盖还软呢！六百太烫手，俺留流水配合查，打死不代买黄金！",
+          "meta": "剧集/第四十回_枯松涧代寄黄金/制作/v01/定声制作/干声/SHOT-EP012-017.json",
+          "start_ms": "85755.0",
+          "end_ms": "91045.0",
+          "path": "xiyou-postproduction/assets/角色库/BJ_八戒/成片干声/SHOT-EP012-017.wav",
+          "source": "剧集/第四十回_枯松涧代寄黄金/制作/v01/定声制作/干声/SHOT-EP012-017.wav",
+          "sha256": "a297651b6e7422f5c291dcb7ae2aec5f8469d6c55c66e94a143693e7fc4d7a7e",
+          "current": true
+        }
+      ],
+      "reference": {
+        "path": "xiyou-postproduction/assets/角色库/BJ_八戒/定声/定音_01D_八戒.wav",
+        "source": "xiyou-postproduction/assets/声线库/复试02/定音/01D_八戒.wav",
+        "sha256": "6ac65baccd9b1e2b781bf218c56206e668fc972b9ca94fd64df9480077135141",
+        "text": "那当然，俺可是天蓬元帅！你要多少钱？那视频要是真发了呢？"
+      },
+      "example": "xiyou-postproduction/assets/角色库/BJ_八戒/成片干声/SHOT-EP008-001.wav"
+    },
+    "唐僧": {
+      "id": "TS",
+      "alias": [
+        "唐三藏",
+        "唐长老",
+        "三藏",
+        "玄奘"
+      ],
+      "detail": "xiyou-postproduction/assets/角色库/TS_唐僧/复用.md",
+      "look": "莲瓣金冠、双侧垂带、赭红袈裟。",
+      "acting": "清秀端正，不带沙僧的厚重气息。有台词时查俯身视线与口型。",
+      "images": [
+        {
+          "path": "xiyou-postproduction/assets/角色库/TS_唐僧/造型/唐僧.png",
+          "source": "xiyou-postproduction/assets/第73回人物/单人/唐僧.png",
+          "sha256": "70fc1f97a41fc7919b502da4dee859e823bfcb3ecdf481e19bbbc7103f1042c3",
+          "use": "单人",
+          "note": "单人定型"
+        }
+      ],
+      "voice_id": "复试02-03D_唐僧",
+      "voice_label": "秀气端正",
+      "settings": "xiyou-postproduction/assets/声线库/已确认.json",
+      "samples": [
+        {
+          "path": "xiyou-postproduction/assets/角色库/TS_唐僧/定声/确认试听01_03D_唐僧_惊喜.wav",
+          "source": "xiyou-postproduction/assets/声线库/复试02/试听/03D_唐僧_惊喜.wav",
+          "sha256": "961ac4bbd8e148187ee625f3b08720e6b5cd82383977ccebb46bd04505db1183",
+          "text": "信息全对，还赔钱！",
+          "emotion": "惊喜"
+        },
+        {
+          "path": "xiyou-postproduction/assets/角色库/TS_唐僧/定声/确认试听02_03D_唐僧_醒悟.wav",
+          "source": "xiyou-postproduction/assets/声线库/复试02/试听/03D_唐僧_醒悟.wav",
+          "sha256": "57a047bf014395b3d00da32c696fdb3d6f4f00832f9dca7078f078a7ef057856",
+          "text": "姓名班次全对，竟是骗局！",
+          "emotion": "醒悟"
+        }
+      ],
+      "takes": [
+        {
+          "key": "SHOT-EP005-010",
+          "ep": "EP005",
+          "shot": "SHOT-EP005-010",
+          "voice_id": "复试02-03D_唐僧",
+          "text": "借三万六真债填假账，这叫销贷还是现借现送？",
+          "meta": "剧集/第三回_地府注销校园贷/制作/v01/定声制作/干声/SHOT-EP005-010.json",
+          "start_ms": "45735.0",
+          "end_ms": "49305.0",
+          "path": "xiyou-postproduction/assets/角色库/TS_唐僧/成片干声/SHOT-EP005-010.wav",
+          "source": "剧集/第三回_地府注销校园贷/制作/v01/定声制作/干声/SHOT-EP005-010.wav",
+          "sha256": "d2bdb9b454fe4b82adcbafa556e34358d474941ab110ec3cc2b895a9ff98d7f9",
+          "current": true
+        },
+        {
+          "key": "SHOT-EP009-005",
+          "ep": "EP009",
+          "shot": "SHOT-EP009-005",
+          "voice_id": "复试02-03D_唐僧",
+          "text": "答应唐王三年回，误不得！",
+          "meta": "剧集/第四十八回_通天河机票退改签/制作/v01/定声制作/干声/SHOT-EP009-005.json",
+          "start_ms": "21033.333",
+          "end_ms": "23183.333",
+          "path": "xiyou-postproduction/assets/角色库/TS_唐僧/成片干声/SHOT-EP009-005.wav",
+          "source": "剧集/第四十八回_通天河机票退改签/制作/v01/定声制作/干声/SHOT-EP009-005.wav",
+          "sha256": "184bc79e79cc927c7a6be96b519859fc1a87a92a267709397f768418f7685a3c",
+          "current": true
+        },
+        {
+          "key": "SHOT-EP009-007",
+          "ep": "EP009",
+          "shot": "SHOT-EP009-007",
+          "voice_id": "复试02-03D_唐僧",
+          "text": "信息全对，还赔钱！",
+          "meta": "剧集/第四十八回_通天河机票退改签/制作/v01/定声制作/干声/SHOT-EP009-007.json",
+          "start_ms": "31050.0",
+          "end_ms": "32880.0",
+          "path": "xiyou-postproduction/assets/角色库/TS_唐僧/成片干声/SHOT-EP009-007.wav",
+          "source": "剧集/第四十八回_通天河机票退改签/制作/v01/定声制作/干声/SHOT-EP009-007.wav",
+          "sha256": "7611e01522e2f58181fc14b093820ff66c5474304c9d37aa34b33fdb1a69b5c6",
+          "current": true
+        },
+        {
+          "key": "SHOT-EP009-023_01",
+          "ep": "EP009",
+          "shot": "SHOT-EP009-023",
+          "voice_id": "复试02-03D_唐僧",
+          "text": "姓名班次全对，竟是骗局！",
+          "meta": "剧集/第四十八回_通天河机票退改签/制作/v01/定声制作/干声/SHOT-EP009-023_01.json",
+          "start_ms": "84216.667",
+          "end_ms": "86076.667",
+          "path": "xiyou-postproduction/assets/角色库/TS_唐僧/成片干声/SHOT-EP009-023_01.wav",
+          "source": "剧集/第四十八回_通天河机票退改签/制作/v01/定声制作/干声/SHOT-EP009-023_01.wav",
+          "sha256": "03d5cd6b83b0f4d35a01586cb5744d3160c84225c013ffcfb7ad90632da826df",
+          "current": true
+        }
+      ],
+      "reference": {
+        "path": "xiyou-postproduction/assets/角色库/TS_唐僧/定声/定音_03D_唐僧.wav",
+        "source": "xiyou-postproduction/assets/声线库/复试02/定音/03D_唐僧.wav",
+        "sha256": "f012da32f503c3c772c6244476a8be4db5f305c2f28a77445ea63020d206a641",
+        "text": "阿弥陀佛，也是善缘。悟空，你打碎我手机做甚？影响文件，如何是好？"
+      },
+      "example": "xiyou-postproduction/assets/角色库/TS_唐僧/成片干声/SHOT-EP005-010.wav"
+    },
+    "沙僧": {
+      "id": "SS",
+      "alias": [
+        "沙悟净",
+        "悟净",
+        "沙和尚"
+      ],
+      "detail": "xiyou-postproduction/assets/角色库/SS_沙僧/复用.md",
+      "look": "光头金箍，黑浓须，棕色僧袍和深色大念珠。",
+      "acting": "使用已通过的非粉底单人图。胡须下仍查嘴唇和下颌。第三回 009 后段只露手、袖和念珠。第二张老师参考图为沙僧。衣袖和念珠可先于人脸露出，拦手后才能按住手腕。",
+      "images": [
+        {
+          "path": "xiyou-postproduction/assets/角色库/SS_沙僧/造型/沙僧_单人定型图.png",
+          "source": "剧集/第四十八回_通天河机票退改签/制作/v01/角色/沙僧_单人定型图.png",
+          "sha256": "73da12686c5ee2753085bbbcf566cea8f3dcfb7c7b010c9e099cb520e2b2aa07",
+          "use": "单人",
+          "note": "单人定型"
+        }
+      ],
+      "voice_id": "复试02-04D_沙僧",
+      "voice_label": "朴实稳当",
+      "settings": "xiyou-postproduction/assets/声线库/已确认.json",
+      "samples": [
+        {
+          "path": "xiyou-postproduction/assets/角色库/SS_沙僧/定声/确认试听01_04D_沙僧_示警.wav",
+          "source": "xiyou-postproduction/assets/声线库/复试02/试听/04D_沙僧_示警.wav",
+          "sha256": "c2c8cade7cb72343e33266b0819b64c76b79776a76da1eed6b1cff41a9fb3c36",
+          "text": "师父快停！那客商掉鱼鳞，他在冰上兜圈呢！",
+          "emotion": "示警"
+        },
+        {
+          "path": "xiyou-postproduction/assets/角色库/SS_沙僧/定声/确认试听02_04D_沙僧_劝慰.wav",
+          "source": "xiyou-postproduction/assets/声线库/复试02/试听/04D_沙僧_劝慰.wav",
+          "sha256": "d3b9e74cd8c262be3537d3c2f322a25dbbd358a0f938f9f8605dee885a78fa72",
+          "text": "留好凭据，咱一块报案。",
+          "emotion": "劝慰"
+        }
+      ],
+      "takes": [
+        {
+          "key": "SHOT-EP005-014",
+          "ep": "EP005",
+          "shot": "SHOT-EP005-014",
+          "voice_id": "复试02-04D_沙僧",
+          "text": "征信归官方统管，谁都无权私改！勾簿是神话，借钱清额度全是诈骗！",
+          "meta": "剧集/第三回_地府注销校园贷/制作/v01/定声制作/干声/SHOT-EP005-014.json",
+          "start_ms": "64860.0",
+          "end_ms": "71060.0",
+          "path": "xiyou-postproduction/assets/角色库/SS_沙僧/成片干声/SHOT-EP005-014.wav",
+          "source": "剧集/第三回_地府注销校园贷/制作/v01/定声制作/干声/SHOT-EP005-014.wav",
+          "sha256": "430f1c2de048ed8f4d20216f159514df9061e2e6573d0b8ac35f7a5f7393f91d",
+          "current": true
+        },
+        {
+          "key": "SHOT-EP009-014",
+          "ep": "EP009",
+          "shot": "SHOT-EP009-014",
+          "voice_id": "复试02-04D_沙僧",
+          "text": "师父快停！那客商掉鱼鳞，他在冰上兜圈呢！",
+          "meta": "剧集/第四十八回_通天河机票退改签/制作/v01/定声制作/干声/SHOT-EP009-014.json",
+          "start_ms": "56026.667",
+          "end_ms": "59676.667",
+          "path": "xiyou-postproduction/assets/角色库/SS_沙僧/成片干声/SHOT-EP009-014.wav",
+          "source": "剧集/第四十八回_通天河机票退改签/制作/v01/定声制作/干声/SHOT-EP009-014.wav",
+          "sha256": "98e1b9c4400ad6cb5d294e39dbedf527e7033c980ba8f62112cc98cf54149b38",
+          "current": true
+        },
+        {
+          "key": "SHOT-EP009-023_02",
+          "ep": "EP009",
+          "shot": "SHOT-EP009-023",
+          "voice_id": "复试02-04D_沙僧",
+          "text": "行程真，来电未必真！改签只认官方查！",
+          "meta": "剧集/第四十八回_通天河机票退改签/制作/v01/定声制作/干声/SHOT-EP009-023_02.json",
+          "start_ms": "86300.0",
+          "end_ms": "90180.0",
+          "path": "xiyou-postproduction/assets/角色库/SS_沙僧/成片干声/SHOT-EP009-023_02.wav",
+          "source": "剧集/第四十八回_通天河机票退改签/制作/v01/定声制作/干声/SHOT-EP009-023_02.wav",
+          "sha256": "029559c3b4ce10542759bb1c057b4b301d73004547bccc5deccc2e349da7260c",
+          "current": true
+        },
+        {
+          "key": "SHOT-EP011-027",
+          "ep": "EP011",
+          "shot": "SHOT-EP011-027",
+          "voice_id": "复试02-04D_沙僧",
+          "text": "留好凭据，咱一块报案。",
+          "meta": "剧集/第八十一回_无底洞杀猪盘/制作/v01/定声制作/干声/SHOT-EP011-027.json",
+          "start_ms": "110255.0",
+          "end_ms": "112445.0",
+          "path": "xiyou-postproduction/assets/角色库/SS_沙僧/成片干声/SHOT-EP011-027.wav",
+          "source": "剧集/第八十一回_无底洞杀猪盘/制作/v01/定声制作/干声/SHOT-EP011-027.wav",
+          "sha256": "6e7f9cae43b6f85297cba0ccaa508ed274433625b126170470be56f86679a2d5",
+          "current": true
+        }
+      ],
+      "reference": {
+        "path": "xiyou-postproduction/assets/角色库/SS_沙僧/定声/定音_04D_沙僧.wav",
+        "source": "xiyou-postproduction/assets/声线库/复试02/定音/04D_沙僧.wav",
+        "sha256": "68387dc01985ca9acc33ae58de568bdb895e45a6ee6d4f07b477911444e66a60",
+        "text": "行程真，来电未必真！改签只认官方查！"
+      },
+      "example": "xiyou-postproduction/assets/角色库/SS_沙僧/成片干声/SHOT-EP005-014.wav"
+    },
+    "观音": {
+      "id": "GY",
+      "alias": [
+        "真观音",
+        "观音菩萨"
+      ],
+      "detail": "xiyou-postproduction/assets/角色库/GY_观音/复用.md",
+      "look": "白衣、净瓶、杨柳，祥云金莲托身。",
+      "acting": "从云端垂降。语气温润，关键字沉稳。第七十三回合成干声可作为往集比对，常驻音色以本批确认记录为准。乘祥云莲台飘入，不能走入。当前声线为试声 04 B 低柔沉静，旧版只供参考。",
+      "images": [
+        {
+          "path": "xiyou-postproduction/assets/角色库/GY_观音/造型/观音.png",
+          "source": "xiyou-postproduction/assets/第73回人物/单人/观音.png",
+          "sha256": "9a0f75be096d0ae3f7cd8d26f53fd317499a996291502a05c826bf4bb273dfbd",
+          "use": "单人",
+          "note": "单人定型"
+        }
+      ],
+      "voice_id": "试声04-GYB_观音",
+      "voice_label": "低柔沉静",
+      "settings": "xiyou-postproduction/assets/声线库/已确认.json",
+      "samples": [
+        {
+          "path": "xiyou-postproduction/assets/角色库/GY_观音/定声/确认试听01_GY_观音_B_016_点醒.wav",
+          "source": "xiyou-postproduction/assets/声线库/试声04/试听/GY_观音_B_016_点醒.wav",
+          "sha256": "18ac021ce6b8d7084d43b878df1bf092be8467b26514026da9865f1da7c4be88",
+          "text": "妖邪改诱人买金寄送！帮转涉诈黄金，涉嫌掩饰、隐瞒犯罪所得罪！",
+          "emotion": "点醒"
+        }
+      ],
+      "takes": [
+        {
+          "key": "SHOT-EP012-016",
+          "ep": "EP012",
+          "shot": "SHOT-EP012-016",
+          "voice_id": "试声04-GYB_观音",
+          "text": "妖邪改诱人买金寄送！帮转涉诈黄金，涉嫌掩饰、隐瞒犯罪所得罪！",
+          "meta": "剧集/第四十回_枯松涧代寄黄金/制作/v01/定声制作/干声/SHOT-EP012-016.json",
+          "start_ms": "79636.0",
+          "end_ms": "85616.0",
+          "path": "xiyou-postproduction/assets/角色库/GY_观音/成片干声/SHOT-EP012-016.wav",
+          "source": "剧集/第四十回_枯松涧代寄黄金/制作/v01/定声制作/干声/SHOT-EP012-016.wav",
+          "sha256": "18ac021ce6b8d7084d43b878df1bf092be8467b26514026da9865f1da7c4be88",
+          "current": true
+        }
+      ],
+      "reference": {
+        "path": "xiyou-postproduction/assets/角色库/GY_观音/定声/定音_GY_观音_B.wav",
+        "source": "xiyou-postproduction/assets/声线库/试声04/定音/GY_观音_B.wav",
+        "sha256": "9e06ec00871e4d7199a64a613ff4477ece898b1643eaecf1c7c174ae2aa25a2c",
+        "text": "妖邪改诱人买金寄送！帮转涉诈黄金，涉嫌掩饰、隐瞒犯罪所得罪！"
+      },
+      "example": "xiyou-postproduction/assets/角色库/GY_观音/成片干声/SHOT-EP012-016.wav"
+    },
+    "高才": {
+      "id": "GC",
+      "alias": [],
+      "detail": "xiyou-postproduction/assets/角色库/GC_高才/复用.md",
+      "look": "灰蓝头巾、灰色短打，家仆打扮。",
+      "acting": "同一熟人，镜内与通讯语气共用干声。",
+      "images": [
+        {
+          "path": "xiyou-postproduction/assets/角色库/GC_高才/仅作参考/高才.jpg",
+          "source": "剧集/第二十回_黄风岭帮信罪/制作/v01/声线修订/选声剧照/高才.jpg",
+          "sha256": "d061d49b0e15fcaaa1cf2072518d26fcf031de70a6d4ca13725173cfaaa15737",
+          "use": "识别",
+          "note": "选声剧照，仅供识别"
+        },
+        {
+          "path": "xiyou-postproduction/assets/角色库/GC_高才/造型/高才.png",
+          "source": "剧集/第二十回_黄风岭帮信罪/制作/v01/角色/高才.png",
+          "sha256": "2acb5c0bcef9b9b6dff6a462b0d9137862f991faaeb9359b5fce700081d9b47a",
+          "use": "单人",
+          "note": "单人定型"
+        }
+      ],
+      "voice_id": "复试02-05D_高才",
+      "voice_label": "话里带急",
+      "settings": "xiyou-postproduction/assets/声线库/已确认.json",
+      "samples": [
+        {
+          "path": "xiyou-postproduction/assets/角色库/GC_高才/定声/确认试听01_05D_高才_劝说.wav",
+          "source": "xiyou-postproduction/assets/声线库/复试02/试听/05D_高才_劝说.wav",
+          "sha256": "9033e8f4577b0fecfbdd302a8f8ebde95420692e4835c208f39c864546cda9f8",
+          "text": "熟人还能坑您？您又没骗人！",
+          "emotion": "劝说"
+        }
+      ],
+      "takes": [
+        {
+          "key": "SHOT-EP008-010",
+          "ep": "EP008",
+          "shot": "SHOT-EP008-010",
+          "voice_id": "复试02-05D_高才",
+          "text": "姑爷，小姐还念您呢！借码收笔款，白留五十灵石！",
+          "meta": "剧集/第二十回_黄风岭帮信罪/制作/v01/定声制作/干声/SHOT-EP008-010.json",
+          "start_ms": "36366.667",
+          "end_ms": "40876.667",
+          "path": "xiyou-postproduction/assets/角色库/GC_高才/成片干声/SHOT-EP008-010.wav",
+          "source": "剧集/第二十回_黄风岭帮信罪/制作/v01/定声制作/干声/SHOT-EP008-010.wav",
+          "sha256": "a4444a78e6201a596fe4234ecc871011815708be81dd8c910da37111185d91ee",
+          "current": true
+        },
+        {
+          "key": "SHOT-EP008-011_02",
+          "ep": "EP008",
+          "shot": "SHOT-EP008-011",
+          "voice_id": "复试02-05D_高才",
+          "text": "熟人还能坑您？您又没骗人！",
+          "meta": "剧集/第二十回_黄风岭帮信罪/制作/v01/定声制作/干声/SHOT-EP008-011_02.json",
+          "start_ms": "44166.667",
+          "end_ms": "46236.667",
+          "path": "xiyou-postproduction/assets/角色库/GC_高才/成片干声/SHOT-EP008-011_02.wav",
+          "source": "剧集/第二十回_黄风岭帮信罪/制作/v01/定声制作/干声/SHOT-EP008-011_02.wav",
+          "sha256": "9b184bc41ed0c32ca43efa0c38164c6a170e415570262bf225efe6027b58bbd4",
+          "current": true
+        },
+        {
+          "key": "SHOT-EP008-013",
+          "ep": "EP008",
+          "shot": "SHOT-EP008-013",
+          "voice_id": "复试02-05D_高才",
+          "text": "扫东家码转四千九百五，剩五十归您！",
+          "meta": "剧集/第二十回_黄风岭帮信罪/制作/v01/定声制作/干声/SHOT-EP008-013.json",
+          "start_ms": "51833.333",
+          "end_ms": "55453.333",
+          "path": "xiyou-postproduction/assets/角色库/GC_高才/成片干声/SHOT-EP008-013.wav",
+          "source": "剧集/第二十回_黄风岭帮信罪/制作/v01/定声制作/干声/SHOT-EP008-013.wav",
+          "sha256": "ccd942182691c0a309e1f828ca264d95a8cf3e367af63f3250b04475ca269294",
+          "current": true
+        },
+        {
+          "key": "SHOT-EP008-017",
+          "ep": "EP008",
+          "shot": "SHOT-EP008-017",
+          "voice_id": "复试02-05D_高才",
+          "text": "俺贪牵线钱拉了好些熟人，哪知是虎妖洗钱！",
+          "meta": "剧集/第二十回_黄风岭帮信罪/制作/v01/定声制作/干声/SHOT-EP008-017.json",
+          "start_ms": "66500.0",
+          "end_ms": "69780.0",
+          "path": "xiyou-postproduction/assets/角色库/GC_高才/成片干声/SHOT-EP008-017.wav",
+          "source": "剧集/第二十回_黄风岭帮信罪/制作/v01/定声制作/干声/SHOT-EP008-017.wav",
+          "sha256": "1924e1c8393a1337ece42dbf992547a4177a42860f28058c492d58804268c88d",
+          "current": true
+        }
+      ],
+      "reference": {
+        "path": "xiyou-postproduction/assets/角色库/GC_高才/定声/定音_05D_高才.wav",
+        "source": "xiyou-postproduction/assets/声线库/复试02/定音/05D_高才.wav",
+        "sha256": "8e8939959896bcc9876d12e3b72531153d644a7d7b95f183c7f8172a7b8c0876",
+        "text": "俺贪牵线钱拉了好些熟人，哪知是虎妖洗钱！"
+      },
+      "example": "xiyou-postproduction/assets/角色库/GC_高才/成片干声/SHOT-EP008-011_02.wav"
+    },
+    "虎先锋": {
+      "id": "HX",
+      "alias": [
+        "虎先锋（锦袍掌柜化身）",
+        "虎先锋（假道士化身）"
+      ],
+      "detail": "xiyou-postproduction/assets/角色库/HX_虎先锋/复用.md",
+      "look": "黄黑虎纹，虎形与伪装分开取材。",
+      "acting": "粗声有命令感，变身前后不得误换别人的音色。",
+      "images": [
+        {
+          "path": "xiyou-postproduction/assets/角色库/HX_虎先锋/仅作参考/虎先锋.jpg",
+          "source": "剧集/第二十回_黄风岭帮信罪/制作/v01/声线修订/选声剧照/虎先锋.jpg",
+          "sha256": "7faad788b5faa6c95b60072f2f6871b7ed57f6c0a1f34ddaa55438194723b9fd",
+          "use": "识别",
+          "note": "选声剧照，仅供识别"
+        },
+        {
+          "path": "xiyou-postproduction/assets/角色库/HX_虎先锋/仅作参考/虎先锋四形.png",
+          "source": "剧集/第二十回_黄风岭帮信罪/制作/v01/角色/虎先锋四形.png",
+          "sha256": "062207144236da216771de5e7b1fe2a5992b105312a4fbf6198078f92d4a4b9a",
+          "use": "合板",
+          "note": "已审合板，从左至右为持机虎身、被缚虎身、灰袍假道士、锦袍掌柜"
+        },
+        {
+          "path": "xiyou-postproduction/assets/角色库/HX_虎先锋/造型/虎先锋_虎形.png",
+          "source": "剧集/第二十回_黄风岭帮信罪/制作/v01/角色/虎先锋_虎形.png",
+          "sha256": "5c744259639c8ccda7f9b81ada5e2c876fae0bd7858442e96d8dd9a1aa01b457",
+          "use": "单人",
+          "note": "独立虎形"
+        }
+      ],
+      "voice_id": "复试02-06E_虎先锋",
+      "voice_label": "粗声发令",
+      "settings": "xiyou-postproduction/assets/声线库/已确认.json",
+      "samples": [
+        {
+          "path": "xiyou-postproduction/assets/角色库/HX_虎先锋/定声/确认试听01_06E_虎先锋_拉拢.wav",
+          "source": "xiyou-postproduction/assets/声线库/复试02/试听/06E_虎先锋_拉拢.wav",
+          "sha256": "574788d46219cb537fe7c2d1ce6958168bbee32f33e7c187b97554a081928f0e",
+          "text": "货款限额，拉熟人借码过账，一单两百灵石！",
+          "emotion": "拉拢"
+        }
+      ],
+      "takes": [
+        {
+          "key": "SHOT-EP008-016",
+          "ep": "EP008",
+          "shot": "SHOT-EP008-016",
+          "voice_id": "复试02-06E_虎先锋",
+          "text": "货款限额，拉熟人借码过账，一单两百灵石！",
+          "meta": "剧集/第二十回_黄风岭帮信罪/制作/v01/定声制作/干声/SHOT-EP008-016.json",
+          "start_ms": "62533.333",
+          "end_ms": "66093.333",
+          "path": "xiyou-postproduction/assets/角色库/HX_虎先锋/成片干声/SHOT-EP008-016.wav",
+          "source": "剧集/第二十回_黄风岭帮信罪/制作/v01/定声制作/干声/SHOT-EP008-016.wav",
+          "sha256": "f9f63f0c13444a142e1f201e58149150e3c1926a42371d5a1283faa5dbbbb7d7",
+          "current": true
+        }
+      ],
+      "reference": {
+        "path": "xiyou-postproduction/assets/角色库/HX_虎先锋/定声/定音_06E_虎先锋.wav",
+        "source": "xiyou-postproduction/assets/声线库/复试02/定音/06E_虎先锋.wav",
+        "sha256": "e8425fdbc3e60227c9140d4435fc89a7f7e81c62e32f58fdef488361a7f96e41",
+        "text": "货款限额，拉熟人借码过账，一单两百灵石！"
+      },
+      "example": "xiyou-postproduction/assets/角色库/HX_虎先锋/成片干声/SHOT-EP008-016.wav"
+    },
+    "王老者": {
+      "id": "WL",
+      "alias": [],
+      "detail": "xiyou-postproduction/assets/角色库/WL_王老者/复用.md",
+      "look": "白发白须，水镜中举机。",
+      "acting": "由急到缓，头须不要遮没发音。",
+      "images": [
+        {
+          "path": "xiyou-postproduction/assets/角色库/WL_王老者/仅作参考/王老者.jpg",
+          "source": "剧集/第二十回_黄风岭帮信罪/制作/v01/声线修订/选声剧照/王老者.jpg",
+          "sha256": "dd8888bb5a5160252ec8209230fdc9792b6593960f57db27c026a435e1fb9693",
+          "use": "识别",
+          "note": "选声剧照，仅供识别"
+        },
+        {
+          "path": "xiyou-postproduction/assets/角色库/WL_王老者/仅作参考/公堂与白龙马.png",
+          "source": "剧集/第二十回_黄风岭帮信罪/制作/v01/角色/公堂与白龙马.png",
+          "sha256": "579906a118cd600147102531383b7a10c10d5d3ba065f36f221e88a1e02b8a42",
+          "use": "合板",
+          "note": "已审合板，王老者在左一"
+        }
+      ],
+      "voice_id": "复试02-07D_王老者",
+      "voice_label": "松口气",
+      "settings": "xiyou-postproduction/assets/声线库/已确认.json",
+      "samples": [
+        {
+          "path": "xiyou-postproduction/assets/角色库/WL_王老者/定声/确认试听01_07D_王老者_称赞.wav",
+          "source": "xiyou-postproduction/assets/声线库/复试02/试听/07D_王老者_称赞.wav",
+          "sha256": "c6b13082e13bbba37a211dfd32945fac55953e4808dcc5d639fa5503f552c567",
+          "text": "昨晚借宿的猪长老，靠谱！",
+          "emotion": "称赞"
+        }
+      ],
+      "takes": [
+        {
+          "key": "SHOT-EP008-007",
+          "ep": "EP008",
+          "shot": "SHOT-EP008-007",
+          "voice_id": "复试02-07D_王老者",
+          "text": "妖道用“猪悟能”的码骗俺五千灵石，符一吹就变枯叶！",
+          "meta": "剧集/第二十回_黄风岭帮信罪/制作/v01/定声制作/干声/SHOT-EP008-007.json",
+          "start_ms": "24940.0",
+          "end_ms": "29870.0",
+          "path": "xiyou-postproduction/assets/角色库/WL_王老者/成片干声/SHOT-EP008-007.wav",
+          "source": "剧集/第二十回_黄风岭帮信罪/制作/v01/定声制作/干声/SHOT-EP008-007.wav",
+          "sha256": "318c532052a37768d9bb31329bc5baa3955835ee2c9fd9d03a81fd0010d72765",
+          "current": true
+        },
+        {
+          "key": "SHOT-EP008-012",
+          "ep": "EP008",
+          "shot": "SHOT-EP008-012",
+          "voice_id": "复试02-07D_王老者",
+          "text": "昨晚借宿的猪长老，靠谱！",
+          "meta": "剧集/第二十回_黄风岭帮信罪/制作/v01/定声制作/干声/SHOT-EP008-012.json",
+          "start_ms": "47066.667",
+          "end_ms": "50106.667",
+          "path": "xiyou-postproduction/assets/角色库/WL_王老者/成片干声/SHOT-EP008-012.wav",
+          "source": "剧集/第二十回_黄风岭帮信罪/制作/v01/定声制作/干声/SHOT-EP008-012.wav",
+          "sha256": "8ff6ac2bdead43e2e5606503265f3b6b3d9ac963df7c8c1915ee30fa0af947ad",
+          "current": true
+        }
+      ],
+      "reference": {
+        "path": "xiyou-postproduction/assets/角色库/WL_王老者/定声/定音_07D_王老者.wav",
+        "source": "xiyou-postproduction/assets/声线库/复试02/定音/07D_王老者.wav",
+        "sha256": "d6b3bcb22c2f6d60964049438cd286f3869c95db209b25935210c371c271e5ae",
+        "text": "昨晚借宿的猪长老，靠谱！"
+      },
+      "example": "xiyou-postproduction/assets/角色库/WL_王老者/成片干声/SHOT-EP008-007.wav"
+    },
+    "天兵": {
+      "id": "TB",
+      "alias": [],
+      "detail": "xiyou-postproduction/assets/角色库/TB_天兵/复用.md",
+      "look": "红缨盔、甲胄，金光侧逆照。",
+      "acting": "年轻干脆，不借天官声。",
+      "images": [
+        {
+          "path": "xiyou-postproduction/assets/角色库/TB_天兵/仅作参考/天兵.jpg",
+          "source": "剧集/第二十回_黄风岭帮信罪/制作/v01/声线修订/选声剧照/天兵.jpg",
+          "sha256": "63badb340416e961fb6924f814c47d79a7c182d12d03b285c8479022509d755f",
+          "use": "识别",
+          "note": "选声剧照，仅供识别"
+        },
+        {
+          "path": "xiyou-postproduction/assets/角色库/TB_天兵/仅作参考/公堂与白龙马.png",
+          "source": "剧集/第二十回_黄风岭帮信罪/制作/v01/角色/公堂与白龙马.png",
+          "sha256": "579906a118cd600147102531383b7a10c10d5d3ba065f36f221e88a1e02b8a42",
+          "use": "合板",
+          "note": "已审合板，天兵在左三"
+        }
+      ],
+      "voice_id": "复试02-08E_天兵",
+      "voice_label": "年轻果断",
+      "settings": "xiyou-postproduction/assets/声线库/已确认.json",
+      "samples": [
+        {
+          "path": "xiyou-postproduction/assets/角色库/TB_天兵/定声/确认试听01_08E_天兵_拘捕.wav",
+          "source": "xiyou-postproduction/assets/声线库/复试02/试听/08E_天兵_拘捕.wav",
+          "sha256": "01a424020efc0a67c992e67675f56bdaa3b8faaf1685292fc51bf2f61bfb5aed",
+          "text": "猪悟能！收款码涉诈，上天庭受审！",
+          "emotion": "拘捕"
+        }
+      ],
+      "takes": [
+        {
+          "key": "SHOT-EP008-002",
+          "ep": "EP008",
+          "shot": "SHOT-EP008-002",
+          "voice_id": "复试02-08E_天兵",
+          "text": "猪悟能！收款码涉诈，上天庭受审！",
+          "meta": "剧集/第二十回_黄风岭帮信罪/制作/v01/定声制作/干声/SHOT-EP008-002.json",
+          "start_ms": "8800.0",
+          "end_ms": "12130.0",
+          "path": "xiyou-postproduction/assets/角色库/TB_天兵/成片干声/SHOT-EP008-002.wav",
+          "source": "剧集/第二十回_黄风岭帮信罪/制作/v01/定声制作/干声/SHOT-EP008-002.wav",
+          "sha256": "d359d16b74112c7a0c24d3b6be67a0e10c73f353dc14cd96f5ffb88e84975eba",
+          "current": true
+        }
+      ],
+      "reference": {
+        "path": "xiyou-postproduction/assets/角色库/TB_天兵/定声/定音_08E_天兵.wav",
+        "source": "xiyou-postproduction/assets/声线库/复试02/定音/08E_天兵.wav",
+        "sha256": "f9c7d44a3797d2d4d705f9dd61828a899bc4036246c1b15bf70313dd26da1974",
+        "text": "猪悟能！收款码涉诈，上天庭受审！"
+      },
+      "example": "xiyou-postproduction/assets/角色库/TB_天兵/成片干声/SHOT-EP008-002.wav"
+    },
+    "司律天官": {
+      "id": "TG",
+      "alias": [],
+      "detail": "xiyou-postproduction/assets/角色库/TG_司律天官/复用.md",
+      "look": "紫袍高冠、黑须，公案居中。",
+      "acting": "威严清晰，画外与画内同人，和假判官分档。",
+      "images": [
+        {
+          "path": "xiyou-postproduction/assets/角色库/TG_司律天官/仅作参考/司律天官.jpg",
+          "source": "剧集/第二十回_黄风岭帮信罪/制作/v01/声线修订/选声剧照/司律天官.jpg",
+          "sha256": "70b87340135a928ac797ee7c65fd9a6d8f7dd35abb2cd7f60b2bde9f408f0458",
+          "use": "识别",
+          "note": "选声剧照，仅供识别"
+        },
+        {
+          "path": "xiyou-postproduction/assets/角色库/TG_司律天官/仅作参考/公堂与白龙马.png",
+          "source": "剧集/第二十回_黄风岭帮信罪/制作/v01/角色/公堂与白龙马.png",
+          "sha256": "579906a118cd600147102531383b7a10c10d5d3ba065f36f221e88a1e02b8a42",
+          "use": "合板",
+          "note": "已审合板，司律天官在左二"
+        }
+      ],
+      "voice_id": "复试02-09D_司律天官",
+      "voice_label": "公堂威仪",
+      "settings": "xiyou-postproduction/assets/声线库/已确认.json",
+      "samples": [
+        {
+          "path": "xiyou-postproduction/assets/角色库/TG_司律天官/定声/确认试听01_09D_司律天官_下令.wav",
+          "source": "xiyou-postproduction/assets/声线库/复试02/试听/09D_司律天官_下令.wav",
+          "sha256": "72ed1d03cc1805db283e84bce08e89d344c9ac9932fc6a52865ef72e90f5fd8a",
+          "text": "验通联记录，溯灵石流向！",
+          "emotion": "下令"
+        }
+      ],
+      "takes": [
+        {
+          "key": "SHOT-EP008-009",
+          "ep": "EP008",
+          "shot": "SHOT-EP008-009",
+          "voice_id": "复试02-09D_司律天官",
+          "text": "验通联记录，溯灵石流向！",
+          "meta": "剧集/第二十回_黄风岭帮信罪/制作/v01/定声制作/干声/SHOT-EP008-009.json",
+          "start_ms": "32766.667",
+          "end_ms": "35156.667",
+          "path": "xiyou-postproduction/assets/角色库/TG_司律天官/成片干声/SHOT-EP008-009.wav",
+          "source": "剧集/第二十回_黄风岭帮信罪/制作/v01/定声制作/干声/SHOT-EP008-009.wav",
+          "sha256": "c41a8876221c831c42df70d18e1e6411d265b165815410eeceada8a419b5b46e",
+          "current": true
+        },
+        {
+          "key": "SHOT-EP008-021",
+          "ep": "EP008",
+          "shot": "SHOT-EP008-021",
+          "voice_id": "复试02-09D_司律天官",
+          "text": "慢着！没亲手骗人，借码过账照样违法！",
+          "meta": "剧集/第二十回_黄风岭帮信罪/制作/v01/定声制作/干声/SHOT-EP008-021.json",
+          "start_ms": "81566.667",
+          "end_ms": "85256.667",
+          "path": "xiyou-postproduction/assets/角色库/TG_司律天官/成片干声/SHOT-EP008-021.wav",
+          "source": "剧集/第二十回_黄风岭帮信罪/制作/v01/定声制作/干声/SHOT-EP008-021.wav",
+          "sha256": "64d3068fe61b05c36974523f60d3596621d74f67f06bd9381da7d56e2f140452",
+          "current": true
+        },
+        {
+          "key": "SHOT-EP008-022",
+          "ep": "EP008",
+          "shot": "SHOT-EP008-022",
+          "voice_id": "复试02-09D_司律天官",
+          "text": "轻则罚款拘留、账户惩戒，情节严重涉嫌帮信罪！",
+          "meta": "剧集/第二十回_黄风岭帮信罪/制作/v01/定声制作/干声/SHOT-EP008-022.json",
+          "start_ms": "85400.0",
+          "end_ms": "89620.0",
+          "path": "xiyou-postproduction/assets/角色库/TG_司律天官/成片干声/SHOT-EP008-022.wav",
+          "source": "剧集/第二十回_黄风岭帮信罪/制作/v01/定声制作/干声/SHOT-EP008-022.wav",
+          "sha256": "37a3d0eb894db2038dfc6ee2cb470dfee9f003dfd33fbd4423c1198414c546cb",
+          "current": true
+        }
+      ],
+      "reference": {
+        "path": "xiyou-postproduction/assets/角色库/TG_司律天官/定声/定音_09D_司律天官.wav",
+        "source": "xiyou-postproduction/assets/声线库/复试02/定音/09D_司律天官.wav",
+        "sha256": "2a0cca3f2666125d15be94b3a4707b8d0f22f03658b6e36e34391f48a733b0b3",
+        "text": "验通联记录，溯灵石流向！"
+      },
+      "example": "xiyou-postproduction/assets/角色库/TG_司律天官/成片干声/SHOT-EP008-021.wav"
+    },
+    "鳜婆": {
+      "id": "GP",
+      "alias": [
+        "斑衣鳜婆"
+      ],
+      "detail": "xiyou-postproduction/assets/角色库/GP_鳜婆/复用.md",
+      "look": "银灰高髻、鱼鳍和青绿色衣饰。",
+      "acting": "水下和电话滤镜在干声之后添加。",
+      "images": [
+        {
+          "path": "xiyou-postproduction/assets/角色库/GP_鳜婆/仅作参考/鳜婆.jpg",
+          "source": "剧集/第二十回_黄风岭帮信罪/制作/v01/声线修订/选声剧照/鳜婆.jpg",
+          "sha256": "1585380de825e7d55c2b460561c14c0c40fa2fdd37ff8783d1bb14dec3519c93",
+          "use": "识别",
+          "note": "选声剧照，仅供识别"
+        },
+        {
+          "path": "xiyou-postproduction/assets/角色库/GP_鳜婆/仅作参考/通天河水府.png",
+          "source": "剧集/第四十八回_通天河机票退改签/制作/v01/角色/通天河水府.png",
+          "sha256": "96109b76c5fcada28167a95ae4d23969a6495fa77967d92f84fb31a69918934a",
+          "use": "合板",
+          "note": "已审合板，鳜婆在左二"
+        }
+      ],
+      "voice_id": "复试02-10D_鳜婆",
+      "voice_label": "柔声催促",
+      "settings": "xiyou-postproduction/assets/声线库/已确认.json",
+      "samples": [
+        {
+          "path": "xiyou-postproduction/assets/角色库/GP_鳜婆/定声/确认试听01_10D_鳜婆_诱导.wav",
+          "source": "xiyou-postproduction/assets/声线库/复试02/试听/10D_鳜婆_诱导.wav",
+          "sha256": "abdccc66b2774d39adf0422eec028a08ef9b9e20c1219bc166fa93cf903fbb7d",
+          "text": "开灵石钱包验额度，赔款秒到！",
+          "emotion": "诱导"
+        }
+      ],
+      "takes": [
+        {
+          "key": "SHOT-EP009-002",
+          "ep": "EP009",
+          "shot": "SHOT-EP009-002",
+          "voice_id": "复试02-10D_鳜婆",
+          "text": "大王，唐僧的灵舟行程买到了！您降雪封河，我扮灵舟司骗他踏冰送钱！",
+          "meta": "剧集/第四十八回_通天河机票退改签/制作/v01/定声制作/干声/SHOT-EP009-002.json",
+          "start_ms": "7743.333",
+          "end_ms": "14463.333",
+          "path": "xiyou-postproduction/assets/角色库/GP_鳜婆/成片干声/SHOT-EP009-002.wav",
+          "source": "剧集/第四十八回_通天河机票退改签/制作/v01/定声制作/干声/SHOT-EP009-002.wav",
+          "sha256": "705930f7143fcf19ae0a10de3720b1bf6300e3f0f831d69d3a7ebc1960007774",
+          "current": true
+        },
+        {
+          "key": "SHOT-EP009-006",
+          "ep": "EP009",
+          "shot": "SHOT-EP009-006",
+          "voice_id": "复试02-10D_鳜婆",
+          "text": "通天灵舟司！暴雪致八一八一停航，赔三百延误金！改对岸补舟，踏冰快走！",
+          "meta": "剧集/第四十八回_通天河机票退改签/制作/v01/定声制作/干声/SHOT-EP009-006.json",
+          "start_ms": "23983.333",
+          "end_ms": "30313.333",
+          "path": "xiyou-postproduction/assets/角色库/GP_鳜婆/成片干声/SHOT-EP009-006.wav",
+          "source": "剧集/第四十八回_通天河机票退改签/制作/v01/定声制作/干声/SHOT-EP009-006.wav",
+          "sha256": "eeb4a5f9cd07fa983d6eec1f8951933d850bd67bdef8d75a02f06cfb2fbfbaa0",
+          "current": true
+        },
+        {
+          "key": "SHOT-EP009-009",
+          "ep": "EP009",
+          "shot": "SHOT-EP009-009",
+          "voice_id": "复试02-10D_鳜婆",
+          "text": "理赔两分钟关！点链接、开屏幕共享领三百！",
+          "meta": "剧集/第四十八回_通天河机票退改签/制作/v01/定声制作/干声/SHOT-EP009-009.json",
+          "start_ms": "38366.667",
+          "end_ms": "41816.667",
+          "path": "xiyou-postproduction/assets/角色库/GP_鳜婆/成片干声/SHOT-EP009-009.wav",
+          "source": "剧集/第四十八回_通天河机票退改签/制作/v01/定声制作/干声/SHOT-EP009-009.wav",
+          "sha256": "e4f9c888b04d60c596db4764f37c1769329e966202ec6fa6ab72bdd79fbd7114",
+          "current": true
+        },
+        {
+          "key": "SHOT-EP009-011",
+          "ep": "EP009",
+          "shot": "SHOT-EP009-011",
+          "voice_id": "复试02-10D_鳜婆",
+          "text": "开灵石钱包验额度，赔款秒到！",
+          "meta": "剧集/第四十八回_通天河机票退改签/制作/v01/定声制作/干声/SHOT-EP009-011.json",
+          "start_ms": "44320.0",
+          "end_ms": "47600.0",
+          "path": "xiyou-postproduction/assets/角色库/GP_鳜婆/成片干声/SHOT-EP009-011.wav",
+          "source": "剧集/第四十八回_通天河机票退改签/制作/v01/定声制作/干声/SHOT-EP009-011.wav",
+          "sha256": "a761e067adb3d24ce080b61eb6e29c67bea9f20b9de9551291d586913b1c062a",
+          "current": true
+        }
+      ],
+      "reference": {
+        "path": "xiyou-postproduction/assets/角色库/GP_鳜婆/定声/定音_10D_鳜婆.wav",
+        "source": "xiyou-postproduction/assets/声线库/复试02/定音/10D_鳜婆.wav",
+        "sha256": "7c3eb5cb9a072071074524bf876f75e01255250649c457c990965866ab2c9816",
+        "text": "开灵石钱包验额度，赔款秒到！"
+      },
+      "example": "xiyou-postproduction/assets/角色库/GP_鳜婆/成片干声/SHOT-EP009-006.wav"
+    },
+    "灵感大王": {
+      "id": "LG",
+      "alias": [],
+      "detail": "xiyou-postproduction/assets/角色库/LG_灵感大王/复用.md",
+      "look": "鱼鳍、金冠、暗青甲与水府王座。",
+      "acting": "怒喝要稳，和鳜婆交替检查声源。",
+      "images": [
+        {
+          "path": "xiyou-postproduction/assets/角色库/LG_灵感大王/仅作参考/灵感大王.jpg",
+          "source": "剧集/第二十回_黄风岭帮信罪/制作/v01/声线修订/选声剧照/灵感大王.jpg",
+          "sha256": "aa0a4d897ae75a8200953e7975738651da801e7e66dfd78d4f5eb853665bb0bb",
+          "use": "识别",
+          "note": "选声剧照，仅供识别"
+        },
+        {
+          "path": "xiyou-postproduction/assets/角色库/LG_灵感大王/仅作参考/通天河水府.png",
+          "source": "剧集/第四十八回_通天河机票退改签/制作/v01/角色/通天河水府.png",
+          "sha256": "96109b76c5fcada28167a95ae4d23969a6495fa77967d92f84fb31a69918934a",
+          "use": "合板",
+          "note": "已审合板，灵感大王在左一"
+        }
+      ],
+      "voice_id": "复试02-11D_灵感大王",
+      "voice_label": "沉嗓怒喝",
+      "settings": "xiyou-postproduction/assets/声线库/已确认.json",
+      "samples": [
+        {
+          "path": "xiyou-postproduction/assets/角色库/LG_灵感大王/定声/确认试听01_11D_灵感大王_动怒.wav",
+          "source": "xiyou-postproduction/assets/声线库/复试02/试听/11D_灵感大王_动怒.wav",
+          "sha256": "7f5a08e1464cf261b5ca5a85c6a7728f914767374df83ea8d339a6625d80771a",
+          "text": "钱骗不到，先吃唐僧！开！",
+          "emotion": "动怒"
+        }
+      ],
+      "takes": [
+        {
+          "key": "SHOT-EP009-003",
+          "ep": "EP009",
+          "shot": "SHOT-EP009-003",
+          "voice_id": "复试02-11D_灵感大王",
+          "text": "好！人财两得！",
+          "meta": "剧集/第四十八回_通天河机票退改签/制作/v01/定声制作/干声/SHOT-EP009-003.json",
+          "start_ms": "14550.0",
+          "end_ms": "16770.0",
+          "path": "xiyou-postproduction/assets/角色库/LG_灵感大王/成片干声/SHOT-EP009-003.wav",
+          "source": "剧集/第四十八回_通天河机票退改签/制作/v01/定声制作/干声/SHOT-EP009-003.wav",
+          "sha256": "aebfc4aed06885ad830581b53bc488ae037102702b1e8573107b56536d1f7a27",
+          "current": true
+        },
+        {
+          "key": "SHOT-EP009-019",
+          "ep": "EP009",
+          "shot": "SHOT-EP009-019",
+          "voice_id": "复试02-11D_灵感大王",
+          "text": "钱骗不到，先吃唐僧！开！",
+          "meta": "剧集/第四十八回_通天河机票退改签/制作/v01/定声制作/干声/SHOT-EP009-019.json",
+          "start_ms": "72933.333",
+          "end_ms": "75563.333",
+          "path": "xiyou-postproduction/assets/角色库/LG_灵感大王/成片干声/SHOT-EP009-019.wav",
+          "source": "剧集/第四十八回_通天河机票退改签/制作/v01/定声制作/干声/SHOT-EP009-019.wav",
+          "sha256": "2a499dcbb71324e2faf9cb87545f34fff63e3e2b665a7e9797e64b2e76785e7c",
+          "current": true
+        }
+      ],
+      "reference": {
+        "path": "xiyou-postproduction/assets/角色库/LG_灵感大王/定声/定音_11D_灵感大王.wav",
+        "source": "xiyou-postproduction/assets/声线库/复试02/定音/11D_灵感大王.wav",
+        "sha256": "a8549c4a40236cf1125ed5ad78170791c89a25735fc4379b551df6acaa185c70",
+        "text": "钱骗不到，先吃唐僧！开！"
+      },
+      "example": "xiyou-postproduction/assets/角色库/LG_灵感大王/成片干声/SHOT-EP009-019.wav"
+    },
+    "白衣女子": {
+      "id": "BY",
+      "alias": [
+        "金鼻白毛老鼠精",
+        "白毛老鼠精"
+      ],
+      "detail": "xiyou-postproduction/assets/角色库/BY_白衣女子/复用.md",
+      "look": "白衣高髻。人形和露馅变化分版取用。",
+      "acting": "温柔试探，语音消息与镜内保留相同音色。",
+      "images": [
+        {
+          "path": "xiyou-postproduction/assets/角色库/BY_白衣女子/仅作参考/白衣女子.jpg",
+          "source": "剧集/第二十回_黄风岭帮信罪/制作/v01/声线修订/选声剧照/白衣女子.jpg",
+          "sha256": "2fe3f71b2529b778e9902bb28d9143f371ea97a271a8975dedc046d1af3d434d",
+          "use": "识别",
+          "note": "选声剧照，仅供识别"
+        },
+        {
+          "path": "xiyou-postproduction/assets/角色库/BY_白衣女子/仅作参考/无底洞四形.png",
+          "source": "剧集/第八十一回_无底洞杀猪盘/制作/v01/角色/无底洞四形.png",
+          "sha256": "5af37af818350810a53ec85b555a327d798dffdacd8a15d89f584184b9eed545",
+          "use": "合板",
+          "note": "已审合板，左一白衣人形、左三双剑幻影、左四白鼠原形。左二是悟空化身"
+        }
+      ],
+      "voice_id": "复试02-12E_白衣女子",
+      "voice_label": "温柔试探",
+      "settings": "xiyou-postproduction/assets/声线库/已确认.json",
+      "samples": [
+        {
+          "path": "xiyou-postproduction/assets/角色库/BY_白衣女子/定声/确认试听01_12E_白衣女子_试探.wav",
+          "source": "xiyou-postproduction/assets/声线库/复试02/试听/12E_白衣女子_试探.wav",
+          "sha256": "7763bca87e4bd01c299de9a25c759bbffd240b343005e83f732579ae4bf724e8",
+          "text": "取完经，高老庄给我也留间房？",
+          "emotion": "试探"
+        }
+      ],
+      "takes": [
+        {
+          "key": "SHOT-EP011-001",
+          "ep": "EP011",
+          "shot": "SHOT-EP011-001",
+          "voice_id": "复试02-12E_白衣女子",
+          "text": "轻点儿！底下还有半个我呢！",
+          "meta": "剧集/第八十一回_无底洞杀猪盘/制作/v01/定声制作/干声/SHOT-EP011-001.json",
+          "start_ms": "5003.333",
+          "end_ms": "7063.333",
+          "path": "xiyou-postproduction/assets/角色库/BY_白衣女子/成片干声/SHOT-EP011-001.wav",
+          "source": "剧集/第八十一回_无底洞杀猪盘/制作/v01/定声制作/干声/SHOT-EP011-001.wav",
+          "sha256": "0d1e215ebdec6208da4912181c8fda665f2a63a1f3a6561c58169569516d5d31",
+          "current": true
+        },
+        {
+          "key": "SHOT-EP011-002",
+          "ep": "EP011",
+          "shot": "SHOT-EP011-002",
+          "voice_id": "复试02-12E_白衣女子",
+          "text": "恩公叫什么？",
+          "meta": "剧集/第八十一回_无底洞杀猪盘/制作/v01/定声制作/干声/SHOT-EP011-002.json",
+          "start_ms": "10300.0",
+          "end_ms": "11490.0",
+          "path": "xiyou-postproduction/assets/角色库/BY_白衣女子/成片干声/SHOT-EP011-002.wav",
+          "source": "剧集/第八十一回_无底洞杀猪盘/制作/v01/定声制作/干声/SHOT-EP011-002.wav",
+          "sha256": "cb69725652dde33bb63598d05dc4470f7c6765771bc89c403e1903c6fe8b1853",
+          "current": true
+        },
+        {
+          "key": "SHOT-EP011-003_02",
+          "ep": "EP011",
+          "shot": "SHOT-EP011-003",
+          "voice_id": "复试02-12E_白衣女子",
+          "text": "我问的是你的名字。",
+          "meta": "剧集/第八十一回_无底洞杀猪盘/制作/v01/定声制作/配音记录/采用版/SHOT-EP011-003_02.json",
+          "start_ms": "12984.0",
+          "end_ms": "14784.0",
+          "path": "xiyou-postproduction/assets/角色库/BY_白衣女子/成片干声/SHOT-EP011-003_02.wav",
+          "source": "剧集/第八十一回_无底洞杀猪盘/制作/v01/定声制作/配音记录/采用版/SHOT-EP011-003_02.wav",
+          "sha256": "2280ee0ff122c6315354502b31d1a4276706c7550f214c2554fa47c58466a496",
+          "current": true
+        },
+        {
+          "key": "SHOT-EP011-029",
+          "ep": "EP011",
+          "shot": "SHOT-EP011-029",
+          "voice_id": "复试02-12E_白衣女子",
+          "text": "悟能，寺规避嫌我不敢见人，谁给你留饭呀？",
+          "meta": "剧集/第八十一回_无底洞杀猪盘/制作/v01/定声制作/干声/SHOT-EP011-029.json",
+          "start_ms": "22771.667",
+          "end_ms": "26561.667",
+          "path": "xiyou-postproduction/assets/角色库/BY_白衣女子/成片干声/SHOT-EP011-029.wav",
+          "source": "剧集/第八十一回_无底洞杀猪盘/制作/v01/定声制作/干声/SHOT-EP011-029.wav",
+          "sha256": "dafbd0e793430b21b7073fe65913801e4fe06835ec198620335ea8b235ea359d",
+          "current": true
+        },
+        {
+          "key": "SHOT-EP011-007_02",
+          "ep": "EP011",
+          "shot": "SHOT-EP011-007",
+          "voice_id": "复试02-12E_白衣女子",
+          "text": "嘘，趁热吃。",
+          "meta": "剧集/第八十一回_无底洞杀猪盘/制作/v01/定声制作/干声/SHOT-EP011-007_02.json",
+          "start_ms": "31965.0",
+          "end_ms": "33335.0",
+          "path": "xiyou-postproduction/assets/角色库/BY_白衣女子/成片干声/SHOT-EP011-007_02.wav",
+          "source": "剧集/第八十一回_无底洞杀猪盘/制作/v01/定声制作/干声/SHOT-EP011-007_02.wav",
+          "sha256": "8f072c32b019fa5bbf0dcdf7d66fe342d7e7fecec9168c50fb82fd3e314b1346",
+          "current": true
+        },
+        {
+          "key": "SHOT-EP011-008_01",
+          "ep": "EP011",
+          "shot": "SHOT-EP011-008",
+          "voice_id": "复试02-12E_白衣女子",
+          "text": "取完经，高老庄给我也留间房？",
+          "meta": "剧集/第八十一回_无底洞杀猪盘/制作/v01/定声制作/干声/SHOT-EP011-008_01.json",
+          "start_ms": "33800.0",
+          "end_ms": "36500.0",
+          "path": "xiyou-postproduction/assets/角色库/BY_白衣女子/成片干声/SHOT-EP011-008_01.wav",
+          "source": "剧集/第八十一回_无底洞杀猪盘/制作/v01/定声制作/干声/SHOT-EP011-008_01.wav",
+          "sha256": "eca6e3ed9228a7602db84e1cd2fb04107f1ae903711776e4257fdc0f362e69b6",
+          "current": true
+        },
+        {
+          "key": "SHOT-EP011-010",
+          "ep": "EP011",
+          "shot": "SHOT-EP011-010",
+          "voice_id": "复试02-12E_白衣女子",
+          "text": "傻悟能，我在灵石阁掌过账，知结算漏洞，先投百枚攒家底！",
+          "meta": "剧集/第八十一回_无底洞杀猪盘/制作/v01/定声制作/干声/SHOT-EP011-010.json",
+          "start_ms": "42850.0",
+          "end_ms": "48150.0",
+          "path": "xiyou-postproduction/assets/角色库/BY_白衣女子/成片干声/SHOT-EP011-010.wav",
+          "source": "剧集/第八十一回_无底洞杀猪盘/制作/v01/定声制作/干声/SHOT-EP011-010.wav",
+          "sha256": "983c3630bbf885de918a2d51be328e60786860651d1f6fab28fdab02f97f6835",
+          "current": true
+        },
+        {
+          "key": "SHOT-EP011-011_02",
+          "ep": "EP011",
+          "shot": "SHOT-EP011-011",
+          "voice_id": "复试02-12E_白衣女子",
+          "text": "现在就提，我等你。",
+          "meta": "剧集/第八十一回_无底洞杀猪盘/制作/v01/定声制作/干声/SHOT-EP011-011_02.json",
+          "start_ms": "50461.667",
+          "end_ms": "52071.667",
+          "path": "xiyou-postproduction/assets/角色库/BY_白衣女子/成片干声/SHOT-EP011-011_02.wav",
+          "source": "剧集/第八十一回_无底洞杀猪盘/制作/v01/定声制作/干声/SHOT-EP011-011_02.wav",
+          "sha256": "4166a05e9bd6dc927d5052517c184f36db3b561b08f090f050fb79836084d018",
+          "current": true
+        },
+        {
+          "key": "SHOT-EP011-013",
+          "ep": "EP011",
+          "shot": "SHOT-EP011-013",
+          "voice_id": "复试02-12E_白衣女子",
+          "text": "漏洞今晚关！凑两万灵石，明儿就有家！",
+          "meta": "剧集/第八十一回_无底洞杀猪盘/制作/v01/定声制作/干声/SHOT-EP011-013.json",
+          "start_ms": "55940.0",
+          "end_ms": "59460.0",
+          "path": "xiyou-postproduction/assets/角色库/BY_白衣女子/成片干声/SHOT-EP011-013.wav",
+          "source": "剧集/第八十一回_无底洞杀猪盘/制作/v01/定声制作/干声/SHOT-EP011-013.wav",
+          "sha256": "53af16289cc0b1b35c67f2c887430297f0de521191ae83ff4f9a74dd9e4c7418",
+          "current": true
+        },
+        {
+          "key": "SHOT-EP011-017",
+          "ep": "EP011",
+          "shot": "SHOT-EP011-017",
+          "voice_id": "复试02-12E_白衣女子",
+          "text": "规矩扣不了！再转五千解冻，不然全作废！",
+          "meta": "剧集/第八十一回_无底洞杀猪盘/制作/v01/定声制作/干声/SHOT-EP011-017.json",
+          "start_ms": "69410.0",
+          "end_ms": "72890.0",
+          "path": "xiyou-postproduction/assets/角色库/BY_白衣女子/成片干声/SHOT-EP011-017.wav",
+          "source": "剧集/第八十一回_无底洞杀猪盘/制作/v01/定声制作/干声/SHOT-EP011-017.wav",
+          "sha256": "1fdef12a735aaf3fd5e65d3c3427f3a78ef30a91081c6d3a032192d0dd67bc1f",
+          "current": true
+        },
+        {
+          "key": "SHOT-EP011-021",
+          "ep": "EP011",
+          "shot": "SHOT-EP011-021",
+          "voice_id": "复试02-12E_白衣女子",
+          "text": "……明儿咱就有家了。",
+          "meta": "剧集/第八十一回_无底洞杀猪盘/制作/v01/定声制作/干声/SHOT-EP011-021.json",
+          "start_ms": "88526.667",
+          "end_ms": "89806.667",
+          "path": "xiyou-postproduction/assets/角色库/BY_白衣女子/成片干声/SHOT-EP011-021.wav",
+          "source": "剧集/第八十一回_无底洞杀猪盘/制作/v01/定声制作/干声/SHOT-EP011-021.wav",
+          "sha256": "effb10e5aa4ed0b1bd8ce89b323754a8864763b2446fb6e73c34e5c2c1b16601",
+          "current": true
+        }
+      ],
+      "reference": {
+        "path": "xiyou-postproduction/assets/角色库/BY_白衣女子/定声/定音_12E_白衣女子.wav",
+        "source": "xiyou-postproduction/assets/声线库/复试02/定音/12E_白衣女子.wav",
+        "sha256": "b3db17684a45a03050cfe2af23600221246d8d8b409193272a265bf650b89889",
+        "text": "取完经，高老庄给我也留间房？"
+      },
+      "example": "xiyou-postproduction/assets/角色库/BY_白衣女子/成片干声/SHOT-EP011-007_02.wav"
+    },
+    "假判官": {
+      "id": "JP",
+      "alias": [],
+      "detail": "xiyou-postproduction/assets/角色库/JP_假判官/复用.md",
+      "look": "青面、窄长黑须、帽心翡翠和乌纱横翅。",
+      "acting": "001、003 阴冷，005 假热心，008 电话画外，011 怒，013、018 穿帮。四态同声。不可混用司律天官。",
+      "images": [
+        {
+          "path": "xiyou-postproduction/assets/角色库/JP_假判官/造型/假判官_阴恻恻.png",
+          "source": "剧集/第三回_地府注销校园贷/制作/v01/角色/假判官_阴恻恻.png",
+          "sha256": "b1101dfd23c20bfa6ed777ecb763f5b6f324c75b07b8d3804e706bae6e93fc5f",
+          "use": "单人",
+          "note": "001、003 · 阴恻恻"
+        },
+        {
+          "path": "xiyou-postproduction/assets/角色库/JP_假判官/造型/假判官_假热心.png",
+          "source": "剧集/第三回_地府注销校园贷/制作/v01/角色/假判官_假热心.png",
+          "sha256": "9bf2f4fe29317b93e9ceafbbf9e3e8c53221839a7761485162dbefbf8bf81b16",
+          "use": "单人",
+          "note": "005 · 假热心"
+        },
+        {
+          "path": "xiyou-postproduction/assets/角色库/JP_假判官/造型/假判官_恼怒.png",
+          "source": "剧集/第三回_地府注销校园贷/制作/v01/角色/假判官_恼怒.png",
+          "sha256": "ffdd72bf4a3eb65e903ff9d01070cd3035adc59df319c35a75ba5934fd545d9e",
+          "use": "单人",
+          "note": "011 · 恼怒"
+        },
+        {
+          "path": "xiyou-postproduction/assets/角色库/JP_假判官/造型/假判官_惊恐穿帮.png",
+          "source": "剧集/第三回_地府注销校园贷/制作/v01/角色/假判官_惊恐穿帮.png",
+          "sha256": "3628f44f8870f097c8d896bef70f8392fafafbf212704fdc0ab510ba7aee2406",
+          "use": "单人",
+          "note": "013、018 · 惊恐穿帮"
+        }
+      ],
+      "voice_id": "试声04-JPA_假判官",
+      "voice_label": "威严压人",
+      "settings": "xiyou-postproduction/assets/声线库/已确认.json",
+      "samples": [
+        {
+          "path": "xiyou-postproduction/assets/角色库/JP_假判官/定声/确认试听01_JP_假判官_A_008_急催.wav",
+          "source": "xiyou-postproduction/assets/声线库/试声04/试听/JP_假判官_A_008_急催.wav",
+          "sha256": "b9db1e827862e1557c3f1734d3ddd1ffe203a19616075caf84a08429a5375222",
+          "text": "快点确认！再拖一息，墨笔落簿！",
+          "emotion": "急催"
+        },
+        {
+          "path": "xiyou-postproduction/assets/角色库/JP_假判官/定声/确认试听02_JP_假判官_A_005_哄骗.wav",
+          "source": "xiyou-postproduction/assets/声线库/试声04/试听/JP_假判官_A_005_哄骗.wav",
+          "sha256": "ca7b189c49efc97e51b49ea97820abea7ce13fd40bb5ff0cd83d66cc8823c1a9",
+          "text": "别慌！旧学籍挂着三家钱庄额度，借空转入清零专户，验完秒退！",
+          "emotion": "哄骗"
+        },
+        {
+          "path": "xiyou-postproduction/assets/角色库/JP_假判官/定声/确认试听03_JP_假判官_A_011_翻脸.wav",
+          "source": "xiyou-postproduction/assets/声线库/试声04/试听/JP_假判官_A_011_翻脸.wav",
+          "sha256": "77ffff35ac626395103cbeff50f06877362a53cb5a675c92635c867575dc793e",
+          "text": "少插嘴！敢拦阴司，一并勾黑生死簿！",
+          "emotion": "翻脸"
+        }
+      ],
+      "takes": [
+        {
+          "key": "SHOT-EP005-001",
+          "ep": "EP005",
+          "shot": "SHOT-EP005-001",
+          "voice_id": "试声04-JPA_假判官",
+          "text": "猪悟能！天河书院校园贷未注销，子时不清零，立黑生死簿！",
+          "meta": "剧集/第三回_地府注销校园贷/制作/v01/定声制作/干声/SHOT-EP005-001.json",
+          "start_ms": "4960.0",
+          "end_ms": "10640.0",
+          "path": "xiyou-postproduction/assets/角色库/JP_假判官/成片干声/SHOT-EP005-001.wav",
+          "source": "剧集/第三回_地府注销校园贷/制作/v01/定声制作/干声/SHOT-EP005-001.wav",
+          "sha256": "d464ec45cd63d96c067f7f9eb1734e49486eed3332e37c61d634cda8a6b2ce2d",
+          "current": true
+        },
+        {
+          "key": "SHOT-EP005-003",
+          "ep": "EP005",
+          "shot": "SHOT-EP005-003",
+          "voice_id": "试声04-JPA_假判官",
+          "text": "旧籍住址分毫不差！新规严查，误点也算，黑了征信考察立废！",
+          "meta": "剧集/第三回_地府注销校园贷/制作/v01/定声制作/干声/SHOT-EP005-003.json",
+          "start_ms": "14750.0",
+          "end_ms": "20450.0",
+          "path": "xiyou-postproduction/assets/角色库/JP_假判官/成片干声/SHOT-EP005-003.wav",
+          "source": "剧集/第三回_地府注销校园贷/制作/v01/定声制作/干声/SHOT-EP005-003.wav",
+          "sha256": "ada669dc948ebec7d43e9dad60c54a8ebb382ce36fe24197392fcffe0216b88f",
+          "current": true
+        },
+        {
+          "key": "SHOT-EP005-005",
+          "ep": "EP005",
+          "shot": "SHOT-EP005-005",
+          "voice_id": "试声04-JPA_假判官",
+          "text": "别慌！旧学籍挂着三家钱庄额度，借空转入清零专户，验完秒退！",
+          "meta": "剧集/第三回_地府注销校园贷/制作/v01/定声制作/干声/SHOT-EP005-005.json",
+          "start_ms": "24635.0",
+          "end_ms": "30215.0",
+          "path": "xiyou-postproduction/assets/角色库/JP_假判官/成片干声/SHOT-EP005-005.wav",
+          "source": "剧集/第三回_地府注销校园贷/制作/v01/定声制作/干声/SHOT-EP005-005.wav",
+          "sha256": "ca7b189c49efc97e51b49ea97820abea7ce13fd40bb5ff0cd83d66cc8823c1a9",
+          "current": true
+        },
+        {
+          "key": "SHOT-EP005-008",
+          "ep": "EP005",
+          "shot": "SHOT-EP005-008",
+          "voice_id": "试声04-JPA_假判官",
+          "text": "快点确认！再拖一息，墨笔落簿！",
+          "meta": "剧集/第三回_地府注销校园贷/制作/v01/定声制作/干声/SHOT-EP005-008.json",
+          "start_ms": "38610.0",
+          "end_ms": "41540.0",
+          "path": "xiyou-postproduction/assets/角色库/JP_假判官/成片干声/SHOT-EP005-008.wav",
+          "source": "剧集/第三回_地府注销校园贷/制作/v01/定声制作/干声/SHOT-EP005-008.wav",
+          "sha256": "b9db1e827862e1557c3f1734d3ddd1ffe203a19616075caf84a08429a5375222",
+          "current": true
+        },
+        {
+          "key": "SHOT-EP005-011",
+          "ep": "EP005",
+          "shot": "SHOT-EP005-011",
+          "voice_id": "试声04-JPA_假判官",
+          "text": "少插嘴！敢拦阴司，一并勾黑生死簿！",
+          "meta": "剧集/第三回_地府注销校园贷/制作/v01/定声制作/干声/SHOT-EP005-011.json",
+          "start_ms": "49980.0",
+          "end_ms": "53350.0",
+          "path": "xiyou-postproduction/assets/角色库/JP_假判官/成片干声/SHOT-EP005-011.wav",
+          "source": "剧集/第三回_地府注销校园贷/制作/v01/定声制作/干声/SHOT-EP005-011.wav",
+          "sha256": "77ffff35ac626395103cbeff50f06877362a53cb5a675c92635c867575dc793e",
+          "current": true
+        }
+      ],
+      "reference": {
+        "path": "xiyou-postproduction/assets/角色库/JP_假判官/定声/定音_JP_假判官_A.wav",
+        "source": "xiyou-postproduction/assets/声线库/试声04/定音/JP_假判官_A.wav",
+        "sha256": "d3da0cd0c62000d763cbe4628407cc6c7681a6bbd190167d08851fb0246dcbb3",
+        "text": "少插嘴！敢拦阴司，一并勾黑生死簿！"
+      },
+      "example": "xiyou-postproduction/assets/角色库/JP_假判官/成片干声/SHOT-EP005-001.wav"
+    },
+    "山狸小妖": {
+      "id": "DM1",
+      "alias": [],
+      "detail": "xiyou-postproduction/assets/角色库/DM1_山狸小妖/复用.md",
+      "look": "矮胖、赭毛、棕黄补丁衣，站在合照左侧。",
+      "acting": "018 穿帮才出现，各一盏幽绿纸灯。尖叫归动作声，无独立台词。",
+      "images": [
+        {
+          "path": "xiyou-postproduction/assets/角色库/DM1_山狸小妖/仅作参考/破洞打光小妖_两只.png",
+          "source": "剧集/第三回_地府注销校园贷/制作/v01/角色/破洞打光小妖_两只.png",
+          "sha256": "d6eb2bce4af51a8be028db0bfc24e0816a6514fca3603bcd4992e092d25f913d",
+          "use": "合板",
+          "note": "双人图共用，限定 018"
+        }
+      ],
+      "voice_id": null,
+      "voice_label": "无台词",
+      "settings": null,
+      "samples": [],
+      "takes": [],
+      "example": null
+    },
+    "山鼠小妖": {
+      "id": "DM2",
+      "alias": [],
+      "detail": "xiyou-postproduction/assets/角色库/DM2_山鼠小妖/复用.md",
+      "look": "高瘦、灰蓝大耳、青灰破短打，站在合照右侧。",
+      "acting": "018 穿帮才出现，各一盏幽绿纸灯。尖叫归动作声，无独立台词。",
+      "images": [
+        {
+          "path": "xiyou-postproduction/assets/角色库/DM2_山鼠小妖/仅作参考/破洞打光小妖_两只.png",
+          "source": "剧集/第三回_地府注销校园贷/制作/v01/角色/破洞打光小妖_两只.png",
+          "sha256": "d6eb2bce4af51a8be028db0bfc24e0816a6514fca3603bcd4992e092d25f913d",
+          "use": "合板",
+          "note": "双人图共用，限定 018"
+        }
+      ],
+      "voice_id": null,
+      "voice_label": "无台词",
+      "settings": null,
+      "samples": [],
+      "takes": [],
+      "example": null
+    },
+    "红孩儿": {
+      "id": "HH",
+      "alias": [
+        "圣婴大王",
+        "圣婴"
+      ],
+      "detail": "xiyou-postproduction/assets/角色库/HH_红孩儿/复用.md",
+      "look": "二稿。鬓侧剃青、三簇冲天发、额心火纹、挑眉虎牙。绣金龙红兜肚，真身另加龙凤战裙，赤足。",
+      "acting": "001 佯哭求助，008 电话催促，010–012 脸色转狠，022 才露龙凤战裙和左手火尖枪，015 后段才戴箍，019 侧跪。全程同一音色。赤足须核五趾、脚踝、膝盖、接地与遮挡，禁用旧图。",
+      "images": [
+        {
+          "path": "xiyou-postproduction/assets/角色库/HH_红孩儿/造型/红孩儿_装弱_二稿.png",
+          "source": "剧集/第四十回_枯松涧代寄黄金/制作/v01/角色/红孩儿_装弱_二稿.png",
+          "sha256": "0148b35e3a5388d4932734a0597b9564799f84ffed8bb1afcaa44930825bac55",
+          "use": "单人",
+          "note": "童态 · 装弱"
+        },
+        {
+          "path": "xiyou-postproduction/assets/角色库/HH_红孩儿/仅作参考/红孩儿_兜肚发难_二稿.png",
+          "source": "剧集/第四十回_枯松涧代寄黄金/制作/v01/角色/红孩儿_兜肚发难_二稿.png",
+          "sha256": "be451e47fa9767798e0ebae1a5a07cfccc2ea4068117d2d8eb2729b461326ed9",
+          "use": "表情",
+          "note": "010–012 · 只变表情"
+        },
+        {
+          "path": "xiyou-postproduction/assets/角色库/HH_红孩儿/造型/红孩儿_圣婴真身_二稿.png",
+          "source": "剧集/第四十回_枯松涧代寄黄金/制作/v01/角色/红孩儿_圣婴真身_二稿.png",
+          "sha256": "f7706b1e551d32688ade40559fa6772ef1ff7d326a7f704a943dbe00afd2b5a5",
+          "use": "单人",
+          "note": "022、013、015 开镜 · 左手枪"
+        },
+        {
+          "path": "xiyou-postproduction/assets/角色库/HH_红孩儿/造型/红孩儿_伏法_二稿.png",
+          "source": "剧集/第四十回_枯松涧代寄黄金/制作/v01/角色/红孩儿_伏法_二稿.png",
+          "sha256": "7e893a47f57963e1a90875d9cd09378cd245f19bb7091a0938132ec49d456cb7",
+          "use": "单人",
+          "note": "015 后段与 019 · 空手垂首"
+        }
+      ],
+      "voice_id": "试声04-HHA_红孩儿",
+      "voice_label": "小霸王",
+      "settings": "xiyou-postproduction/assets/声线库/已确认.json",
+      "samples": [
+        {
+          "path": "xiyou-postproduction/assets/角色库/HH_红孩儿/定声/确认试听01_HH_红孩儿_A_022_翻脸.wav",
+          "source": "xiyou-postproduction/assets/声线库/试声04/试听/HH_红孩儿_A_022_翻脸.wav",
+          "sha256": "227c298b0d31db8ed86a12949582d4ae6f264fcf8096bee491764a24c1ef3691",
+          "text": "拿了佣金上了贼船，还想脱身？赃款换足金，官府也查不着！",
+          "emotion": "翻脸"
+        },
+        {
+          "path": "xiyou-postproduction/assets/角色库/HH_红孩儿/定声/确认试听02_HH_红孩儿_A_001_装哭.wav",
+          "source": "xiyou-postproduction/assets/声线库/试声04/试听/HH_红孩儿_A_001_装哭.wav",
+          "sha256": "c3f2000c1e42d702f6ee3f33148c9a81f3d913e8a2a85eec3222403b27471081",
+          "text": "救命啊！山贼抢完包袱把俺吊树上，脚都摔崴啦！",
+          "emotion": "装哭"
+        }
+      ],
+      "takes": [
+        {
+          "key": "SHOT-EP012-001",
+          "ep": "EP012",
+          "shot": "SHOT-EP012-001",
+          "voice_id": "试声04-HHA_红孩儿",
+          "text": "救命啊！山贼抢完包袱把俺吊树上，脚都摔崴啦！",
+          "meta": "剧集/第四十回_枯松涧代寄黄金/制作/v01/定声制作/干声/SHOT-EP012-001.json",
+          "start_ms": "5080.0",
+          "end_ms": "9270.0",
+          "path": "xiyou-postproduction/assets/角色库/HH_红孩儿/成片干声/SHOT-EP012-001.wav",
+          "source": "剧集/第四十回_枯松涧代寄黄金/制作/v01/定声制作/干声/SHOT-EP012-001.wav",
+          "sha256": "c3f2000c1e42d702f6ee3f33148c9a81f3d913e8a2a85eec3222403b27471081",
+          "current": true
+        },
+        {
+          "key": "SHOT-EP012-003",
+          "ep": "EP012",
+          "shot": "SHOT-EP012-003",
+          "voice_id": "试声04-HHA_红孩儿",
+          "text": "家里急等足金救命，藏茶盒怕再遇贼！您接单钱秒到，给六百佣金！",
+          "meta": "剧集/第四十回_枯松涧代寄黄金/制作/v01/定声制作/干声/SHOT-EP012-003.json",
+          "start_ms": "12770.0",
+          "end_ms": "18440.0",
+          "path": "xiyou-postproduction/assets/角色库/HH_红孩儿/成片干声/SHOT-EP012-003.wav",
+          "source": "剧集/第四十回_枯松涧代寄黄金/制作/v01/定声制作/干声/SHOT-EP012-003.wav",
+          "sha256": "9c378b133db80913a85b122d23d074a522e8d629a584866c34ed5a03a76dcc16",
+          "current": true
+        },
+        {
+          "key": "SHOT-EP012-008",
+          "ep": "EP012",
+          "shot": "SHOT-EP012-008",
+          "voice_id": "试声04-HHA_红孩儿",
+          "text": "快交车夫！别拆盒、别多嘴！",
+          "meta": "剧集/第四十回_枯松涧代寄黄金/制作/v01/定声制作/干声/SHOT-EP012-008.json",
+          "start_ms": "36835.0",
+          "end_ms": "39245.0",
+          "path": "xiyou-postproduction/assets/角色库/HH_红孩儿/成片干声/SHOT-EP012-008.wav",
+          "source": "剧集/第四十回_枯松涧代寄黄金/制作/v01/定声制作/干声/SHOT-EP012-008.wav",
+          "sha256": "92dda4f039bbc439c578fd70416d7dc4201b2f0823e28466a3a38bd6e54be49e",
+          "current": true
+        },
+        {
+          "key": "SHOT-EP012-022",
+          "ep": "EP012",
+          "shot": "SHOT-EP012-022",
+          "voice_id": "试声04-HHA_红孩儿",
+          "text": "拿了佣金上了贼船，还想脱身？赃款换足金，官府也查不着！",
+          "meta": "剧集/第四十回_枯松涧代寄黄金/制作/v01/定声制作/干声/SHOT-EP012-022.json",
+          "start_ms": "59850.0",
+          "end_ms": "64850.0",
+          "path": "xiyou-postproduction/assets/角色库/HH_红孩儿/成片干声/SHOT-EP012-022.wav",
+          "source": "剧集/第四十回_枯松涧代寄黄金/制作/v01/定声制作/干声/SHOT-EP012-022.wav",
+          "sha256": "227c298b0d31db8ed86a12949582d4ae6f264fcf8096bee491764a24c1ef3691",
+          "current": true
+        }
+      ],
+      "reference": {
+        "path": "xiyou-postproduction/assets/角色库/HH_红孩儿/定声/定音_HH_红孩儿_A.wav",
+        "source": "xiyou-postproduction/assets/声线库/试声04/定音/HH_红孩儿_A.wav",
+        "sha256": "d1602e3f2d104891bba1be49068edb7e54d12e2b7d3b609374ac033eb7604533",
+        "text": "拿了佣金上了贼船，还想脱身？赃款换足金，官府也查不着！"
+      },
+      "example": "xiyou-postproduction/assets/角色库/HH_红孩儿/成片干声/SHOT-EP012-022.wav"
+    },
+    "飞舆车夫": {
+      "id": "CF",
+      "alias": [
+        "车夫"
+      ],
+      "detail": "xiyou-postproduction/assets/角色库/CF_飞舆车夫/复用.md",
+      "look": "精干成年男子，青灰短打、深色绑带与腰袋。",
+      "acting": "021 喝停。护物时左臂抱盒，右手持机，不额外抱拳。",
+      "images": [
+        {
+          "path": "xiyou-postproduction/assets/角色库/CF_飞舆车夫/造型/飞舆车夫.png",
+          "source": "剧集/第四十回_枯松涧代寄黄金/制作/v01/角色/飞舆车夫.png",
+          "sha256": "7722da1b5c65add42203d04d55ef3aecf0ab0b9659a9c366ac4c499b2fbd0dc0",
+          "use": "单人",
+          "note": "单人定型"
+        }
+      ],
+      "voice_id": "试声04-CFA_飞舆车夫",
+      "voice_label": "利落喝停",
+      "settings": "xiyou-postproduction/assets/声线库/已确认.json",
+      "samples": [
+        {
+          "path": "xiyou-postproduction/assets/角色库/CF_飞舆车夫/定声/确认试听01_CF_飞舆车夫_A_021_喝停.wav",
+          "source": "xiyou-postproduction/assets/声线库/试声04/试听/CF_飞舆车夫_A_021_喝停.wav",
+          "sha256": "3ccec934eb6d1a1fab9cd0cd120c1a81706b1f079aae8ad60354a9ab8f492877",
+          "text": "慢着！一盒茶叶坠底发沉，还不随车去荒岭——开箱验视，我已报官！",
+          "emotion": "喝停"
+        }
+      ],
+      "takes": [
+        {
+          "key": "SHOT-EP012-021",
+          "ep": "EP012",
+          "shot": "SHOT-EP012-021",
+          "voice_id": "试声04-CFA_飞舆车夫",
+          "text": "慢着！一盒茶叶坠底发沉，还不随车去荒岭——开箱验视，我已报官！",
+          "meta": "剧集/第四十回_枯松涧代寄黄金/制作/v01/定声制作/干声/SHOT-EP012-021.json",
+          "start_ms": "43425.0",
+          "end_ms": "48125.0",
+          "path": "xiyou-postproduction/assets/角色库/CF_飞舆车夫/成片干声/SHOT-EP012-021.wav",
+          "source": "剧集/第四十回_枯松涧代寄黄金/制作/v01/定声制作/干声/SHOT-EP012-021.wav",
+          "sha256": "3ccec934eb6d1a1fab9cd0cd120c1a81706b1f079aae8ad60354a9ab8f492877",
+          "current": true
+        }
+      ],
+      "reference": {
+        "path": "xiyou-postproduction/assets/角色库/CF_飞舆车夫/定声/定音_CF_飞舆车夫_A.wav",
+        "source": "xiyou-postproduction/assets/声线库/试声04/定音/CF_飞舆车夫_A.wav",
+        "sha256": "2bc64dcadac55a2d11b60838c6b4d7d182e1c35b925f65f17a6a0a1a201077b8",
+        "text": "慢着！一盒茶叶坠底发沉，还不随车去荒岭——开箱验视，我已报官！"
+      },
+      "example": "xiyou-postproduction/assets/角色库/CF_飞舆车夫/成片干声/SHOT-EP012-021.wav"
+    },
+    "白龙马": {
+      "id": "LM",
+      "alias": [],
+      "detail": "xiyou-postproduction/assets/角色库/LM_白龙马/复用.md",
+      "look": "按回目选坐骑。第二十回用公堂合板最右白马，第四十回用林口单体。",
+      "acting": "第四十回由沙僧牵引，唐僧在马上。第四十八回检查冰面滑步与救援，原分镜未指定的坐骑版本不自动替换。",
+      "images": [
+        {
+          "path": "xiyou-postproduction/assets/角色库/LM_白龙马/造型/01_白龙马.png",
+          "source": "剧集/第四十回_枯松涧代寄黄金/制作/v01/道具/01_白龙马.png",
+          "sha256": "9d10b507ca914cbdd095aa74193b29d21d4b913108c7b6ac653bd881b61fc6f1",
+          "use": "单人",
+          "note": "林口坐骑单体"
+        },
+        {
+          "path": "xiyou-postproduction/assets/角色库/LM_白龙马/仅作参考/公堂与白龙马.png",
+          "source": "剧集/第二十回_黄风岭帮信罪/制作/v01/角色/公堂与白龙马.png",
+          "sha256": "579906a118cd600147102531383b7a10c10d5d3ba065f36f221e88a1e02b8a42",
+          "use": "合板",
+          "note": "已审合板，第二十回左四为白龙马，勿混用第四十回林口单体"
+        }
+      ],
+      "voice_id": null,
+      "voice_label": "无台词",
+      "settings": null,
+      "samples": [],
+      "takes": [],
+      "example": null
+    },
+    "小鱼精与红伞客商": {
+      "role": "小鱼精与红伞客商",
+      "alias": [
+        "小鱼精",
+        "红伞客商",
+        "红伞客商（鱼精化身）"
+      ],
+      "path": "剧集/第四十八回_通天河机票退改签/制作/v01/角色/通天河水府.png",
+      "sha256": "96109b76c5fcada28167a95ae4d23969a6495fa77967d92f84fb31a69918934a",
+      "direct": "第四十八回合板左三是两只小鱼精，左四是客商化身。红伞、独轮车与客商配套。仅作该集远景群演造型参考，无独立定声。",
+      "voice_id": null
+    }
+  },
+  "legacy": "xiyou-postproduction/assets/角色库/往集参考/往集角色.json"
+}

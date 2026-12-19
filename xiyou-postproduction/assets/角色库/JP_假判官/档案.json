@@ -1,0 +1,278 @@
+{
+  "id": "JP",
+  "role": "假判官",
+  "alias": [],
+  "group": "第三回",
+  "art": "已审",
+  "look": "青面、窄长黑须、帽心翡翠和乌纱横翅。",
+  "direct": "001、003 阴冷，005 假热心，008 电话画外，011 怒，013、018 穿帮。四态同声。不可混用司律天官。",
+  "images": [
+    {
+      "path": "剧集/第三回_地府注销校园贷/制作/v01/角色/假判官_阴恻恻.png",
+      "purpose": "001、003 · 阴恻恻",
+      "approvedSha256": "b1101dfd23c20bfa6ed777ecb763f5b6f324c75b07b8d3804e706bae6e93fc5f",
+      "sha256": "b1101dfd23c20bfa6ed777ecb763f5b6f324c75b07b8d3804e706bae6e93fc5f"
+    },
+    {
+      "path": "剧集/第三回_地府注销校园贷/制作/v01/角色/假判官_假热心.png",
+      "purpose": "005 · 假热心",
+      "approvedSha256": "9bf2f4fe29317b93e9ceafbbf9e3e8c53221839a7761485162dbefbf8bf81b16",
+      "sha256": "9bf2f4fe29317b93e9ceafbbf9e3e8c53221839a7761485162dbefbf8bf81b16"
+    },
+    {
+      "path": "剧集/第三回_地府注销校园贷/制作/v01/角色/假判官_恼怒.png",
+      "purpose": "011 · 恼怒",
+      "approvedSha256": "ffdd72bf4a3eb65e903ff9d01070cd3035adc59df319c35a75ba5934fd545d9e",
+      "sha256": "ffdd72bf4a3eb65e903ff9d01070cd3035adc59df319c35a75ba5934fd545d9e"
+    },
+    {
+      "path": "剧集/第三回_地府注销校园贷/制作/v01/角色/假判官_惊恐穿帮.png",
+      "purpose": "013、018 · 惊恐穿帮",
+      "approvedSha256": "3628f44f8870f097c8d896bef70f8392fafafbf212704fdc0ab510ba7aee2406",
+      "sha256": "3628f44f8870f097c8d896bef70f8392fafafbf212704fdc0ab510ba7aee2406"
+    }
+  ],
+  "appears": [
+    "EP005"
+  ],
+  "artRecord": "剧集/第三回_地府注销校园贷/制作/v01/制片记录/本批批复.json",
+  "voicestatus": "已选",
+  "lines": [
+    {
+      "集": "EP005",
+      "镜号": "SHOT-EP005-001",
+      "声源": "对白",
+      "角色": "假判官",
+      "原署名": "假判官",
+      "原句": "猪悟能！天河书院校园贷未注销，子时不清零，立黑生死簿！",
+      "声线ID": "试声04-JPA_假判官",
+      "状态": "成片已采用并复核",
+      "制片表": "剧集/第三回_地府注销校园贷/制作/v01/对白与浮窗表.csv"
+    },
+    {
+      "集": "EP005",
+      "镜号": "SHOT-EP005-003",
+      "声源": "对白",
+      "角色": "假判官",
+      "原署名": "假判官",
+      "原句": "旧籍住址分毫不差！新规严查，误点也算，黑了征信考察立废！",
+      "声线ID": "试声04-JPA_假判官",
+      "状态": "成片已采用并复核",
+      "制片表": "剧集/第三回_地府注销校园贷/制作/v01/对白与浮窗表.csv"
+    },
+    {
+      "集": "EP005",
+      "镜号": "SHOT-EP005-005",
+      "声源": "对白",
+      "角色": "假判官",
+      "原署名": "假判官",
+      "原句": "别慌！旧学籍挂着三家钱庄额度，借空转入清零专户，验完秒退！",
+      "声线ID": "试声04-JPA_假判官",
+      "状态": "成片已采用并复核",
+      "制片表": "剧集/第三回_地府注销校园贷/制作/v01/对白与浮窗表.csv"
+    },
+    {
+      "集": "EP005",
+      "镜号": "SHOT-EP005-008",
+      "声源": "画外音",
+      "角色": "假判官",
+      "原署名": "假判官",
+      "原句": "快点确认！再拖一息，墨笔落簿！",
+      "声线ID": "试声04-JPA_假判官",
+      "状态": "成片已采用并复核",
+      "制片表": "剧集/第三回_地府注销校园贷/制作/v01/对白与浮窗表.csv"
+    },
+    {
+      "集": "EP005",
+      "镜号": "SHOT-EP005-011",
+      "声源": "对白",
+      "角色": "假判官",
+      "原署名": "假判官",
+      "原句": "少插嘴！敢拦阴司，一并勾黑生死簿！",
+      "声线ID": "试声04-JPA_假判官",
+      "状态": "成片已采用并复核",
+      "制片表": "剧集/第三回_地府注销校园贷/制作/v01/对白与浮窗表.csv"
+    }
+  ],
+  "samples": [
+    {
+      "path": "xiyou-postproduction/assets/声线库/试声04/试听/JP_假判官_A_008_急催.wav",
+      "sha256": "b9db1e827862e1557c3f1734d3ddd1ffe203a19616075caf84a08429a5375222",
+      "text": "快点确认！再拖一息，墨笔落簿！",
+      "emotion": "急催"
+    },
+    {
+      "path": "xiyou-postproduction/assets/声线库/试声04/试听/JP_假判官_A_005_哄骗.wav",
+      "sha256": "ca7b189c49efc97e51b49ea97820abea7ce13fd40bb5ff0cd83d66cc8823c1a9",
+      "text": "别慌！旧学籍挂着三家钱庄额度，借空转入清零专户，验完秒退！",
+      "emotion": "哄骗"
+    },
+    {
+      "path": "xiyou-postproduction/assets/声线库/试声04/试听/JP_假判官_A_011_翻脸.wav",
+      "sha256": "77ffff35ac626395103cbeff50f06877362a53cb5a675c92635c867575dc793e",
+      "text": "少插嘴！敢拦阴司，一并勾黑生死簿！",
+      "emotion": "翻脸"
+    }
+  ],
+  "auditionPage": "真假西游记_四人试声.html#JP",
+  "options": [
+    {
+      "id": "试声04-JPA_假判官",
+      "code": "A",
+      "description": "威严压人",
+      "actingNote": "稳着嗓子装官威，最后几字突然压实。",
+      "reference": {
+        "path": "xiyou-postproduction/assets/声线库/试声04/定音/JP_假判官_A.wav",
+        "sha256": "d3da0cd0c62000d763cbe4628407cc6c7681a6bbd190167d08851fb0246dcbb3",
+        "text": "少插嘴！敢拦阴司，一并勾黑生死簿！",
+        "shot": null,
+        "emotion": "定音参考"
+      },
+      "samples": [
+        {
+          "path": "xiyou-postproduction/assets/声线库/试声04/试听/JP_假判官_A_008_急催.wav",
+          "sha256": "b9db1e827862e1557c3f1734d3ddd1ffe203a19616075caf84a08429a5375222",
+          "text": "快点确认！再拖一息，墨笔落簿！",
+          "shot": "SHOT-EP005-008",
+          "emotion": "急催"
+        },
+        {
+          "path": "xiyou-postproduction/assets/声线库/试声04/试听/JP_假判官_A_005_哄骗.wav",
+          "sha256": "ca7b189c49efc97e51b49ea97820abea7ce13fd40bb5ff0cd83d66cc8823c1a9",
+          "text": "别慌！旧学籍挂着三家钱庄额度，借空转入清零专户，验完秒退！",
+          "shot": "SHOT-EP005-005",
+          "emotion": "哄骗"
+        },
+        {
+          "path": "xiyou-postproduction/assets/声线库/试声04/试听/JP_假判官_A_011_翻脸.wav",
+          "sha256": "77ffff35ac626395103cbeff50f06877362a53cb5a675c92635c867575dc793e",
+          "text": "少插嘴！敢拦阴司，一并勾黑生死簿！",
+          "shot": "SHOT-EP005-011",
+          "emotion": "翻脸"
+        }
+      ]
+    },
+    {
+      "id": "试声04-JPB_假判官",
+      "code": "B",
+      "description": "低声恫吓",
+      "actingNote": "气声多，像凑近了说狠话，哄骗时压低音量。",
+      "reference": {
+        "path": "xiyou-postproduction/assets/声线库/试声04/定音/JP_假判官_B.wav",
+        "sha256": "4655352561731511b7a7eeb983072621f52a64b4295d61e922446946828b18e3",
+        "text": "少插嘴！敢拦阴司，一并勾黑生死簿！",
+        "shot": null,
+        "emotion": "定音参考"
+      },
+      "samples": [
+        {
+          "path": "xiyou-postproduction/assets/声线库/试声04/试听/JP_假判官_B_008_急催.wav",
+          "sha256": "96ebfbfbc2cc8116b6770c20aa8a1c9c04ac17e78e003c60305e62c0dff0c021",
+          "text": "快点确认！再拖一息，墨笔落簿！",
+          "shot": "SHOT-EP005-008",
+          "emotion": "急催"
+        },
+        {
+          "path": "xiyou-postproduction/assets/声线库/试声04/试听/JP_假判官_B_005_哄骗.wav",
+          "sha256": "fc929f115011b6af5803e08b4d497b7ef03644378485e9e7d2ca206aa32a0ae2",
+          "text": "别慌！旧学籍挂着三家钱庄额度，借空转入清零专户，验完秒退！",
+          "shot": "SHOT-EP005-005",
+          "emotion": "哄骗"
+        },
+        {
+          "path": "xiyou-postproduction/assets/声线库/试声04/试听/JP_假判官_B_011_翻脸.wav",
+          "sha256": "7a6f2587b01d9aeb6562181916a4d834d3badd6044fd7f24021f4b6d76becadb",
+          "text": "少插嘴！敢拦阴司，一并勾黑生死簿！",
+          "shot": "SHOT-EP005-011",
+          "emotion": "翻脸"
+        }
+      ]
+    },
+    {
+      "id": "试声04-JPC_假判官",
+      "code": "C",
+      "description": "高声喝令",
+      "actingNote": "起调高，咬字重。越着急，假官威越藏不住。",
+      "reference": {
+        "path": "xiyou-postproduction/assets/声线库/试声04/定音/JP_假判官_C.wav",
+        "sha256": "2d242d597f8da3c80c611abceeeba2a95355b57d75cf82c5902727cb85edefe1",
+        "text": "少插嘴！敢拦阴司，一并勾黑生死簿！",
+        "shot": null,
+        "emotion": "定音参考"
+      },
+      "samples": [
+        {
+          "path": "xiyou-postproduction/assets/声线库/试声04/试听/JP_假判官_C_008_急催.wav",
+          "sha256": "742cc1e70d6f747d0673408d850f842485636f0f97ff66d5f25f3fe7f229f96d",
+          "text": "快点确认！再拖一息，墨笔落簿！",
+          "shot": "SHOT-EP005-008",
+          "emotion": "急催"
+        },
+        {
+          "path": "xiyou-postproduction/assets/声线库/试声04/试听/JP_假判官_C_005_哄骗.wav",
+          "sha256": "2d6d458d5078bc898ddf81b8a4492a529cf1ef33ecf8ef58dd947c19b7522907",
+          "text": "别慌！旧学籍挂着三家钱庄额度，借空转入清零专户，验完秒退！",
+          "shot": "SHOT-EP005-005",
+          "emotion": "哄骗"
+        },
+        {
+          "path": "xiyou-postproduction/assets/声线库/试声04/试听/JP_假判官_C_011_翻脸.wav",
+          "sha256": "83dff1a7174a425332b2cdede33e655ea89d0998abb635fcf001da942efe4c1a",
+          "text": "少插嘴！敢拦阴司，一并勾黑生死簿！",
+          "shot": "SHOT-EP005-011",
+          "emotion": "翻脸"
+        }
+      ]
+    }
+  ],
+  "voice_id": "试声04-JPA_假判官",
+  "description": "威严压人",
+  "code": "A",
+  "model": "Qwen3-TTS-12Hz-1.7B-Base-4bit-37e955a1de",
+  "pitch": -0.45,
+  "params": {
+    "seed": 2368,
+    "temperature": 0.72,
+    "top_p": 0.93,
+    "top_k": 45,
+    "repetition_penalty": 1.5
+  },
+  "confirmedAt": "2026-12-19T15:56:09.457075+08:00",
+  "voicefile": "xiyou-postproduction/assets/声线库/已确认.json",
+  "reference": {
+    "path": "xiyou-postproduction/assets/声线库/试声04/定音/JP_假判官_A.wav",
+    "sha256": "d3da0cd0c62000d763cbe4628407cc6c7681a6bbd190167d08851fb0246dcbb3",
+    "text": "少插嘴！敢拦阴司，一并勾黑生死簿！",
+    "source": "JP9",
+    "sourceMeta": {
+      "role": "JP",
+      "name": "假判官",
+      "model": "Qwen3-TTS-12Hz-1.7B-VoiceDesign-4bit-5c390979e4",
+      "seed": 1732,
+      "text": "少插嘴！敢拦阴司，一并勾黑生死簿！",
+      "shot": "SHOT-EP005-011",
+      "note": "视讯中，厉喝",
+      "secs": 5.52,
+      "job": {
+        "role": "JP",
+        "tag": "JP9",
+        "shot": "011",
+        "seed": 1732,
+        "prompt": "中年男子三十八岁，喉咙有颗粒摩擦感，气息很重，声音沙哑邪恶，阴鸷的低沉声音压得对方喘不过气，像贴近对方威吓。中国动画电影配音，标准普通话，台词紧凑、口齿清楚，只有一个人说话，干声。"
+      },
+      "params": {
+        "text": "少插嘴！敢拦阴司，一并勾黑生死簿！",
+        "temperature": 0.78,
+        "top_k": 45,
+        "top_p": 0.93,
+        "repetition_penalty": 1.08,
+        "max_tokens": 136,
+        "verbose": false,
+        "instruct": "中年男子三十八岁，喉咙有颗粒摩擦感，气息很重，声音沙哑邪恶，阴鸷的低沉声音压得对方喘不过气，像贴近对方威吓。中国动画电影配音，标准普通话，台词紧凑、口齿清楚，只有一个人说话，干声。",
+        "language": "chinese"
+      },
+      "sha256": "5b569a9fce98085ff89c8d7d2fd8f6cb342e62053a91d4585fa9b41ae9e51621"
+    }
+  },
+  "roleDir": "xiyou-postproduction/assets/角色库/JP_假判官"
+}

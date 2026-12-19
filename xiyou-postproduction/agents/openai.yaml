@@ -1,0 +1,4 @@
+interface:
+  display_name: "真假西游记 · 动画制作与后期"
+  short_description: "接收Jcode 内 Gemini 的定稿分镜，制作角色素材、动画、配音字幕并局部返修验片"
+  default_prompt: "使用 $xiyou-postproduction，按 Gemini 定稿和原镜号完成本次制片或局部返修。"

@@ -1,0 +1,53 @@
+{
+  "shot": "SHOT-EP012-014",
+  "key": "012-014",
+  "role": "悟空",
+  "original_text": "好妖童！重身法坑呆子，还喷真火抢赃！",
+  "voice_id": "选角01-02B",
+  "voice_revision": "9170b99452acadc41847abc00eae417ac1659dffb37188661790e739256740d2",
+  "cast_code": "B",
+  "model": "Qwen3-TTS-12Hz-1.7B-CustomVoice-4bit-f35faf19b0",
+  "reference_sha256": null,
+  "mix": "Ryan*0.78+Eric*0.22",
+  "pitch": 0.6,
+  "seed": 1934,
+  "spoken": "对白",
+  "source_file": "剧集/第四十回_枯松涧代寄黄金/制作/v01/定声制作/配音记录/录音/SHOT-EP012-014_6.wav",
+  "source_sha256": "ec7a28e219be35bcb07b1387a4e6508587ea3f24a9974c7c18263297c540dc61",
+  "take": "q6",
+  "tempo": 1.08377,
+  "cut_silence_seconds": [
+    [
+      1.265,
+      2.255
+    ],
+    [
+      3.915,
+      4.105
+    ]
+  ],
+  "duration_ms": 3953.0,
+  "start_ms": 40,
+  "end_ms": 3890,
+  "pauses_ms": [
+    [
+      1120,
+      1260
+    ],
+    [
+      2660,
+      2790
+    ]
+  ],
+  "sample_rate": 24000,
+  "channels": 1,
+  "lufs": -18.3,
+  "dBTP": -1.6,
+  "sha256": "268828cf7e48b06ebcc3d604c39e270b6146d9797aa740f8283027dc6cba7cd3",
+  "target_ms": 3820,
+  "shot_ms": 5200,
+  "legacy_group": null,
+  "selection": "悟空 B 勘验开口后，重录为有声 3850ms。重身法读 zhòng，用众拟音，字幕用原文。",
+  "driver_sha256": "c3249d2703b1898731eb5fbcb36de5aabfbdd6fa211f9a480d16c765aa1990a7",
+  "source_take": "配音记录/试听/SHOT-EP012-014_q6.wav"
+}

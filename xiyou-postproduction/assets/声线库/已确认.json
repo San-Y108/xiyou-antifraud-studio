@@ -1,0 +1,1147 @@
+{
+  "roles": {
+    "八戒": {
+      "code": "D",
+      "id": "复试02-01D_八戒",
+      "description": "圆厚带笑",
+      "model": "Qwen3-TTS-12Hz-1.7B-Base-4bit-37e955a1de",
+      "engine": "mlx-audio 0.6.12 / mlx 0.32.5",
+      "pitch": 0,
+      "reference": {
+        "path": "复试02/定音/01D_八戒.wav",
+        "sha256": "6ac65baccd9b1e2b781bf218c56206e668fc972b9ca94fd64df9480077135141",
+        "text": "那当然，俺可是天蓬元帅！你要多少钱？那视频要是真发了呢？",
+        "source": "八戒惊慌.wav",
+        "sourceMeta": {
+          "text": "那当然，俺可是天蓬元帅！你要多少钱？那视频要是真发了呢？",
+          "origin": "73对白.wav",
+          "times": [
+            [
+              27.05,
+              30.68
+            ],
+            [
+              46.22,
+              47.71
+            ],
+            [
+              79.43,
+              81.22
+            ]
+          ]
+        }
+      },
+      "settings": {
+        "seed": 71,
+        "temperature": 0.72,
+        "top_p": 0.93,
+        "top_k": 45,
+        "repetition_penalty": 1.5
+      },
+      "samples": [
+        {
+          "path": "复试02/试听/01D_八戒_抢功.wav",
+          "sha256": "e0175821eff39e3d95c99b9d767ff8b537d03795012761b08981a9b944856002",
+          "shot": "SHOT-EP008-001",
+          "emotion": "抢功",
+          "text": "猴哥让让，头功归俺！",
+          "model": "Qwen3-TTS-12Hz-1.7B-Base-4bit-37e955a1de",
+          "params": {
+            "text": "猴哥让让，头功归俺！",
+            "temperature": 0.72,
+            "top_k": 45,
+            "top_p": 0.93,
+            "repetition_penalty": 1.5,
+            "max_tokens": 84,
+            "verbose": false,
+            "ref_audio": "参考/八戒惊慌.wav",
+            "ref_text": "那当然，俺可是天蓬元帅！你要多少钱？那视频要是真发了呢？",
+            "lang_code": "chinese"
+          },
+          "seed": 71,
+          "tempo": 1.12
+        },
+        {
+          "path": "复试02/试听/01D_八戒_挽留.wav",
+          "sha256": "05b4d9fdd1943d79af9a634d46320ba52e8da71f2788fe1f2096bcb1d67ce2c5",
+          "shot": "SHOT-EP011-022",
+          "emotion": "挽留",
+          "text": "那你……倒是回来呀。",
+          "model": "Qwen3-TTS-12Hz-1.7B-Base-4bit-37e955a1de",
+          "params": {
+            "text": "那你，倒是回来呀。",
+            "temperature": 0.72,
+            "top_k": 45,
+            "top_p": 0.93,
+            "repetition_penalty": 1.5,
+            "max_tokens": 84,
+            "verbose": false,
+            "ref_audio": "参考/八戒惊慌.wav",
+            "ref_text": "那当然，俺可是天蓬元帅！你要多少钱？那视频要是真发了呢？",
+            "lang_code": "chinese"
+          },
+          "seed": 71,
+          "tempo": 1.03
+        }
+      ],
+      "confirmed": true,
+      "confirmedAt": "2026-12-19T03:16:20.317111+08:00",
+      "catalogSha256": "38110051e3fb85e496534c0cf94260514be9ba9529a438b2ca8a33574f7fda67"
+    },
+    "唐僧": {
+      "code": "D",
+      "id": "复试02-03D_唐僧",
+      "description": "秀气端正",
+      "model": "Qwen3-TTS-12Hz-1.7B-Base-4bit-37e955a1de",
+      "engine": "mlx-audio 0.6.12 / mlx 0.32.5",
+      "pitch": 0,
+      "reference": {
+        "path": "复试02/定音/03D_唐僧.wav",
+        "sha256": "f012da32f503c3c772c6244476a8be4db5f305c2f28a77445ea63020d206a641",
+        "text": "阿弥陀佛，也是善缘。悟空，你打碎我手机做甚？影响文件，如何是好？",
+        "source": "唐僧.wav",
+        "sourceMeta": {
+          "text": "阿弥陀佛，也是善缘。悟空，你打碎我手机做甚？影响文件，如何是好？",
+          "origin": "27对白.wav",
+          "times": [
+            [
+              13.316,
+              15.31
+            ],
+            [
+              20.47,
+              22.72
+            ],
+            [
+              33.12,
+              35.17
+            ]
+          ]
+        }
+      },
+      "settings": {
+        "seed": 39,
+        "temperature": 0.72,
+        "top_p": 0.93,
+        "top_k": 45,
+        "repetition_penalty": 1.5
+      },
+      "samples": [
+        {
+          "path": "复试02/试听/03D_唐僧_惊喜.wav",
+          "sha256": "961ac4bbd8e148187ee625f3b08720e6b5cd82383977ccebb46bd04505db1183",
+          "shot": "SHOT-EP009-007",
+          "emotion": "惊喜",
+          "text": "信息全对，还赔钱！",
+          "model": "Qwen3-TTS-12Hz-1.7B-Base-4bit-37e955a1de",
+          "params": {
+            "text": "信息全对，还赔钱！",
+            "temperature": 0.72,
+            "top_k": 45,
+            "top_p": 0.93,
+            "repetition_penalty": 1.5,
+            "max_tokens": 84,
+            "verbose": false,
+            "ref_audio": "参考/唐僧.wav",
+            "ref_text": "阿弥陀佛，也是善缘。悟空，你打碎我手机做甚？影响文件，如何是好？",
+            "lang_code": "chinese"
+          },
+          "seed": 39,
+          "tempo": 1
+        },
+        {
+          "path": "复试02/试听/03D_唐僧_醒悟.wav",
+          "sha256": "57a047bf014395b3d00da32c696fdb3d6f4f00832f9dca7078f078a7ef057856",
+          "shot": "SHOT-EP009-023",
+          "emotion": "醒悟",
+          "text": "姓名班次全对，竟是骗局！",
+          "model": "Qwen3-TTS-12Hz-1.7B-Base-4bit-37e955a1de",
+          "params": {
+            "text": "姓名班次全对，竟是骗局！",
+            "temperature": 0.72,
+            "top_k": 45,
+            "top_p": 0.93,
+            "repetition_penalty": 1.5,
+            "max_tokens": 91,
+            "verbose": false,
+            "ref_audio": "参考/唐僧.wav",
+            "ref_text": "阿弥陀佛，也是善缘。悟空，你打碎我手机做甚？影响文件，如何是好？",
+            "lang_code": "chinese"
+          },
+          "seed": 39,
+          "tempo": 1.03
+        }
+      ],
+      "confirmed": true,
+      "confirmedAt": "2026-12-19T03:16:20.317111+08:00",
+      "catalogSha256": "38110051e3fb85e496534c0cf94260514be9ba9529a438b2ca8a33574f7fda67"
+    },
+    "沙僧": {
+      "code": "D",
+      "id": "复试02-04D_沙僧",
+      "description": "朴实稳当",
+      "model": "Qwen3-TTS-12Hz-1.7B-Base-4bit-37e955a1de",
+      "engine": "mlx-audio 0.6.12 / mlx 0.32.5",
+      "pitch": -1.55,
+      "reference": {
+        "path": "复试02/定音/04D_沙僧.wav",
+        "sha256": "68387dc01985ca9acc33ae58de568bdb895e45a6ee6d4f07b477911444e66a60",
+        "text": "行程真，来电未必真！改签只认官方查！",
+        "source": "原33.wav",
+        "sourceMeta": {
+          "text": "行程真，来电未必真！改签只认官方查！",
+          "origin": "/Users/yanshuo/Desktop/真假西游记_Jcode协作/剧集/第四十八回_通天河机票退改签/制作/v01/声线修订/分轨/人声.wav",
+          "times": [
+            [
+              86.501,
+              90.21900000000001
+            ]
+          ]
+        }
+      },
+      "settings": {
+        "seed": 128,
+        "temperature": 0.72,
+        "top_p": 0.93,
+        "top_k": 45,
+        "repetition_penalty": 1.5
+      },
+      "samples": [
+        {
+          "path": "复试02/试听/04D_沙僧_示警.wav",
+          "sha256": "c2c8cade7cb72343e33266b0819b64c76b79776a76da1eed6b1cff41a9fb3c36",
+          "shot": "SHOT-EP009-014",
+          "emotion": "示警",
+          "text": "师父快停！那客商掉鱼鳞，他在冰上兜圈呢！",
+          "model": "Qwen3-TTS-12Hz-1.7B-Base-4bit-37e955a1de",
+          "params": {
+            "text": "师父快停！那客商掉鱼鳞，他在冰上兜圈呢！",
+            "temperature": 0.72,
+            "top_k": 45,
+            "top_p": 0.93,
+            "repetition_penalty": 1.5,
+            "max_tokens": 152,
+            "verbose": false,
+            "ref_audio": "参考/原33.wav",
+            "ref_text": "行程真，来电未必真！改签只认官方查！",
+            "lang_code": "chinese"
+          },
+          "seed": 128,
+          "tempo": 1.06
+        },
+        {
+          "path": "复试02/试听/04D_沙僧_劝慰.wav",
+          "sha256": "d3b9e74cd8c262be3537d3c2f322a25dbbd358a0f938f9f8605dee885a78fa72",
+          "shot": "SHOT-EP011-027",
+          "emotion": "劝慰",
+          "text": "留好凭据，咱一块报案。",
+          "model": "Qwen3-TTS-12Hz-1.7B-Base-4bit-37e955a1de",
+          "params": {
+            "text": "留好凭据，咱一块报案。",
+            "temperature": 0.72,
+            "top_k": 45,
+            "top_p": 0.93,
+            "repetition_penalty": 1.5,
+            "max_tokens": 84,
+            "verbose": false,
+            "ref_audio": "参考/原33.wav",
+            "ref_text": "行程真，来电未必真！改签只认官方查！",
+            "lang_code": "chinese"
+          },
+          "seed": 128,
+          "tempo": 1.0
+        }
+      ],
+      "confirmed": true,
+      "confirmedAt": "2026-12-19T03:16:20.317111+08:00",
+      "catalogSha256": "38110051e3fb85e496534c0cf94260514be9ba9529a438b2ca8a33574f7fda67"
+    },
+    "高才": {
+      "code": "D",
+      "id": "复试02-05D_高才",
+      "description": "话里带急",
+      "model": "Qwen3-TTS-12Hz-1.7B-Base-4bit-37e955a1de",
+      "engine": "mlx-audio 0.6.12 / mlx 0.32.5",
+      "pitch": 0,
+      "reference": {
+        "path": "复试02/定音/05D_高才.wav",
+        "sha256": "8e8939959896bcc9876d12e3b72531153d644a7d7b95f183c7f8172a7b8c0876",
+        "text": "俺贪牵线钱拉了好些熟人，哪知是虎妖洗钱！",
+        "source": "原14.wav",
+        "sourceMeta": {
+          "text": "俺贪牵线钱拉了好些熟人，哪知是虎妖洗钱！",
+          "origin": "/Users/yanshuo/Desktop/真假西游记_Jcode协作/剧集/第二十回_黄风岭帮信罪/制作/v01/声线修订/分轨/人声.wav",
+          "times": [
+            [
+              66.33500000000001,
+              70.052
+            ]
+          ]
+        }
+      },
+      "settings": {
+        "seed": 33,
+        "temperature": 0.72,
+        "top_p": 0.93,
+        "top_k": 45,
+        "repetition_penalty": 1.5
+      },
+      "samples": [
+        {
+          "path": "复试02/试听/05D_高才_劝说.wav",
+          "sha256": "9033e8f4577b0fecfbdd302a8f8ebde95420692e4835c208f39c864546cda9f8",
+          "shot": "SHOT-EP008-011",
+          "emotion": "劝说",
+          "text": "熟人还能坑您？您又没骗人！",
+          "model": "Qwen3-TTS-12Hz-1.7B-Base-4bit-37e955a1de",
+          "params": {
+            "text": "熟人还能坑您？您又没骗人！",
+            "temperature": 0.72,
+            "top_k": 45,
+            "top_p": 0.93,
+            "repetition_penalty": 1.5,
+            "max_tokens": 99,
+            "verbose": false,
+            "ref_audio": "参考/原14.wav",
+            "ref_text": "俺贪牵线钱拉了好些熟人，哪知是虎妖洗钱！",
+            "lang_code": "chinese"
+          },
+          "seed": 33,
+          "tempo": 1.07
+        }
+      ],
+      "confirmed": true,
+      "confirmedAt": "2026-12-19T03:16:20.317111+08:00",
+      "catalogSha256": "38110051e3fb85e496534c0cf94260514be9ba9529a438b2ca8a33574f7fda67"
+    },
+    "虎先锋": {
+      "code": "E",
+      "id": "复试02-06E_虎先锋",
+      "description": "粗声发令",
+      "model": "Qwen3-TTS-12Hz-1.7B-Base-4bit-37e955a1de",
+      "engine": "mlx-audio 0.6.12 / mlx 0.32.5",
+      "pitch": -1.6,
+      "reference": {
+        "path": "复试02/定音/06E_虎先锋.wav",
+        "sha256": "e8425fdbc3e60227c9140d4435fc89a7f7e81c62e32f58fdef488361a7f96e41",
+        "text": "货款限额，拉熟人借码过账，一单两百灵石！",
+        "source": "13_虎_119.wav",
+        "sourceMeta": {
+          "model": "Qwen3-TTS-12Hz-1.7B-VoiceDesign-4bit-5c390979e4",
+          "source": {
+            "ref": "虎",
+            "seed": 119,
+            "n": 13,
+            "prompt": "专业的中国动画电影角色对白，标准普通话。男性，阴险凶狠的山妖，猛虎化身，沙哑低沉，喉音粗粝像低声咆哮，压低声音快速吩咐手下。",
+            "temp": 0.78
+          },
+          "params": {
+            "text": "货款限额，拉熟人借码过账，一单两百灵石！",
+            "temperature": 0.78,
+            "top_k": 45,
+            "top_p": 0.93,
+            "repetition_penalty": 1.08,
+            "max_tokens": 152,
+            "verbose": false,
+            "instruct": "专业的中国动画电影角色对白，标准普通话。男性，阴险凶狠的山妖，猛虎化身，沙哑低沉，喉音粗粝像低声咆哮，压低声音快速吩咐手下。",
+            "language": "chinese"
+          },
+          "role": "虎先锋",
+          "text": "货款限额，拉熟人借码过账，一单两百灵石！",
+          "secs": 7.52
+        }
+      },
+      "settings": {
+        "seed": 119,
+        "temperature": 0.72,
+        "top_p": 0.93,
+        "top_k": 45,
+        "repetition_penalty": 1.5
+      },
+      "samples": [
+        {
+          "path": "复试02/试听/06E_虎先锋_拉拢.wav",
+          "sha256": "574788d46219cb537fe7c2d1ce6958168bbee32f33e7c187b97554a081928f0e",
+          "shot": "SHOT-EP008-016",
+          "emotion": "拉拢",
+          "text": "货款限额，拉熟人借码过账，一单两百灵石！",
+          "model": "Qwen3-TTS-12Hz-1.7B-VoiceDesign-4bit-5c390979e4",
+          "params": {
+            "text": "货款限额，拉熟人借码过账，一单两百灵石！",
+            "temperature": 0.78,
+            "top_k": 45,
+            "top_p": 0.93,
+            "repetition_penalty": 1.08,
+            "max_tokens": 152,
+            "verbose": false,
+            "instruct": "专业的中国动画电影角色对白，标准普通话。男性，阴险凶狠的山妖，猛虎化身，沙哑低沉，喉音粗粝像低声咆哮，压低声音快速吩咐手下。",
+            "language": "chinese"
+          },
+          "seed": 119,
+          "tempo": 1.14
+        }
+      ],
+      "confirmed": true,
+      "confirmedAt": "2026-12-19T03:16:20.317111+08:00",
+      "catalogSha256": "38110051e3fb85e496534c0cf94260514be9ba9529a438b2ca8a33574f7fda67"
+    },
+    "王老者": {
+      "code": "D",
+      "id": "复试02-07D_王老者",
+      "description": "松口气",
+      "model": "Qwen3-TTS-12Hz-1.7B-Base-4bit-37e955a1de",
+      "engine": "mlx-audio 0.6.12 / mlx 0.32.5",
+      "pitch": -0.65,
+      "reference": {
+        "path": "复试02/定音/07D_王老者.wav",
+        "sha256": "d6b3bcb22c2f6d60964049438cd286f3869c95db209b25935210c371c271e5ae",
+        "text": "昨晚借宿的猪长老，靠谱！",
+        "source": "原11.wav",
+        "sourceMeta": {
+          "text": "昨晚借宿的猪长老，靠谱！",
+          "origin": "/Users/yanshuo/Desktop/真假西游记_Jcode协作/剧集/第二十回_黄风岭帮信罪/制作/v01/声线修订/分轨/人声.wav",
+          "times": [
+            [
+              47.001,
+              49.919000000000004
+            ]
+          ]
+        }
+      },
+      "settings": {
+        "seed": 635,
+        "temperature": 0.72,
+        "top_p": 0.93,
+        "top_k": 45,
+        "repetition_penalty": 1.5
+      },
+      "samples": [
+        {
+          "path": "复试02/试听/07D_王老者_称赞.wav",
+          "sha256": "c6b13082e13bbba37a211dfd32945fac55953e4808dcc5d639fa5503f552c567",
+          "shot": "SHOT-EP008-012",
+          "emotion": "称赞",
+          "text": "昨晚借宿的猪长老，靠谱！",
+          "model": "Qwen3-TTS-12Hz-1.7B-Base-4bit-37e955a1de",
+          "params": {
+            "text": "昨晚借宿的猪长老，靠谱！",
+            "temperature": 0.72,
+            "top_k": 45,
+            "top_p": 0.93,
+            "repetition_penalty": 1.5,
+            "max_tokens": 91,
+            "verbose": false,
+            "ref_audio": "参考/原11.wav",
+            "ref_text": "昨晚借宿的猪长老，靠谱！",
+            "lang_code": "chinese"
+          },
+          "seed": 635,
+          "tempo": 1.05
+        }
+      ],
+      "confirmed": true,
+      "confirmedAt": "2026-12-19T03:16:20.317111+08:00",
+      "catalogSha256": "38110051e3fb85e496534c0cf94260514be9ba9529a438b2ca8a33574f7fda67"
+    },
+    "天兵": {
+      "code": "E",
+      "id": "复试02-08E_天兵",
+      "description": "年轻果断",
+      "model": "Qwen3-TTS-12Hz-1.7B-Base-4bit-37e955a1de",
+      "engine": "mlx-audio 0.6.12 / mlx 0.32.5",
+      "pitch": -1.0,
+      "reference": {
+        "path": "复试02/定音/08E_天兵.wav",
+        "sha256": "f9c7d44a3797d2d4d705f9dd61828a899bc4036246c1b15bf70313dd26da1974",
+        "text": "猪悟能！收款码涉诈，上天庭受审！",
+        "source": "兵.wav",
+        "sourceMeta": {
+          "text": "猪悟能！收款码涉诈，上天庭受审！",
+          "origin": "02_天_298.wav",
+          "meta": {
+            "model": "Qwen3-TTS-12Hz-1.7B-VoiceDesign-4bit-5c390979e4",
+            "source": {
+              "ref": "天",
+              "seed": 298,
+              "n": 2,
+              "prompt": "专业的中国动画电影角色对白，标准普通话。年轻的男性天将，铠甲武士，雄健洪亮，简短地冲对面的人发号施令，气势逼人，语速快，一口气说完。",
+              "temp": 0.78
+            },
+            "params": {
+              "text": "猪悟能！收款码涉诈，上天庭受审！",
+              "temperature": 0.78,
+              "top_k": 45,
+              "top_p": 0.93,
+              "repetition_penalty": 1.08,
+              "max_tokens": 122,
+              "verbose": false,
+              "instruct": "专业的中国动画电影角色对白，标准普通话。年轻的男性天将，铠甲武士，雄健洪亮，简短地冲对面的人发号施令，气势逼人，语速快，一口气说完。",
+              "language": "chinese"
+            },
+            "role": "天兵",
+            "text": "猪悟能！收款码涉诈，上天庭受审！",
+            "secs": 3.84
+          }
+        }
+      },
+      "settings": {
+        "seed": 98,
+        "temperature": 0.72,
+        "top_p": 0.93,
+        "top_k": 45,
+        "repetition_penalty": 1.5
+      },
+      "samples": [
+        {
+          "path": "复试02/试听/08E_天兵_拘捕.wav",
+          "sha256": "01a424020efc0a67c992e67675f56bdaa3b8faaf1685292fc51bf2f61bfb5aed",
+          "shot": "SHOT-EP008-002",
+          "emotion": "拘捕",
+          "text": "猪悟能！收款码涉诈，上天庭受审！",
+          "model": "Qwen3-TTS-12Hz-1.7B-Base-4bit-37e955a1de",
+          "params": {
+            "text": "猪，悟能！收款码涉诈，上天庭受审！",
+            "temperature": 0.72,
+            "top_k": 45,
+            "top_p": 0.93,
+            "repetition_penalty": 1.5,
+            "max_tokens": 129,
+            "verbose": false,
+            "ref_audio": "参考/兵.wav",
+            "ref_text": "猪悟能！收款码涉诈，上天庭受审！",
+            "lang_code": "chinese"
+          },
+          "seed": 98,
+          "tempo": 1.01
+        }
+      ],
+      "confirmed": true,
+      "confirmedAt": "2026-12-19T03:16:20.317111+08:00",
+      "catalogSha256": "38110051e3fb85e496534c0cf94260514be9ba9529a438b2ca8a33574f7fda67"
+    },
+    "司律天官": {
+      "code": "D",
+      "id": "复试02-09D_司律天官",
+      "description": "公堂威仪",
+      "model": "Qwen3-TTS-12Hz-1.7B-Base-4bit-37e955a1de",
+      "engine": "mlx-audio 0.6.12 / mlx 0.32.5",
+      "pitch": -0.4,
+      "reference": {
+        "path": "复试02/定音/09D_司律天官.wav",
+        "sha256": "2a0cca3f2666125d15be94b3a4707b8d0f22f03658b6e36e34391f48a733b0b3",
+        "text": "验通联记录，溯灵石流向！",
+        "source": "原07.wav",
+        "sourceMeta": {
+          "text": "验通联记录，溯灵石流向！",
+          "origin": "/Users/yanshuo/Desktop/真假西游记_Jcode协作/剧集/第二十回_黄风岭帮信罪/制作/v01/声线修订/分轨/人声.wav",
+          "times": [
+            [
+              32.768,
+              35.352000000000004
+            ]
+          ]
+        }
+      },
+      "settings": {
+        "seed": 31,
+        "temperature": 0.72,
+        "top_p": 0.93,
+        "top_k": 45,
+        "repetition_penalty": 1.5
+      },
+      "samples": [
+        {
+          "path": "复试02/试听/09D_司律天官_下令.wav",
+          "sha256": "72ed1d03cc1805db283e84bce08e89d344c9ac9932fc6a52865ef72e90f5fd8a",
+          "shot": "SHOT-EP008-009",
+          "emotion": "下令",
+          "text": "验通联记录，溯灵石流向！",
+          "model": "Qwen3-TTS-12Hz-1.7B-Base-4bit-37e955a1de",
+          "params": {
+            "text": "验通联记录，溯灵石流向！",
+            "temperature": 0.72,
+            "top_k": 45,
+            "top_p": 0.93,
+            "repetition_penalty": 1.5,
+            "max_tokens": 91,
+            "verbose": false,
+            "ref_audio": "参考/原07.wav",
+            "ref_text": "验通联记录，溯灵石流向！",
+            "lang_code": "chinese"
+          },
+          "seed": 31,
+          "tempo": 1.02
+        }
+      ],
+      "confirmed": true,
+      "confirmedAt": "2026-12-19T03:16:20.317111+08:00",
+      "catalogSha256": "38110051e3fb85e496534c0cf94260514be9ba9529a438b2ca8a33574f7fda67"
+    },
+    "鳜婆": {
+      "code": "D",
+      "id": "复试02-10D_鳜婆",
+      "description": "柔声催促",
+      "model": "Qwen3-TTS-12Hz-1.7B-Base-4bit-37e955a1de",
+      "engine": "mlx-audio 0.6.12 / mlx 0.32.5",
+      "pitch": -0.6,
+      "reference": {
+        "path": "复试02/定音/10D_鳜婆.wav",
+        "sha256": "7c3eb5cb9a072071074524bf876f75e01255250649c457c990965866ab2c9816",
+        "text": "开灵石钱包验额度，赔款秒到！",
+        "source": "原28.wav",
+        "sourceMeta": {
+          "text": "开灵石钱包验额度，赔款秒到！",
+          "origin": "/Users/yanshuo/Desktop/真假西游记_Jcode协作/剧集/第四十八回_通天河机票退改签/制作/v01/声线修订/分轨/人声.wav",
+          "times": [
+            [
+              44.601,
+              47.585
+            ]
+          ]
+        }
+      },
+      "settings": {
+        "seed": 38,
+        "temperature": 0.72,
+        "top_p": 0.93,
+        "top_k": 45,
+        "repetition_penalty": 1.5
+      },
+      "samples": [
+        {
+          "path": "复试02/试听/10D_鳜婆_诱导.wav",
+          "sha256": "abdccc66b2774d39adf0422eec028a08ef9b9e20c1219bc166fa93cf903fbb7d",
+          "shot": "SHOT-EP009-011",
+          "emotion": "诱导",
+          "text": "开灵石钱包验额度，赔款秒到！",
+          "model": "Qwen3-TTS-12Hz-1.7B-Base-4bit-37e955a1de",
+          "params": {
+            "text": "开灵石钱包验额度，赔款秒到！",
+            "temperature": 0.72,
+            "top_k": 45,
+            "top_p": 0.93,
+            "repetition_penalty": 1.5,
+            "max_tokens": 106,
+            "verbose": false,
+            "ref_audio": "参考/原28.wav",
+            "ref_text": "开灵石钱包验额度，赔款秒到！",
+            "lang_code": "chinese"
+          },
+          "seed": 38,
+          "tempo": 1.0
+        }
+      ],
+      "confirmed": true,
+      "confirmedAt": "2026-12-19T03:16:20.317111+08:00",
+      "catalogSha256": "38110051e3fb85e496534c0cf94260514be9ba9529a438b2ca8a33574f7fda67"
+    },
+    "灵感大王": {
+      "code": "D",
+      "id": "复试02-11D_灵感大王",
+      "description": "沉嗓怒喝",
+      "model": "Qwen3-TTS-12Hz-1.7B-Base-4bit-37e955a1de",
+      "engine": "mlx-audio 0.6.12 / mlx 0.32.5",
+      "pitch": -2.6,
+      "reference": {
+        "path": "复试02/定音/11D_灵感大王.wav",
+        "sha256": "a8549c4a40236cf1125ed5ad78170791c89a25735fc4379b551df6acaa185c70",
+        "text": "钱骗不到，先吃唐僧！开！",
+        "source": "原31.wav",
+        "sourceMeta": {
+          "text": "钱骗不到，先吃唐僧！开！",
+          "origin": "/Users/yanshuo/Desktop/真假西游记_Jcode协作/剧集/第四十八回_通天河机票退改签/制作/v01/声线修订/分轨/人声.wav",
+          "times": [
+            [
+              72.901,
+              75.619
+            ]
+          ]
+        }
+      },
+      "settings": {
+        "seed": 54,
+        "temperature": 0.72,
+        "top_p": 0.93,
+        "top_k": 45,
+        "repetition_penalty": 1.5
+      },
+      "samples": [
+        {
+          "path": "复试02/试听/11D_灵感大王_动怒.wav",
+          "sha256": "7f5a08e1464cf261b5ca5a85c6a7728f914767374df83ea8d339a6625d80771a",
+          "shot": "SHOT-EP009-019",
+          "emotion": "动怒",
+          "text": "钱骗不到，先吃唐僧！开！",
+          "model": "Qwen3-TTS-12Hz-1.7B-Base-4bit-37e955a1de",
+          "params": {
+            "text": "钱骗不到，先吃唐僧！开！",
+            "temperature": 0.72,
+            "top_k": 45,
+            "top_p": 0.93,
+            "repetition_penalty": 1.5,
+            "max_tokens": 91,
+            "verbose": false,
+            "ref_audio": "参考/原31.wav",
+            "ref_text": "钱骗不到，先吃唐僧！开！",
+            "lang_code": "chinese"
+          },
+          "seed": 54,
+          "tempo": 1.0
+        }
+      ],
+      "confirmed": true,
+      "confirmedAt": "2026-12-19T03:16:20.317111+08:00",
+      "catalogSha256": "38110051e3fb85e496534c0cf94260514be9ba9529a438b2ca8a33574f7fda67"
+    },
+    "白衣女子": {
+      "code": "E",
+      "id": "复试02-12E_白衣女子",
+      "description": "温柔试探",
+      "model": "Qwen3-TTS-12Hz-1.7B-Base-4bit-37e955a1de",
+      "engine": "mlx-audio 0.6.12 / mlx 0.32.5",
+      "pitch": 0,
+      "reference": {
+        "path": "复试02/定音/12E_白衣女子.wav",
+        "sha256": "b3db17684a45a03050cfe2af23600221246d8d8b409193272a265bf650b89889",
+        "text": "取完经，高老庄给我也留间房？",
+        "source": "43_女_513.wav",
+        "sourceMeta": {
+          "model": "Qwen3-TTS-12Hz-1.7B-VoiceDesign-4bit-5c390979e4",
+          "source": {
+            "ref": "女",
+            "seed": 513,
+            "n": 43,
+            "prompt": "专业的中国动画电影角色对白，标准普通话。二十五岁的女子，温婉、俏皮、有一点慵懒的气声，说话自然柔和，话里藏着笑意。轻轻试探对方的心意，说得很亲近。",
+            "temp": 0.78
+          },
+          "params": {
+            "text": "取完经，高老庄给我也留间房？",
+            "temperature": 0.78,
+            "top_k": 45,
+            "top_p": 0.93,
+            "repetition_penalty": 1.08,
+            "max_tokens": 106,
+            "verbose": false,
+            "instruct": "专业的中国动画电影角色对白，标准普通话。二十五岁的女子，温婉、俏皮、有一点慵懒的气声，说话自然柔和，话里藏着笑意。轻轻试探对方的心意，说得很亲近。",
+            "language": "chinese"
+          },
+          "role": "白衣女子",
+          "text": "取完经，高老庄给我也留间房？",
+          "secs": 2.88
+        }
+      },
+      "settings": {
+        "seed": 513,
+        "temperature": 0.72,
+        "top_p": 0.93,
+        "top_k": 45,
+        "repetition_penalty": 1.5
+      },
+      "samples": [
+        {
+          "path": "复试02/试听/12E_白衣女子_试探.wav",
+          "sha256": "7763bca87e4bd01c299de9a25c759bbffd240b343005e83f732579ae4bf724e8",
+          "shot": "SHOT-EP011-008",
+          "emotion": "试探",
+          "text": "取完经，高老庄给我也留间房？",
+          "model": "Qwen3-TTS-12Hz-1.7B-VoiceDesign-4bit-5c390979e4",
+          "params": {
+            "text": "取完经，高老庄给我也留间房？",
+            "temperature": 0.78,
+            "top_k": 45,
+            "top_p": 0.93,
+            "repetition_penalty": 1.08,
+            "max_tokens": 106,
+            "verbose": false,
+            "instruct": "专业的中国动画电影角色对白，标准普通话。二十五岁的女子，温婉、俏皮、有一点慵懒的气声，说话自然柔和，话里藏着笑意。轻轻试探对方的心意，说得很亲近。",
+            "language": "chinese"
+          },
+          "seed": 513,
+          "tempo": 1.01
+        }
+      ],
+      "confirmed": true,
+      "confirmedAt": "2026-12-19T03:16:20.317111+08:00",
+      "catalogSha256": "38110051e3fb85e496534c0cf94260514be9ba9529a438b2ca8a33574f7fda67"
+    },
+    "悟空": {
+      "id": "选角01-02B",
+      "code": "B",
+      "description": "高亢灵动",
+      "style": "中国古典动画电影对白，自然的标准普通话，吐字清楚，语速稍快。青年男子，锋利沙哑的侠客嗓，冷静干练。",
+      "mix": "Ryan*0.78+Eric*0.22",
+      "settings": {
+        "seed": 176,
+        "text": "骗完呆子，还想再榨五千？",
+        "speaker": "Ryan",
+        "language": "chinese",
+        "instruct": "中国古典动画电影对白，自然的标准普通话，吐字清楚，语速稍快。青年男子，锋利沙哑的侠客嗓，冷静干练。恼火地质问。",
+        "temperature": 0.66,
+        "top_k": 40,
+        "top_p": 0.92,
+        "repetition_penalty": 1.055,
+        "verbose": false,
+        "max_tokens": 69
+      },
+      "pitch": 0.6,
+      "samples": [
+        {
+          "path": "选角01/02_悟空_B_喝止.wav",
+          "sha256": "133b97ee26c997d8cc75b0dbb48679ad944d2de4381290a3e691d047558a0627",
+          "text": "骗完呆子，还想再榨五千？",
+          "emotion": "喝止",
+          "shot": "SHOT-EP011-030",
+          "settings": {
+            "seed": 176,
+            "text": "骗完呆子，还想再榨五千？",
+            "speaker": "Ryan",
+            "language": "chinese",
+            "instruct": "中国古典动画电影对白，自然的标准普通话，吐字清楚，语速稍快。青年男子，锋利沙哑的侠客嗓，冷静干练。恼火地质问。",
+            "temperature": 0.66,
+            "top_k": 40,
+            "top_p": 0.92,
+            "repetition_penalty": 1.055,
+            "verbose": false,
+            "max_tokens": 69
+          },
+          "mix": "Ryan*0.78+Eric*0.22"
+        },
+        {
+          "path": "选角01/02_悟空_B_安慰.wav",
+          "sha256": "ae0e77f4ca54b4f72d39a559c73c71c7a6c9d973418edc3b6c33545f0a926940",
+          "text": "嗯。今儿也捎了俩糖包。",
+          "emotion": "安慰",
+          "shot": "SHOT-EP011-024",
+          "settings": {
+            "seed": 176,
+            "text": "嗯。今儿也捎了俩糖包。",
+            "speaker": "Ryan",
+            "language": "chinese",
+            "instruct": "中国古典动画电影对白，自然的标准普通话，吐字清楚，语速稍快。青年男子，锋利沙哑的侠客嗓，冷静干练。安慰师弟的语气。",
+            "temperature": 0.66,
+            "top_k": 40,
+            "top_p": 0.92,
+            "repetition_penalty": 1.055,
+            "verbose": false,
+            "max_tokens": 74
+          },
+          "mix": "Ryan*0.78+Eric*0.22"
+        }
+      ],
+      "model": "Qwen3-TTS-12Hz-1.7B-CustomVoice-4bit-f35faf19b0",
+      "engine": "mlx-audio 0.6.12 / mlx 0.32.5",
+      "confirmed": true,
+      "confirmedAt": "2026-12-19T03:33:19.696237+08:00",
+      "catalogSha256": "67c6651d795453d6e83ea446d8b3c5e4035b0bb3416f041acbd071eb7920373c"
+    },
+    "红孩儿": {
+      "code": "A",
+      "id": "试声04-HHA_红孩儿",
+      "description": "小霸王",
+      "actingNote": "童音亮，重音有棱角。听“还想脱身”怎么挑衅。",
+      "model": "Qwen3-TTS-12Hz-1.7B-Base-4bit-37e955a1de",
+      "engine": "mlx-audio 0.6.12 / mlx 0.32.5",
+      "pitch": -1.4,
+      "reference": {
+        "path": "试声04/定音/HH_红孩儿_A.wav",
+        "sha256": "d1602e3f2d104891bba1be49068edb7e54d12e2b7d3b609374ac033eb7604533",
+        "text": "拿了佣金上了贼船，还想脱身？赃款换足金，官府也查不着！",
+        "source": "HH9",
+        "sourceMeta": {
+          "role": "HH",
+          "name": "红孩儿",
+          "model": "Qwen3-TTS-12Hz-1.7B-VoiceDesign-4bit-5c390979e4",
+          "seed": 317,
+          "text": "拿了佣金上了贼船，还想脱身？赃款换足金，官府也查不着！",
+          "shot": "SHOT-EP012-022",
+          "note": "狞笑",
+          "secs": 6.88,
+          "job": {
+            "role": "HH",
+            "tag": "HH9",
+            "shot": "022",
+            "seed": 317,
+            "prompt": "小男生童声，男孩子，九岁左右，活泼、有冲劲。野性十足，嚣张又有趣的语气，声音脆且明亮，像在瞪眼威胁别人。中国动画电影配音，标准普通话，台词紧凑、口齿清楚，只有一个人说话，干声。"
+          },
+          "params": {
+            "text": "拿了佣金上了贼船，还想脱身？赃款换足金，官府也查不着！",
+            "temperature": 0.78,
+            "top_k": 45,
+            "top_p": 0.93,
+            "repetition_penalty": 1.08,
+            "max_tokens": 216,
+            "verbose": false,
+            "instruct": "小男生童声，男孩子，九岁左右，活泼、有冲劲。野性十足，嚣张又有趣的语气，声音脆且明亮，像在瞪眼威胁别人。中国动画电影配音，标准普通话，台词紧凑、口齿清楚，只有一个人说话，干声。",
+            "language": "chinese"
+          },
+          "sha256": "f065e8b7b2e6354ec28afe63b6e03335b9a5a848e87158a08782d26dae22cb83"
+        }
+      },
+      "settings": {
+        "seed": 2353,
+        "temperature": 0.72,
+        "top_p": 0.93,
+        "top_k": 45,
+        "repetition_penalty": 1.5
+      },
+      "samples": [
+        {
+          "path": "试声04/试听/HH_红孩儿_A_022_翻脸.wav",
+          "sha256": "227c298b0d31db8ed86a12949582d4ae6f264fcf8096bee491764a24c1ef3691",
+          "shot": "SHOT-EP012-022",
+          "text": "拿了佣金上了贼船，还想脱身？赃款换足金，官府也查不着！",
+          "emotion": "翻脸",
+          "seed": 317,
+          "model": "Qwen3-TTS-12Hz-1.7B-VoiceDesign-4bit-5c390979e4",
+          "tempo": 1.1194,
+          "duration": 5.113,
+          "sourceTake": "HH9"
+        },
+        {
+          "path": "试声04/试听/HH_红孩儿_A_001_装哭.wav",
+          "sha256": "c3f2000c1e42d702f6ee3f33148c9a81f3d913e8a2a85eec3222403b27471081",
+          "shot": "SHOT-EP012-001",
+          "text": "救命啊！山贼抢完包袱把俺吊树上，脚都摔崴啦！",
+          "emotion": "装哭",
+          "seed": 2353,
+          "model": "Qwen3-TTS-12Hz-1.7B-Base-4bit-37e955a1de",
+          "tempo": 1.1079,
+          "duration": 4.303,
+          "sourceTake": "HH9_001_T0"
+        }
+      ],
+      "confirmed": true,
+      "confirmedAt": "2026-12-19T15:56:09.457075+08:00",
+      "catalogSha256": "b59d7f9d53ac74c8d9f3140cab66982e6f2715d29e284ab1d4ddbb8b23f23698"
+    },
+    "假判官": {
+      "code": "A",
+      "id": "试声04-JPA_假判官",
+      "description": "威严压人",
+      "actingNote": "稳着嗓子装官威，最后几字突然压实。",
+      "model": "Qwen3-TTS-12Hz-1.7B-Base-4bit-37e955a1de",
+      "engine": "mlx-audio 0.6.12 / mlx 0.32.5",
+      "pitch": -0.45,
+      "reference": {
+        "path": "试声04/定音/JP_假判官_A.wav",
+        "sha256": "d3da0cd0c62000d763cbe4628407cc6c7681a6bbd190167d08851fb0246dcbb3",
+        "text": "少插嘴！敢拦阴司，一并勾黑生死簿！",
+        "source": "JP9",
+        "sourceMeta": {
+          "role": "JP",
+          "name": "假判官",
+          "model": "Qwen3-TTS-12Hz-1.7B-VoiceDesign-4bit-5c390979e4",
+          "seed": 1732,
+          "text": "少插嘴！敢拦阴司，一并勾黑生死簿！",
+          "shot": "SHOT-EP005-011",
+          "note": "视讯中，厉喝",
+          "secs": 5.52,
+          "job": {
+            "role": "JP",
+            "tag": "JP9",
+            "shot": "011",
+            "seed": 1732,
+            "prompt": "中年男子三十八岁，喉咙有颗粒摩擦感，气息很重，声音沙哑邪恶，阴鸷的低沉声音压得对方喘不过气，像贴近对方威吓。中国动画电影配音，标准普通话，台词紧凑、口齿清楚，只有一个人说话，干声。"
+          },
+          "params": {
+            "text": "少插嘴！敢拦阴司，一并勾黑生死簿！",
+            "temperature": 0.78,
+            "top_k": 45,
+            "top_p": 0.93,
+            "repetition_penalty": 1.08,
+            "max_tokens": 136,
+            "verbose": false,
+            "instruct": "中年男子三十八岁，喉咙有颗粒摩擦感，气息很重，声音沙哑邪恶，阴鸷的低沉声音压得对方喘不过气，像贴近对方威吓。中国动画电影配音，标准普通话，台词紧凑、口齿清楚，只有一个人说话，干声。",
+            "language": "chinese"
+          },
+          "sha256": "5b569a9fce98085ff89c8d7d2fd8f6cb342e62053a91d4585fa9b41ae9e51621"
+        }
+      },
+      "settings": {
+        "seed": 2368,
+        "temperature": 0.72,
+        "top_p": 0.93,
+        "top_k": 45,
+        "repetition_penalty": 1.5
+      },
+      "samples": [
+        {
+          "path": "试声04/试听/JP_假判官_A_008_急催.wav",
+          "sha256": "b9db1e827862e1557c3f1734d3ddd1ffe203a19616075caf84a08429a5375222",
+          "shot": "SHOT-EP005-008",
+          "text": "快点确认！再拖一息，墨笔落簿！",
+          "emotion": "急催",
+          "seed": 2386,
+          "model": "Qwen3-TTS-12Hz-1.7B-Base-4bit-37e955a1de",
+          "tempo": 1,
+          "duration": 3.033,
+          "sourceTake": "JP9_008_T11"
+        },
+        {
+          "path": "试声04/试听/JP_假判官_A_005_哄骗.wav",
+          "sha256": "ca7b189c49efc97e51b49ea97820abea7ce13fd40bb5ff0cd83d66cc8823c1a9",
+          "shot": "SHOT-EP005-005",
+          "text": "别慌！旧学籍挂着三家钱庄额度，借空转入清零专户，验完秒退！",
+          "emotion": "哄骗",
+          "seed": 2368,
+          "model": "Qwen3-TTS-12Hz-1.7B-Base-4bit-37e955a1de",
+          "tempo": 1,
+          "duration": 5.683,
+          "sourceTake": "JP9_005_T5"
+        },
+        {
+          "path": "试声04/试听/JP_假判官_A_011_翻脸.wav",
+          "sha256": "77ffff35ac626395103cbeff50f06877362a53cb5a675c92635c867575dc793e",
+          "shot": "SHOT-EP005-011",
+          "text": "少插嘴！敢拦阴司，一并勾黑生死簿！",
+          "emotion": "翻脸",
+          "seed": 1732,
+          "model": "Qwen3-TTS-12Hz-1.7B-VoiceDesign-4bit-5c390979e4",
+          "tempo": 1.1111,
+          "duration": 3.493,
+          "sourceTake": "JP9"
+        }
+      ],
+      "confirmed": true,
+      "confirmedAt": "2026-12-19T15:56:09.457075+08:00",
+      "catalogSha256": "b59d7f9d53ac74c8d9f3140cab66982e6f2715d29e284ab1d4ddbb8b23f23698"
+    },
+    "飞舆车夫": {
+      "code": "A",
+      "id": "试声04-CFA_飞舆车夫",
+      "description": "利落喝停",
+      "actingNote": "青年口吻。“慢着”先拦人，后半句直截了当。",
+      "model": "Qwen3-TTS-12Hz-1.7B-Base-4bit-37e955a1de",
+      "engine": "mlx-audio 0.6.12 / mlx 0.32.5",
+      "pitch": -1.5,
+      "reference": {
+        "path": "试声04/定音/CF_飞舆车夫_A.wav",
+        "sha256": "2bc64dcadac55a2d11b60838c6b4d7d182e1c35b925f65f17a6a0a1a201077b8",
+        "text": "慢着！一盒茶叶坠底发沉，还不随车去荒岭——开箱验视，我已报官！",
+        "source": "CF1",
+        "sourceMeta": {
+          "role": "CF",
+          "name": "飞舆车夫",
+          "model": "Qwen3-TTS-12Hz-1.7B-VoiceDesign-4bit-5c390979e4",
+          "seed": 1127,
+          "text": "慢着！一盒茶叶坠底发沉，还不随车去荒岭——开箱验视，我已报官！",
+          "shot": "SHOT-EP012-021",
+          "note": "警惕",
+          "secs": 6.16,
+          "job": {
+            "role": "CF",
+            "tag": "CF1",
+            "shot": "021",
+            "seed": 1127,
+            "prompt": "二十八岁的年轻赶车人，明亮开阔的青年男中音。开头大声叫住人，沉着细查，几处短停顿，最后一句果断说出已经报官。说话利索，正气十足。标准普通话，国风三维动画电影角色现场对白。干净人声，无混响，无背景音。语速稍快。"
+          },
+          "params": {
+            "text": "慢着！一盒茶叶坠底发沉，还不随车去荒岭——开箱验视，我已报官！",
+            "temperature": 0.78,
+            "top_k": 45,
+            "top_p": 0.93,
+            "repetition_penalty": 1.08,
+            "max_tokens": 248,
+            "verbose": false,
+            "instruct": "二十八岁的年轻赶车人，明亮开阔的青年男中音。开头大声叫住人，沉着细查，几处短停顿，最后一句果断说出已经报官。说话利索，正气十足。标准普通话，国风三维动画电影角色现场对白。干净人声，无混响，无背景音。语速稍快。",
+            "language": "chinese"
+          },
+          "sha256": "2ed3393dd9457aadd28c41e94abfc0a9cb4398207d6425c10cd116303276f2a9"
+        }
+      },
+      "settings": {
+        "seed": 2431,
+        "temperature": 0.72,
+        "top_p": 0.93,
+        "top_k": 45,
+        "repetition_penalty": 1.5
+      },
+      "samples": [
+        {
+          "path": "试声04/试听/CF_飞舆车夫_A_021_喝停.wav",
+          "sha256": "3ccec934eb6d1a1fab9cd0cd120c1a81706b1f079aae8ad60354a9ab8f492877",
+          "shot": "SHOT-EP012-021",
+          "text": "慢着！一盒茶叶坠底发沉，还不随车去荒岭——开箱验视，我已报官！",
+          "emotion": "喝停",
+          "seed": 1127,
+          "model": "Qwen3-TTS-12Hz-1.7B-VoiceDesign-4bit-5c390979e4",
+          "tempo": 1,
+          "duration": 4.813,
+          "sourceTake": "CF1"
+        }
+      ],
+      "confirmed": true,
+      "confirmedAt": "2026-12-19T15:56:09.457075+08:00",
+      "catalogSha256": "b59d7f9d53ac74c8d9f3140cab66982e6f2715d29e284ab1d4ddbb8b23f23698"
+    },
+    "观音": {
+      "code": "B",
+      "id": "试声04-GYB_观音",
+      "description": "低柔沉静",
+      "actingNote": "音色温厚，关键处慢半拍，句尾沉下来。",
+      "model": "Qwen3-TTS-12Hz-1.7B-Base-4bit-37e955a1de",
+      "engine": "mlx-audio 0.6.12 / mlx 0.32.5",
+      "pitch": -0.65,
+      "reference": {
+        "path": "试声04/定音/GY_观音_B.wav",
+        "sha256": "9e06ec00871e4d7199a64a613ff4477ece898b1643eaecf1c7c174ae2aa25a2c",
+        "text": "妖邪改诱人买金寄送！帮转涉诈黄金，涉嫌掩饰、隐瞒犯罪所得罪！",
+        "source": "GY4",
+        "sourceMeta": {
+          "role": "GY",
+          "name": "观音",
+          "model": "Qwen3-TTS-12Hz-1.7B-VoiceDesign-4bit-5c390979e4",
+          "seed": 1261,
+          "text": "妖邪改诱人买金寄送！帮转涉诈黄金，涉嫌掩饰、隐瞒犯罪所得罪！",
+          "shot": "SHOT-EP012-016",
+          "note": "温和庄严",
+          "secs": 7.52,
+          "job": {
+            "role": "GY",
+            "tag": "GY4",
+            "shot": "016",
+            "seed": 1261,
+            "prompt": "女性五十岁左右，浑圆沉稳的低柔女声，带一点岁月的暖哑，声线端正，柔中有威，面对面劝诫弟子。停连自然，轻重分明。标准普通话，国风三维动画电影角色现场对白。干净人声，无混响，无背景音。语速稍快。"
+          },
+          "params": {
+            "text": "妖邪改诱人买金寄送！帮转涉诈黄金，涉嫌掩饰、隐瞒犯罪所得罪！",
+            "temperature": 0.78,
+            "top_k": 45,
+            "top_p": 0.93,
+            "repetition_penalty": 1.08,
+            "max_tokens": 240,
+            "verbose": false,
+            "instruct": "女性五十岁左右，浑圆沉稳的低柔女声，带一点岁月的暖哑，声线端正，柔中有威，面对面劝诫弟子。停连自然，轻重分明。标准普通话，国风三维动画电影角色现场对白。干净人声，无混响，无背景音。语速稍快。",
+            "language": "chinese"
+          },
+          "sha256": "32fcae70100e1775f07291ec4bb618616f6d97830cadd531addcd58550cd4a1a"
+        }
+      },
+      "settings": {
+        "seed": 2461,
+        "temperature": 0.72,
+        "top_p": 0.93,
+        "top_k": 45,
+        "repetition_penalty": 1.5
+      },
+      "samples": [
+        {
+          "path": "试声04/试听/GY_观音_B_016_点醒.wav",
+          "sha256": "18ac021ce6b8d7084d43b878df1bf092be8467b26514026da9865f1da7c4be88",
+          "shot": "SHOT-EP012-016",
+          "text": "妖邪改诱人买金寄送！帮转涉诈黄金，涉嫌掩饰、隐瞒犯罪所得罪！",
+          "emotion": "点醒",
+          "seed": 1261,
+          "model": "Qwen3-TTS-12Hz-1.7B-VoiceDesign-4bit-5c390979e4",
+          "tempo": 1.0458,
+          "duration": 6.103,
+          "sourceTake": "GY4"
+        }
+      ],
+      "confirmed": true,
+      "confirmedAt": "2026-12-19T15:56:09.457075+08:00",
+      "catalogSha256": "b59d7f9d53ac74c8d9f3140cab66982e6f2715d29e284ab1d4ddbb8b23f23698"
+    }
+  },
+  "updated": "2026-12-19T15:56:09.457075+08:00"
+}

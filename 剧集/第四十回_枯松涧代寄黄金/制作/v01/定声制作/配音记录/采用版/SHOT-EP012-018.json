@@ -1,0 +1,100 @@
+{
+  "shot": "SHOT-EP012-018",
+  "key": "012-018",
+  "role": "悟空",
+  "original_text": "多亏车夫哥慧眼拦下！遇寄现金黄金，立刻停手报官！",
+  "voice_id": "选角01-02B",
+  "voice_revision": "9170b99452acadc41847abc00eae417ac1659dffb37188661790e739256740d2",
+  "cast_code": "B",
+  "model": "Qwen3-TTS-12Hz-1.7B-CustomVoice-4bit-f35faf19b0",
+  "reference_sha256": null,
+  "mix": "Ryan*0.78+Eric*0.22",
+  "pitch": 0.6,
+  "seed": 2227,
+  "spoken": "对白",
+  "source_file": "剧集/第四十回_枯松涧代寄黄金/制作/v01/定声制作/配音记录/录音/SHOT-EP012-018_7.wav",
+  "source_sha256": "14f3a393d58f00a28cc45b23776901fb0b8ea2d2fdeeeefdc14ab29f4da101fc",
+  "take": "balanced",
+  "tempo": 0.9289,
+  "cut_silence_seconds": [
+    [
+      1.6,
+      1.75
+    ]
+  ],
+  "duration_ms": 4333.0,
+  "start_ms": 40,
+  "end_ms": 4250,
+  "pauses_ms": [
+    [
+      1590,
+      1840
+    ],
+    [
+      2990,
+      3200
+    ]
+  ],
+  "sample_rate": 24000,
+  "channels": 1,
+  "lufs": -18.3,
+  "dBTP": -1.8,
+  "sha256": "26e6d1f8492e8776201f403c626009a3598304607ee5205452b4937e8e605dff",
+  "target_ms": 4220,
+  "shot_ms": 4800,
+  "legacy_group": null,
+  "target_sha256": "bd3325fc518ac5ad4cb0a107c2c7992105d47401a63cca64d4b09fda15df532d",
+  "active_delta_ms": -10,
+  "source_processed": "剧集/第四十回_枯松涧代寄黄金/制作/v01/定声制作/配音记录/试听/SHOT-EP012-018_b7.wav",
+  "source_processed_sha256": "30d2dc2ab2cef47e1726ca2f133e9f3e6ef93314dbb945946d9d40d11ecea397",
+  "retiming": [
+    {
+      "src": [
+        0,
+        1750
+      ],
+      "target": [
+        40,
+        1600
+      ],
+      "tempo": 1.032298,
+      "actual": [
+        40,
+        1590
+      ]
+    },
+    {
+      "src": [
+        1750,
+        3050
+      ],
+      "target": [
+        1840,
+        2990
+      ],
+      "tempo": 0.965217,
+      "actual": [
+        1840,
+        3000
+      ]
+    },
+    {
+      "src": [
+        3050,
+        4350
+      ],
+      "target": [
+        3200,
+        4260
+      ],
+      "tempo": 1.037736,
+      "actual": [
+        3200,
+        4260
+      ]
+    }
+  ],
+  "selection": "悟空 B 按驱动声分段核对立刻停手报官，弱化与天兵相似的重音。",
+  "driver_sha256": "bd3325fc518ac5ad4cb0a107c2c7992105d47401a63cca64d4b09fda15df532d",
+  "source_take": "配音记录/试听/SHOT-EP012-018_balanced.wav"
+}

@@ -1,0 +1,38 @@
+{
+  "shot": "SHOT-EP005-011",
+  "key": "005-011",
+  "role": "假判官",
+  "original_text": "少插嘴！敢拦阴司，一并勾黑生死簿！",
+  "voice_id": "试声04-JPA_假判官",
+  "voice_revision": "9170b99452acadc41847abc00eae417ac1659dffb37188661790e739256740d2",
+  "cast_code": "A",
+  "model": "Qwen3-TTS-12Hz-1.7B-Base-4bit-37e955a1de",
+  "reference_sha256": "d3da0cd0c62000d763cbe4628407cc6c7681a6bbd190167d08851fb0246dcbb3",
+  "mix": null,
+  "pitch": -0.45,
+  "seed": 1732,
+  "spoken": "对白",
+  "source_file": "xiyou-postproduction/assets/声线库/试声04/试听/JP_假判官_A_011_翻脸.wav",
+  "source_sha256": "77ffff35ac626395103cbeff50f06877362a53cb5a675c92635c867575dc793e",
+  "take": "picked",
+  "tempo": 1.0,
+  "cut_silence_seconds": [],
+  "duration_ms": 3493.04,
+  "start_ms": 50,
+  "end_ms": 3420,
+  "pauses_ms": [
+    [
+      1840,
+      1960
+    ]
+  ],
+  "sample_rate": 24000,
+  "channels": 1,
+  "lufs": -18.3,
+  "dBTP": -2.4,
+  "sha256": "77ffff35ac626395103cbeff50f06877362a53cb5a675c92635c867575dc793e",
+  "target_ms": 3470,
+  "shot_ms": 3600,
+  "legacy_group": null,
+  "selection": "采用已选短句或完全相同的原句定声试读，已核哈希与时长"
+}

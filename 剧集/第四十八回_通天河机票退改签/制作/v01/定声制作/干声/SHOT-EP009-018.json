@@ -1,0 +1,69 @@
+{
+  "shot": "SHOT-EP009-018",
+  "key": "009-018",
+  "role": "悟空",
+  "original_text": "白露大晴天，就这河飘妖雪！灵舟好端端在陈家庄等呢！",
+  "voice_id": "选角01-02B",
+  "voice_revision": "9170b99452acadc41847abc00eae417ac1659dffb37188661790e739256740d2",
+  "cast_code": "B",
+  "model": "Qwen3-TTS-12Hz-1.7B-CustomVoice-4bit-f35faf19b0",
+  "reference_sha256": null,
+  "mix": "Ryan*0.78+Eric*0.22",
+  "pitch": 0.6,
+  "seed": 469,
+  "spoken": "对白",
+  "source_file": "剧集/第四十八回_通天河机票退改签/制作/v01/定声制作/配音记录/录音/SHOT-EP009-018_1.wav",
+  "source_sha256": "13296dc0ae3a63e1759485bdbadf9294fafd6d327858e4ee3095b11086ed263c",
+  "take": "fit1",
+  "tempo": 1.0847,
+  "cut_silence_seconds": [
+    [
+      1.278,
+      1.542
+    ],
+    [
+      3.027,
+      3.263
+    ]
+  ],
+  "duration_ms": 5253.0,
+  "start_ms": 40,
+  "end_ms": 5190,
+  "pauses_ms": [
+    [
+      1090,
+      1290
+    ],
+    [
+      2460,
+      2680
+    ],
+    [
+      3790,
+      4000
+    ]
+  ],
+  "sample_rate": 24000,
+  "channels": 1,
+  "lufs": -18.3,
+  "dBTP": -1.7,
+  "sha256": "dc566f58a3a5bbb6cedcd4f4f4a908783f0e085a022cb140926dc561d48bccbc",
+  "target_ms": 5167,
+  "shot_ms": 5400,
+  "legacy_group": "30",
+  "target_source": "EP008/定声制作/剪辑记录/定声时长需求.csv",
+  "target_clip": {
+    "id": "30",
+    "shot": "SHOT-EP009-018",
+    "name": "悟空",
+    "line": "白露大晴天，就这河飘妖雪！灵舟好端端在陈家庄等呢！",
+    "when": "画内",
+    "target_ms": "5167",
+    "s": "2",
+    "e": "157",
+    "voice_ms": "5400",
+    "ratio": "1.045"
+  },
+  "active_delta_ms": -17,
+  "selection": "按可见口型时窗调速，已复听及核对原句。"
+}

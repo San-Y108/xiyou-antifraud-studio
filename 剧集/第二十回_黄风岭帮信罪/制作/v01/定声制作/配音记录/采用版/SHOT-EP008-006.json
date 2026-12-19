@@ -1,0 +1,127 @@
+{
+  "shot": "SHOT-EP008-006",
+  "key": "008-006",
+  "role": "悟空",
+  "original_text": "金蝉脱壳！师父被掳，你先说清，俺去拿妖救人！",
+  "voice_id": "选角01-02B",
+  "voice_revision": "9170b99452acadc41847abc00eae417ac1659dffb37188661790e739256740d2",
+  "cast_code": "B",
+  "model": "Qwen3-TTS-12Hz-1.7B-CustomVoice-4bit-f35faf19b0",
+  "reference_sha256": null,
+  "mix": "Ryan*0.78+Eric*0.22",
+  "pitch": 0.6,
+  "seed": 2227,
+  "spoken": "对白",
+  "source_file": "剧集/第二十回_黄风岭帮信罪/制作/v01/定声制作/配音记录/录音/SHOT-EP008-006_7.wav",
+  "source_sha256": "fef0c9ba07664bb3df7851f300abbe028e18a3b99d195c9a29a82a1015c53444",
+  "take": "balanced",
+  "tempo": 1.0395,
+  "cut_silence_seconds": [
+    [
+      1.87,
+      2.42
+    ],
+    [
+      3.4,
+      3.7
+    ],
+    [
+      4.49,
+      4.99
+    ]
+  ],
+  "duration_ms": 4653.0,
+  "start_ms": 30,
+  "end_ms": 4580,
+  "pauses_ms": [
+    [
+      1410,
+      1650
+    ],
+    [
+      2530,
+      2770
+    ],
+    [
+      3370,
+      3620
+    ]
+  ],
+  "sample_rate": 24000,
+  "channels": 1,
+  "lufs": -18.3,
+  "dBTP": -1.6,
+  "sha256": "e8bf86f66ab82e6feab050d54759ee364d53a309cd824b44fcc4064c6c68940c",
+  "target_ms": 4560,
+  "shot_ms": 4800,
+  "legacy_group": "04",
+  "target_sha256": "82fe955102de2ba6bf381bca6f21ac92a58335bd61f04b0465c588114a2cca2c",
+  "active_delta_ms": -10,
+  "source_processed": "剧集/第二十回_黄风岭帮信罪/制作/v01/定声制作/配音记录/试听/SHOT-EP008-006_b7.wav",
+  "source_processed_sha256": "5d16a73d7d90f9d1b11deabeba57fb8b13ad192bf6adcf161812e50d395de0b1",
+  "retiming": [
+    {
+      "src": [
+        0,
+        1820
+      ],
+      "target": [
+        30,
+        1410
+      ],
+      "tempo": 1.220332,
+      "actual": [
+        30,
+        1410
+      ]
+    },
+    {
+      "src": [
+        1820,
+        2730
+      ],
+      "target": [
+        1640,
+        2530
+      ],
+      "tempo": 0.719101,
+      "actual": [
+        1640,
+        2540
+      ]
+    },
+    {
+      "src": [
+        2730,
+        3510
+      ],
+      "target": [
+        2750,
+        3380
+      ],
+      "tempo": 0.888889,
+      "actual": [
+        2750,
+        3380
+      ]
+    },
+    {
+      "src": [
+        3510,
+        4693
+      ],
+      "target": [
+        3620,
+        4590
+      ],
+      "tempo": 1.041662,
+      "actual": [
+        3620,
+        4580
+      ]
+    }
+  ],
+  "selection": "悟空 B 按驱动声校准三处停顿并与高才声线比对。",
+  "driver_sha256": "82fe955102de2ba6bf381bca6f21ac92a58335bd61f04b0465c588114a2cca2c",
+  "source_take": "配音记录/试听/SHOT-EP008-006_balanced.wav"
+}

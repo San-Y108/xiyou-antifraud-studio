@@ -1,0 +1,52 @@
+{
+  "shot": "SHOT-EP008-007",
+  "key": "008-007",
+  "role": "王老者",
+  "original_text": "妖道用“猪悟能”的码骗俺五千灵石，符一吹就变枯叶！",
+  "voice_id": "复试02-07D_王老者",
+  "voice_revision": "9170b99452acadc41847abc00eae417ac1659dffb37188661790e739256740d2",
+  "cast_code": "D",
+  "model": "Qwen3-TTS-12Hz-1.7B-Base-4bit-37e955a1de",
+  "reference_sha256": "d6b3bcb22c2f6d60964049438cd286f3869c95db209b25935210c371c271e5ae",
+  "mix": null,
+  "pitch": -0.65,
+  "seed": 635,
+  "spoken": "对白",
+  "source_file": "剧集/第二十回_黄风岭帮信罪/制作/v01/定声制作/配音记录/录音/SHOT-EP008-007_0.wav",
+  "source_sha256": "307f625e2761ca0ec21bfb399a3a580037e891820acb6b9a95e098f0cb488371",
+  "take": "fit",
+  "tempo": 0.9579,
+  "cut_silence_seconds": [],
+  "duration_ms": 5043.0,
+  "start_ms": 40,
+  "end_ms": 4970,
+  "pauses_ms": [
+    [
+      3230,
+      3340
+    ]
+  ],
+  "sample_rate": 24000,
+  "channels": 1,
+  "lufs": -18.3,
+  "dBTP": -1.9,
+  "sha256": "318c532052a37768d9bb31329bc5baa3955835ee2c9fd9d03a81fd0010d72765",
+  "target_ms": 4967,
+  "shot_ms": 5300,
+  "legacy_group": "05",
+  "target_source": "EP008/定声制作/剪辑记录/定声时长需求.csv",
+  "target_clip": {
+    "id": "05",
+    "shot": "SHOT-EP008-007",
+    "name": "王老者",
+    "line": "妖道用“猪悟能”的码骗俺五千灵石，符一吹就变枯叶！",
+    "when": "画内",
+    "target_ms": "4967",
+    "s": "10",
+    "e": "159",
+    "voice_ms": "4820",
+    "ratio": "0.97"
+  },
+  "active_delta_ms": -37,
+  "selection": "清除首段孤立脉冲及空白，保留首字。"
+}

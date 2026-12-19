@@ -1,0 +1,52 @@
+{
+  "shot": "SHOT-EP011-008",
+  "key": "011-008_01",
+  "role": "白衣女子",
+  "original_text": "取完经，高老庄给我也留间房？",
+  "voice_id": "复试02-12E_白衣女子",
+  "voice_revision": "9170b99452acadc41847abc00eae417ac1659dffb37188661790e739256740d2",
+  "cast_code": "E",
+  "model": "Qwen3-TTS-12Hz-1.7B-Base-4bit-37e955a1de",
+  "reference_sha256": "b3db17684a45a03050cfe2af23600221246d8d8b409193272a265bf650b89889",
+  "mix": null,
+  "pitch": 0,
+  "seed": 513,
+  "spoken": "画外对白",
+  "source_file": "xiyou-postproduction/assets/声线库/复试02/试听/12E_白衣女子_试探.wav",
+  "source_sha256": "7763bca87e4bd01c299de9a25c759bbffd240b343005e83f732579ae4bf724e8",
+  "take": "fit",
+  "tempo": 1.0192,
+  "cut_silence_seconds": [],
+  "duration_ms": 2803.0,
+  "start_ms": 40,
+  "end_ms": 2740,
+  "pauses_ms": [
+    [
+      800,
+      1050
+    ]
+  ],
+  "sample_rate": 24000,
+  "channels": 1,
+  "lufs": -18.3,
+  "dBTP": -6.1,
+  "sha256": "eca6e3ed9228a7602db84e1cd2fb04107f1ae903711776e4257fdc0f362e69b6",
+  "target_ms": 2700,
+  "shot_ms": 6000,
+  "legacy_group": "43",
+  "target_source": "EP008/定声制作/剪辑记录/定声时长需求.csv",
+  "target_clip": {
+    "id": "43",
+    "shot": "SHOT-EP011-008_01",
+    "name": "白衣女子",
+    "line": "取完经，高老庄给我也留间房？",
+    "when": "画外音",
+    "target_ms": "2700",
+    "s": "9",
+    "e": "90",
+    "voice_ms": "2720",
+    "ratio": "1.007"
+  },
+  "active_delta_ms": 0,
+  "selection": "按可见口型时窗校时，已复听及核对原句。"
+}

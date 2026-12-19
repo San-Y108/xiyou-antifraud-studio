@@ -1,0 +1,73 @@
+{
+  "shot": "SHOT-EP008-002",
+  "key": "008-002",
+  "role": "天兵",
+  "original_text": "猪悟能！收款码涉诈，上天庭受审！",
+  "voice_id": "复试02-08E_天兵",
+  "voice_revision": "9170b99452acadc41847abc00eae417ac1659dffb37188661790e739256740d2",
+  "cast_code": "E",
+  "model": "Qwen3-TTS-12Hz-1.7B-Base-4bit-37e955a1de",
+  "reference_sha256": "f9c7d44a3797d2d4d705f9dd61828a899bc4036246c1b15bf70313dd26da1974",
+  "mix": null,
+  "pitch": -1.0,
+  "seed": 98,
+  "spoken": "对白",
+  "source_file": "xiyou-postproduction/assets/声线库/复试02/试听/08E_天兵_拘捕.wav",
+  "source_sha256": "01a424020efc0a67c992e67675f56bdaa3b8faaf1685292fc51bf2f61bfb5aed",
+  "take": "fit",
+  "tempo": 1.0948,
+  "cut_silence_seconds": [
+    [
+      0.427,
+      0.453
+    ],
+    [
+      1.127,
+      1.153
+    ],
+    [
+      2.458,
+      2.493
+    ]
+  ],
+  "duration_ms": 3433.0,
+  "start_ms": 40,
+  "end_ms": 3370,
+  "pauses_ms": [
+    [
+      300,
+      480
+    ],
+    [
+      920,
+      1110
+    ],
+    [
+      2110,
+      2310
+    ]
+  ],
+  "sample_rate": 24000,
+  "channels": 1,
+  "lufs": -18.3,
+  "dBTP": -2.6,
+  "sha256": "d359d16b74112c7a0c24d3b6be67a0e10c73f353dc14cd96f5ffb88e84975eba",
+  "target_ms": 3333,
+  "shot_ms": 4800,
+  "legacy_group": "02",
+  "target_source": "EP008/定声制作/剪辑记录/定声时长需求.csv",
+  "target_clip": {
+    "id": "02",
+    "shot": "SHOT-EP008-002",
+    "name": "天兵",
+    "line": "猪悟能！收款码涉诈，上天庭受审！",
+    "when": "画内",
+    "target_ms": "3333",
+    "s": "42",
+    "e": "142",
+    "voice_ms": "3230",
+    "ratio": "0.969"
+  },
+  "active_delta_ms": -3,
+  "selection": "按可见口型时窗调速，已复听及核对原句。"
+}

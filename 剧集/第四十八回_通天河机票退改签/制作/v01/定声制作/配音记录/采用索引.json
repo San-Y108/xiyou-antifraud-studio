@@ -1,0 +1,417 @@
+{
+  "SHOT-EP009-002": {
+    "key": "009-002",
+    "shot": "SHOT-EP009-002",
+    "role": "鳜婆",
+    "voice_id": "复试02-10D_鳜婆",
+    "original_text": "大王，唐僧的灵舟行程买到了！您降雪封河，我扮灵舟司骗他踏冰送钱！",
+    "wav": "干声/SHOT-EP009-002.wav",
+    "json": "干声/SHOT-EP009-002.json",
+    "asr": "配音记录/口述定位/SHOT-EP009-002.json",
+    "voice_check": "配音记录/声纹比对/SHOT-EP009-002.json",
+    "sha256": "705930f7143fcf19ae0a10de3720b1bf6300e3f0f831d69d3a7ebc1960007774",
+    "driver": "干声/SHOT-EP009-002.wav",
+    "driver_sha256": "705930f7143fcf19ae0a10de3720b1bf6300e3f0f831d69d3a7ebc1960007774",
+    "start_ms": 40,
+    "end_ms": 6760,
+    "pauses_ms": [
+      [
+        540,
+        860
+      ],
+      [
+        2640,
+        3090
+      ],
+      [
+        4170,
+        4440
+      ]
+    ],
+    "duration_ms": 6823.0,
+    "reason": "按可见口型时窗调速，已复听及核对原句。"
+  },
+  "SHOT-EP009-003": {
+    "key": "009-003",
+    "shot": "SHOT-EP009-003",
+    "role": "灵感大王",
+    "voice_id": "复试02-11D_灵感大王",
+    "original_text": "好！人财两得！",
+    "wav": "干声/SHOT-EP009-003.wav",
+    "json": "干声/SHOT-EP009-003.json",
+    "asr": "配音记录/口述定位/SHOT-EP009-003.json",
+    "voice_check": "配音记录/声纹比对/SHOT-EP009-003.json",
+    "sha256": "aebfc4aed06885ad830581b53bc488ae037102702b1e8573107b56536d1f7a27",
+    "driver": "干声/SHOT-EP009-003.wav",
+    "driver_sha256": "aebfc4aed06885ad830581b53bc488ae037102702b1e8573107b56536d1f7a27",
+    "start_ms": 50,
+    "end_ms": 2270,
+    "pauses_ms": [
+      [
+        610,
+        1010
+      ]
+    ],
+    "duration_ms": 2332.96,
+    "reason": "按可见口型时窗调速，已复听及核对原句。"
+  },
+  "SHOT-EP009-004": {
+    "key": "009-004",
+    "shot": "SHOT-EP009-004",
+    "role": "悟空",
+    "voice_id": "选角01-02B",
+    "original_text": "白露封河？俺上灵舟台瞧瞧！",
+    "wav": "干声/SHOT-EP009-004.wav",
+    "json": "干声/SHOT-EP009-004.json",
+    "asr": "配音记录/口述定位/SHOT-EP009-004.json",
+    "voice_check": "配音记录/声纹比对/SHOT-EP009-004.json",
+    "sha256": "7ee096a839a1774683cdb6b7e56aec3e2603e11e63a936e512bbf189bf01dc5c",
+    "driver": "干声/SHOT-EP009-004.wav",
+    "driver_sha256": "7ee096a839a1774683cdb6b7e56aec3e2603e11e63a936e512bbf189bf01dc5c",
+    "start_ms": 40,
+    "end_ms": 2310,
+    "pauses_ms": [],
+    "duration_ms": 2373.0,
+    "reason": "按可见口型时窗调速，已复听及核对原句。"
+  },
+  "SHOT-EP009-005": {
+    "key": "009-005",
+    "shot": "SHOT-EP009-005",
+    "role": "唐僧",
+    "voice_id": "复试02-03D_唐僧",
+    "original_text": "答应唐王三年回，误不得！",
+    "wav": "干声/SHOT-EP009-005.wav",
+    "json": "干声/SHOT-EP009-005.json",
+    "asr": "配音记录/口述定位/SHOT-EP009-005.json",
+    "voice_check": "配音记录/声纹比对/SHOT-EP009-005.json",
+    "sha256": "184bc79e79cc927c7a6be96b519859fc1a87a92a267709397f768418f7685a3c",
+    "driver": "干声/SHOT-EP009-005.wav",
+    "driver_sha256": "184bc79e79cc927c7a6be96b519859fc1a87a92a267709397f768418f7685a3c",
+    "start_ms": 40,
+    "end_ms": 2190,
+    "pauses_ms": [
+      [
+        1280,
+        1690
+      ]
+    ],
+    "duration_ms": 2253.0,
+    "reason": "按可见口型时窗调速，已复听及核对原句。"
+  },
+  "SHOT-EP009-006": {
+    "key": "009-006",
+    "shot": "SHOT-EP009-006",
+    "role": "鳜婆",
+    "voice_id": "复试02-10D_鳜婆",
+    "original_text": "通天灵舟司！暴雪致八一八一停航，赔三百延误金！改对岸补舟，踏冰快走！",
+    "wav": "干声/SHOT-EP009-006.wav",
+    "json": "干声/SHOT-EP009-006.json",
+    "asr": "配音记录/口述定位/SHOT-EP009-006.json",
+    "voice_check": "配音记录/声纹比对/SHOT-EP009-006.json",
+    "sha256": "eeb4a5f9cd07fa983d6eec1f8951933d850bd67bdef8d75a02f06cfb2fbfbaa0",
+    "driver": "干声/SHOT-EP009-006.wav",
+    "driver_sha256": "eeb4a5f9cd07fa983d6eec1f8951933d850bd67bdef8d75a02f06cfb2fbfbaa0",
+    "start_ms": 40,
+    "end_ms": 6370,
+    "pauses_ms": [
+      [
+        990,
+        1130
+      ],
+      [
+        1900,
+        2030
+      ],
+      [
+        2980,
+        3100
+      ],
+      [
+        3730,
+        3840
+      ],
+      [
+        4380,
+        4530
+      ],
+      [
+        5400,
+        5530
+      ]
+    ],
+    "duration_ms": 6443.0,
+    "reason": "按可见口型时窗调速，已复听及核对原句。"
+  },
+  "SHOT-EP009-007": {
+    "key": "009-007",
+    "shot": "SHOT-EP009-007",
+    "role": "唐僧",
+    "voice_id": "复试02-03D_唐僧",
+    "original_text": "信息全对，还赔钱！",
+    "wav": "干声/SHOT-EP009-007.wav",
+    "json": "干声/SHOT-EP009-007.json",
+    "asr": "配音记录/口述定位/SHOT-EP009-007.json",
+    "voice_check": "配音记录/声纹比对/SHOT-EP009-007.json",
+    "sha256": "7611e01522e2f58181fc14b093820ff66c5474304c9d37aa34b33fdb1a69b5c6",
+    "driver": "干声/SHOT-EP009-007.wav",
+    "driver_sha256": "7611e01522e2f58181fc14b093820ff66c5474304c9d37aa34b33fdb1a69b5c6",
+    "start_ms": 40,
+    "end_ms": 1870,
+    "pauses_ms": [
+      [
+        910,
+        1220
+      ]
+    ],
+    "duration_ms": 1953.04,
+    "reason": "按可见口型时窗调速，已复听及核对原句。"
+  },
+  "SHOT-EP009-008": {
+    "key": "009-008",
+    "shot": "SHOT-EP009-008",
+    "role": "八戒",
+    "voice_id": "复试02-01D_八戒",
+    "original_text": "冰硬得很！横好锡杖，掉坑能架住！",
+    "wav": "干声/SHOT-EP009-008.wav",
+    "json": "干声/SHOT-EP009-008.json",
+    "asr": "配音记录/口述定位/SHOT-EP009-008.json",
+    "voice_check": "配音记录/声纹比对/SHOT-EP009-008.json",
+    "sha256": "685c17ba9c270e4cd34fa129776b24eb40baacd1a17d760130260d77a39a721b",
+    "driver": "干声/SHOT-EP009-008.wav",
+    "driver_sha256": "685c17ba9c270e4cd34fa129776b24eb40baacd1a17d760130260d77a39a721b",
+    "start_ms": 40,
+    "end_ms": 3660,
+    "pauses_ms": [
+      [
+        970,
+        1170
+      ],
+      [
+        2330,
+        2540
+      ]
+    ],
+    "duration_ms": 3723.0,
+    "reason": "横好锡杖配合动作留停顿，原字复听，拟音识别可能误成西藏。"
+  },
+  "SHOT-EP009-009": {
+    "key": "009-009",
+    "shot": "SHOT-EP009-009",
+    "role": "鳜婆",
+    "voice_id": "复试02-10D_鳜婆",
+    "original_text": "理赔两分钟关！点链接、开屏幕共享领三百！",
+    "wav": "干声/SHOT-EP009-009.wav",
+    "json": "干声/SHOT-EP009-009.json",
+    "asr": "配音记录/口述定位/SHOT-EP009-009.json",
+    "voice_check": "配音记录/声纹比对/SHOT-EP009-009.json",
+    "sha256": "e4f9c888b04d60c596db4764f37c1769329e966202ec6fa6ab72bdd79fbd7114",
+    "driver": "干声/SHOT-EP009-009.wav",
+    "driver_sha256": "e4f9c888b04d60c596db4764f37c1769329e966202ec6fa6ab72bdd79fbd7114",
+    "start_ms": 40,
+    "end_ms": 3490,
+    "pauses_ms": [
+      [
+        970,
+        1070
+      ],
+      [
+        1280,
+        1370
+      ]
+    ],
+    "duration_ms": 3553.0,
+    "reason": "按可见口型时窗调速，已复听及核对原句。"
+  },
+  "SHOT-EP009-011": {
+    "key": "009-011",
+    "shot": "SHOT-EP009-011",
+    "role": "鳜婆",
+    "voice_id": "复试02-10D_鳜婆",
+    "original_text": "开灵石钱包验额度，赔款秒到！",
+    "wav": "干声/SHOT-EP009-011.wav",
+    "json": "干声/SHOT-EP009-011.json",
+    "asr": "配音记录/口述定位/SHOT-EP009-011.json",
+    "voice_check": "配音记录/声纹比对/SHOT-EP009-011.json",
+    "sha256": "a761e067adb3d24ce080b61eb6e29c67bea9f20b9de9551291d586913b1c062a",
+    "driver": "干声/SHOT-EP009-011.wav",
+    "driver_sha256": "a761e067adb3d24ce080b61eb6e29c67bea9f20b9de9551291d586913b1c062a",
+    "start_ms": 40,
+    "end_ms": 3320,
+    "pauses_ms": [
+      [
+        1890,
+        2210
+      ]
+    ],
+    "duration_ms": 3383.04,
+    "reason": "按可见口型时窗调速，已复听及核对原句。"
+  },
+  "SHOT-EP009-014": {
+    "key": "009-014",
+    "shot": "SHOT-EP009-014",
+    "role": "沙僧",
+    "voice_id": "复试02-04D_沙僧",
+    "original_text": "师父快停！那客商掉鱼鳞，他在冰上兜圈呢！",
+    "wav": "干声/SHOT-EP009-014.wav",
+    "json": "干声/SHOT-EP009-014.json",
+    "asr": "配音记录/口述定位/SHOT-EP009-014.json",
+    "voice_check": "配音记录/声纹比对/SHOT-EP009-014.json",
+    "sha256": "98e1b9c4400ad6cb5d294e39dbedf527e7033c980ba8f62112cc98cf54149b38",
+    "driver": "干声/SHOT-EP009-014.wav",
+    "driver_sha256": "98e1b9c4400ad6cb5d294e39dbedf527e7033c980ba8f62112cc98cf54149b38",
+    "start_ms": 40,
+    "end_ms": 3690,
+    "pauses_ms": [
+      [
+        860,
+        1130
+      ],
+      [
+        2210,
+        2450
+      ]
+    ],
+    "duration_ms": 3763.0,
+    "reason": "按可见口型时窗调速，已复听及核对原句。"
+  },
+  "SHOT-EP009-018": {
+    "key": "009-018",
+    "shot": "SHOT-EP009-018",
+    "role": "悟空",
+    "voice_id": "选角01-02B",
+    "original_text": "白露大晴天，就这河飘妖雪！灵舟好端端在陈家庄等呢！",
+    "wav": "干声/SHOT-EP009-018.wav",
+    "json": "干声/SHOT-EP009-018.json",
+    "asr": "配音记录/口述定位/SHOT-EP009-018.json",
+    "voice_check": "配音记录/声纹比对/SHOT-EP009-018.json",
+    "sha256": "dc566f58a3a5bbb6cedcd4f4f4a908783f0e085a022cb140926dc561d48bccbc",
+    "driver": "干声/SHOT-EP009-018.wav",
+    "driver_sha256": "dc566f58a3a5bbb6cedcd4f4f4a908783f0e085a022cb140926dc561d48bccbc",
+    "start_ms": 40,
+    "end_ms": 5190,
+    "pauses_ms": [
+      [
+        1090,
+        1290
+      ],
+      [
+        2460,
+        2680
+      ],
+      [
+        3790,
+        4000
+      ]
+    ],
+    "duration_ms": 5253.0,
+    "reason": "按可见口型时窗调速，已复听及核对原句。"
+  },
+  "SHOT-EP009-019": {
+    "key": "009-019",
+    "shot": "SHOT-EP009-019",
+    "role": "灵感大王",
+    "voice_id": "复试02-11D_灵感大王",
+    "original_text": "钱骗不到，先吃唐僧！开！",
+    "wav": "干声/SHOT-EP009-019.wav",
+    "json": "干声/SHOT-EP009-019.json",
+    "asr": "配音记录/口述定位/SHOT-EP009-019.json",
+    "voice_check": "配音记录/声纹比对/SHOT-EP009-019.json",
+    "sha256": "2a499dcbb71324e2faf9cb87545f34fff63e3e2b665a7e9797e64b2e76785e7c",
+    "driver": "干声/SHOT-EP009-019.wav",
+    "driver_sha256": "2a499dcbb71324e2faf9cb87545f34fff63e3e2b665a7e9797e64b2e76785e7c",
+    "start_ms": 40,
+    "end_ms": 2670,
+    "pauses_ms": [
+      [
+        990,
+        1160
+      ],
+      [
+        2160,
+        2270
+      ]
+    ],
+    "duration_ms": 2733.0,
+    "reason": "按可见口型时窗调速，已复听及核对原句。"
+  },
+  "SHOT-EP009-023_01": {
+    "key": "009-023_01",
+    "shot": "SHOT-EP009-023",
+    "role": "唐僧",
+    "voice_id": "复试02-03D_唐僧",
+    "original_text": "姓名班次全对，竟是骗局！",
+    "wav": "干声/SHOT-EP009-023_01.wav",
+    "json": "干声/SHOT-EP009-023_01.json",
+    "asr": "配音记录/口述定位/SHOT-EP009-023_01.json",
+    "voice_check": "配音记录/声纹比对/SHOT-EP009-023_01.json",
+    "sha256": "03d5cd6b83b0f4d35a01586cb5744d3160c84225c013ffcfb7ad90632da826df",
+    "driver": "干声/SHOT-EP009-023_01.wav",
+    "driver_sha256": "03d5cd6b83b0f4d35a01586cb5744d3160c84225c013ffcfb7ad90632da826df",
+    "start_ms": 40,
+    "end_ms": 1900,
+    "pauses_ms": [
+      [
+        1110,
+        1210
+      ]
+    ],
+    "duration_ms": 1973.0,
+    "reason": "按可见口型时窗调速，已复听及核对原句。"
+  },
+  "SHOT-EP009-023_02": {
+    "key": "009-023_02",
+    "shot": "SHOT-EP009-023",
+    "role": "沙僧",
+    "voice_id": "复试02-04D_沙僧",
+    "original_text": "行程真，来电未必真！改签只认官方查！",
+    "wav": "干声/SHOT-EP009-023_02.wav",
+    "json": "干声/SHOT-EP009-023_02.json",
+    "asr": "配音记录/口述定位/SHOT-EP009-023_02.json",
+    "voice_check": "配音记录/声纹比对/SHOT-EP009-023_02.json",
+    "sha256": "029559c3b4ce10542759bb1c057b4b301d73004547bccc5deccc2e349da7260c",
+    "driver": "干声/SHOT-EP009-023_02.wav",
+    "driver_sha256": "029559c3b4ce10542759bb1c057b4b301d73004547bccc5deccc2e349da7260c",
+    "start_ms": 40,
+    "end_ms": 3920,
+    "pauses_ms": [
+      [
+        770,
+        900
+      ],
+      [
+        1930,
+        2290
+      ]
+    ],
+    "duration_ms": 3983.0,
+    "reason": "按可见口型时窗调速，已复听及核对原句。"
+  },
+  "SHOT-EP009-024": {
+    "key": "009-024",
+    "shot": "SHOT-EP009-024",
+    "role": "八戒",
+    "voice_id": "复试02-01D_八戒",
+    "original_text": "贪三百差点喂鱼！走，回灵舟台登舟！",
+    "wav": "干声/SHOT-EP009-024.wav",
+    "json": "干声/SHOT-EP009-024.json",
+    "asr": "配音记录/口述定位/SHOT-EP009-024.json",
+    "voice_check": "配音记录/声纹比对/SHOT-EP009-024.json",
+    "sha256": "98f5d6151c7a85dde883702925f142689d8f1a776f3a464688ed01e0f93778b6",
+    "driver": "干声/SHOT-EP009-024.wav",
+    "driver_sha256": "98f5d6151c7a85dde883702925f142689d8f1a776f3a464688ed01e0f93778b6",
+    "start_ms": 30,
+    "end_ms": 3450,
+    "pauses_ms": [
+      [
+        1780,
+        1890
+      ],
+      [
+        3020,
+        3120
+      ]
+    ],
+    "duration_ms": 3513.0,
+    "reason": "按可见口型时窗调速，已复听及核对原句。"
+  }
+}
