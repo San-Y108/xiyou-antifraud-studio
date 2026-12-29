@@ -8,6 +8,9 @@
 !/交给Gemini.md
 !/本轮选题.md
 !/系列工作流.md
+!/skills/
+/skills/*
+!/skills/codex-video-edit/
 !/.jcode/
 /.jcode/*
 !/.jcode/skills/
@@ -51,3 +54,7 @@ __pycache__/
 *.m4v
 *.mp4
 !/xiyou-postproduction/assets/series/turn.mp4
+
+# 当集派生录音的来源与新增角色图音保存在本机。已入库的历史基准不受影响。
+/xiyou-postproduction/references/派生参考来源.json
+/xiyou-postproduction/assets/角色库/*_*/

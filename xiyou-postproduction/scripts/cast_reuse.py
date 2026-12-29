@@ -116,7 +116,9 @@ def sync(catalog):
         example=next((t for t in current if t['key'].endswith(FAVORITE.get(code,'not-found'))),current[0] if current else None)
         z['example']=example['path'] if example else None
         title=link(name,folder/'复用.md')
-        demo=link(label,W/z['example']) if example else label
+        if not imlinks and z['images']:
+            imlinks.append(link('识别图', W/z['images'][0]['path']))
+        demo=link(label,W/z['example']) if example else (link(label+' · 试音',W/z['samples'][0]['path']) if z['samples'] else label)
         rows.append('| '+title+' | '+'、'.join(imlinks)+' | '+demo+' | '+str(len(z['takes']))+' |')
         card=['# '+name+'　'+code,'',link('返回全角色清单',D/'复用清单.md',folder)+'　·　'+link('原始档案',folder/'档案.md',folder),'',
             '可查名称　'+'、'.join([name]+a['alias']),'',a['look'],'',a['direct'],'','## 造型选择','',*images,'',
@@ -134,13 +136,13 @@ def sync(catalog):
     save(INDEX,json.dumps(summary,ensure_ascii=False,indent=2)+'\n')
     n=sum(len(x) for x in clips.values())
     doc=['# 《真假西游记》人物造型与配音','','**点人物看全部造型，点声线听实际成片采用的干声。** 形象分状态使用，配音按同一角色的正式编号跨集复用。','',
-         f'五集有 {len(entries)} 份角色档案、{len(voices)} 条已确认声线、{n} 句采用干声。下表字母只在对应角色和该轮选声中有效。','',
+         f'现有 {len(entries)} 份角色档案、{len(voices)} 条已确认声线。五集成片基准共收录 {n} 句采用干声。下表字母只在对应角色和该轮选声中有效。','',
          '| 人物档案 | 已用造型 | 声线与实录 | 干声句数 |','|---|---|---|---:|',*rows,'','## 其他形象','']
     for a in extra:doc.append('- '+link(a['role'],W/a['path'])+'　'+a['direct'])
     doc+=['- [第二十七回及第七十三回](往集参考/说明.md)　白骨精、蜘蛛精的不同面貌、过往声音和群聊头像。旧片混音不作为选声依据。','',
           '## 下次开工','',
           '1. 先按人物身份查当前形态。合板只取对应人物，双人镜不能把听者的嘴分配给画外声。','2. [定声原件](../声线库/已确认.json)是合成参数的唯一依据。悟空使用固定混声配方，其余有声角色使用各自的参考录音。选声剧照、历史录音与已通过的定音分开存放。',
-          '3. 新集直接用原角色名和新台词生成干声。切换情绪可以重演，保持角色编号不变。新增造型和未定声音单独送审。','',
+          '3. 新集直接用原角色名和新台词生成干声。切换情绪可以重演，保持角色编号不变。生成视频前先按[开拍前确认](../../04_每集技能与生产流程.md#开拍前确认)送交本批重要帧、人物形象和声音。复用也展示，用户确认三项后再生成。','',
           '[系列工作流](../../../系列工作流.md)　·　[制片版索引](复用清单.json)　·　[五集成片基准](成片基准.json)　·　[五集逐句原稿](五集对白选声索引.csv)']
     save(D/'复用清单.md','\n'.join(doc)+'\n')
 

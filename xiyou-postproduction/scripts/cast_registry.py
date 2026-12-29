@@ -80,7 +80,8 @@ def build(*,html=True):
   name=a['role'];file=W/a['roleDir']
   def link(x):return os.path.relpath(W/x,file)
   title=a['voicestatus']+(' · '+a['code']+' '+a['description'] if a.get('code') else '')
-  data=[f"# {name}　{a['id']}",'',f"造型 {a['art']}　｜　声线 {title}",'',a['look'],'',a['direct'],'','适用集次　'+'、'.join(eps[e]['title'] for e in a['appears']),'','## 造型版本','']
+  episode_titles='、'.join(eps[e]['title'] for e in a['appears']) or a.get('group','')
+  data=[f"# {name}　{a['id']}",'',f"造型 {a['art']}　｜　声线 {title}",'',a['look'],'',a['direct'],'','适用集次　'+episode_titles,'','## 造型版本','']
   if (D/'成片基准.json').exists(): data[2:2]=['[打开本角色的制作素材](复用.md)　·　[返回全角色清单](../复用清单.md)','']
   for im in a['images']:data+=['- ['+im['purpose']+']('+link(im['path'])+')']
   for im in a.get('inspect',[]):data+=['- ['+im['label']+']('+link(im['path'])+')']
