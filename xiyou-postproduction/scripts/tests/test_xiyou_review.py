@@ -76,7 +76,9 @@ class ReviewTests(unittest.TestCase):
         original = "左手泛着柔和光晕与模糊色块的素面手机，远景化作虚焦色块。"
         actual = first_prompt(original, "唐僧未出场")
         self.assertNotIn("模糊色块", actual)
-        self.assertIn("清晰无字", actual)
+        self.assertIn("清晰具体内容", actual)
+        self.assertNotIn("后期跟踪", actual)
+        self.assertNotIn("严禁汉字", actual)
         self.assertIn("远景化作虚焦色块", actual)
         self.assertIn("唐僧未出场", actual)
         self.assertNotIn("沿用原持机方向", first_prompt("此处无手机，背后远山虚焦。", ""))
@@ -84,6 +86,55 @@ class ReviewTests(unittest.TestCase):
         corrected = first_prompt("手持手机", "无妖印，膝软揉膝后递出流水，手机只有模糊色块。")
         self.assertNotIn("模糊色块", corrected)
         self.assertIn("膝软揉膝后递出流水", corrected)
+
+    def test_native_evidence(self):
+        phone = first_prompt("手中手机正面清晰无字屏，界面由后期跟踪合成。", "未付，不显示回执")
+        self.assertNotIn("无字屏", phone)
+        self.assertNotIn("后期", phone)
+        self.assertIn("未付，不显示回执", phone)
+        self.assertIn("手机熄屏", first_prompt("手机熄屏", ""))
+        self.assertIn("木牌七号", first_prompt("木牌七号", ""))
+        self.assertIn("文书故意空白", first_prompt("文书故意空白", ""))
+        for field in ("逐秒分镜依据", "即梦原段验收", "本地必要剪接", "即梦原段文件与源入出点"):
+            tab(self.root / "镜头表.csv", [{"执行状态":"待造型与分集费用确认，未提交动画", field:"已记录"}])
+            with self.assertRaises(ValueError):
+                protect(self.root)
+
+    def test_keep_the_approved_content(self):
+        prompt = first_prompt("悟空手持手机绿幕屏，后期跟踪贴屏。", "禁止后期贴图")
+        self.assertIn("即梦按本拍已核参考原生呈现", prompt)
+        self.assertNotIn("绿幕", prompt)
+        self.assertNotIn("跟踪贴屏", prompt)
+        self.assertIn("禁止后期贴图", prompt)
+        self.assertNotIn("正面亮屏", first_prompt("手机黑屏，纸面剧情空白", ""))
+        self.assertNotIn("正面亮屏", first_prompt("只见手机背面", ""))
+        self.assertIn("“后期贴字”", first_prompt("木牌原文“后期贴字”", ""))
+
+    def test_no_inversion_of_negative_directions(self):
+        for text in ("禁止手机绿幕屏", "手机不要无字底", "不要后期合成", "禁止手机模糊色块"):
+            self.assertIn(text, first_prompt("手持手机", text))
+            self.assertIn(text, first_prompt(text, ""))
+        self.assertIn('"手机绿幕屏"', first_prompt('木牌写着"手机绿幕屏"', ""))
+        prompt = first_prompt("手持手机", "手机只有模糊色块")
+        self.assertNotIn("已核清晰页面", prompt.split("首帧禁入。")[-1])
+        for text in ("熄屏手机", "黑屏手机", "仅见手机背面"):
+            self.assertNotIn("正面亮屏", first_prompt(text, ""))
+
+    def test_source_order(self):
+        import importlib.util
+        path = HERE.parents[1] / "skills/codex-video-edit/scripts/cut.py"
+        spec = importlib.util.spec_from_file_location("xiyou_cut", path)
+        module = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(module)
+        self.assertEqual(module.ordered_ranges(["4:18", "18:42", "51:88"], 90),
+                         [(4, 18), (18, 42), (51, 88)])
+        for ranges in (["6:14", "2:6"], ["2:9", "2:9"], ["2:7", "6:9"], ["3:3"], ["0:101"], []):
+            with self.assertRaises(ValueError):
+                module.ordered_ranges(ranges, 100)
+        self.assertEqual(module.ordered_ranges(["10:20", "2:5"], 20, "模拟已审重排"),
+                         [(10, 20), (2, 5)])
+        with self.assertRaises(ValueError):
+            module.ordered_ranges(["10:20", "2:5"], 20, "  ")
 
     def test_wrong_reference_with_correct_id(self):
         index = self.root / "对白.json"

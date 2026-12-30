@@ -65,17 +65,30 @@ def layout(streams):
     return v, audio[0] if audio else None
 
 
-def cut(source, info, ranges, dest):
+def ordered_ranges(ranges, count, approved_reorder=None):
+    """默认只顺接互不重叠的原段。已审重排须保留当次依据。"""
+    selected = []
+    for value in ranges:
+        start, stop = map(int, value.split(":"))
+        if not 0 <= start < stop <= count:
+            raise ValueError(f"源帧段 {value} 越界，应在 0 至 {count} 内，结束帧不计入")
+        if selected and start < selected[-1][1] and not (approved_reorder or "").strip():
+            raise ValueError(f"源帧段 {value} 倒序或重复使用原画面，请核对已审镜序和接点")
+        selected.append((start, stop))
+    if not selected:
+        raise ValueError("缺少要保留的原段")
+    return selected
+
+
+def cut(source, info, ranges, dest, approved_reorder=None):
     if dest.suffix.lower() != ".mp4" or dest.exists() or dest.is_symlink():
         raise ValueError("输出必须是新的 MP4 文件，禁止覆盖原件或已有文件")
     video, audio = layout(info["streams"])
     fps, count = timeline(source, video)
     graph, clips, mapping = [], [], []
     cursor = 0
-    for i, value in enumerate(ranges):
-        start, stop = map(int, value.split(":"))
-        if not 0 <= start < stop <= count:
-            raise ValueError(f"源帧段 {value} 越界，应在 0 至 {count} 内，结束帧不计入")
+    segments = ordered_ranges(ranges, count, approved_reorder)
+    for i, (start, stop) in enumerate(segments):
         after = cursor + stop - start
         mapping.append({"源": [start, stop], "输出": [cursor, after]})
         graph.append(f"[0:v:0]trim=start_frame={start}:end_frame={stop},setpts=PTS-STARTPTS[v{i}]")
@@ -87,7 +100,7 @@ def cut(source, info, ranges, dest):
             graph.append(f"[0:a:0]atrim=start_sample={a}:end_sample={b},asetpts=PTS-STARTPTS[a{i}]")
             clips.append(f"[a{i}]")
         cursor = after
-    n = len(ranges)
+    n = len(segments)
     graph.append("".join(clips) + f"concat=n={n}:v=1:a={int(bool(audio))}[c]" + ("[a]" if audio else ""))
     graph.append(f"[c]settb=expr={fps.denominator}/{fps.numerator},setpts=N[v]")
     with tempfile.TemporaryDirectory(dir=dest.parent, prefix=".cut-") as folder:
@@ -109,7 +122,7 @@ def cut(source, info, ranges, dest):
         run(["ffmpeg", "-nostdin", "-v", "error", "-xerror", "-i", str(result),
              "-map", "0:v", "-map", "0:a?", "-f", "null", "-"])
         os.link(result, dest)
-    return {"输出": str(dest), "帧率": str(fps), "总帧数": cursor, "音轨": bool(audio),
+    return {"原片": str(source), "已审重排依据": approved_reorder, "输出": str(dest), "帧率": str(fps), "总帧数": cursor, "音轨": bool(audio),
             "帧段含入不含出": mapping, "完整解码": True, "待复验": "切点、内容、音画同步与字幕"}
 
 
@@ -118,14 +131,17 @@ def main():
     parser.add_argument("input", type=Path)
     parser.add_argument("--keep", nargs="+", metavar="IN:OUT", help="按顺序保留的源帧区间，零起点且不含出帧")
     parser.add_argument("--out", type=Path, help="全新 MP4 路径")
+    parser.add_argument("--approved-reorder", metavar="依据", help="仅用于用户明确确认的重排，记录分镜或批复依据")
     args = parser.parse_args()
+    if args.approved_reorder is not None and (not args.keep or not args.approved_reorder.strip()):
+        parser.error("重排时须写明已确认的分镜依据和保留区间")
     if bool(args.keep) != bool(args.out):
         parser.error("--keep 与 --out 须同时提供")
     try:
         source = args.input.expanduser().resolve(strict=True)
         info = inspect(source)
         if args.keep:
-            info = cut(source, info, args.keep, args.out.expanduser().absolute())
+            info = cut(source, info, args.keep, args.out.expanduser().absolute(), args.approved_reorder)
         print(json.dumps(info, ensure_ascii=False, indent=2))
     except (OSError, ValueError, KeyError, ZeroDivisionError, TypeError) as exc:
         parser.error(str(exc))

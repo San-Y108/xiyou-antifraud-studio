@@ -52,7 +52,7 @@ def run(root):
   a['first']=[s['id'] for s in rows if k in s['first']];a['late']=[s['id'] for s in rows if k in s['late']]
  (rec/'送审素材清单.json').write_text(json.dumps(items,ensure_ascii=False,indent=2)+'\n')
  (root/'送审/素材校验.sha256').write_text(''.join(x['sha256']+'  '+x['path']+'\n' for x in items))
- index=['# '+name+'　形象和素材送审','', '送审版中的造型待确认。首次帧参考与中后段图分开。所有生图仅用内置 Image，文字在后期按原表合成。','']
+ index=['# '+name+'　形象和素材送审','', '送审版中的造型待确认。首次帧参考与中后段图分开。所有生图仅用内置 Image，即梦按已核参考呈现画内证据，原段须读回。先确认逐秒分镜再送审图音。','']
  for x in items:
   index+=['## '+x['name'],'','[原图](../'+x['path']+')　'+x['status'],'',x['use'],'']
   if x['prompt']:index+=[x['prompt'],'']
@@ -84,10 +84,10 @@ def run(root):
  '','## 播放与连戏','',f"按 {ep} 正式分镜中的成片时码建表，包含开场 4.9 秒。剧本中的估时只作校对。镜号保留，含片头的入帧从 0 起，出帧不含在本镜。",'',plan,'',data['story'],'',data['continuity'],'',data['risk'],'','[逐镜表](镜头表.csv)　[首帧隔离](首帧隔离表.csv)　[首帧参考清单](制片记录/首帧独立配方.json)','',
  '## 角色和画面','',f'本轮共 {totalnew} 张新图，包含 {len(people)} 张人物表演与定型参考。{len(items)-totalnew} 张已审图按原文件哈希复用，含八戒表情、无粉底沙僧。所有新造型和费用均待核准。','',data['design'],'','[样张与最终提示词](送审/出图与提示词.md)　[用图明细](制片记录/送审素材清单.json)　[校验清单](送审/素材校验.sha256)　[人物档案](../../../../真假西游记_人物档案.html)','',
  f"对 {len(items)} 张生产参考图逐一筛查。新图无文字与条码命中。已审悟空图的金箍棒有一次低置信文字命中，放大确认为原有金纹。[局部](制片记录/悟空疑似字复核.jpg) 与[筛检原始结果](制片记录/素材文字条码复检.json)均保留。后续生成原片仍须逐镜检查，不能沿用静帧检查结论。",'',
- '## 对白和屏幕','',f'按原稿登记 {lines} 句台词，含 1 句画外音。独立浮窗 {layers} 条。底部对白始终单行，分句顺次换，按实际发音落时码。预排正文逐字匹配剧本。已选角色完成 {len(trials)} 句计时试读。{labelroles}尚待选择常驻声音。','',data['hearing'],'','[对白与浮窗](对白与浮窗表.csv)　[试读核查](制片记录/计时核查.md)　[声画验收表](口型与语音验收表.csv)　[检查规则](../../../../xiyou-postproduction/07_人物建档与声画同步.md)','',
+ '## 对白和屏幕','',f'按原稿登记 {lines} 句台词，含 1 句画外音。画内证据 {layers} 条。底部对白始终单行，分句顺次换，按实际发音落时码。预排正文逐字匹配剧本。已选角色完成 {len(trials)} 句计时试读。{labelroles}尚待选择常驻声音。','',data['hearing'],'','[对白与画内证据](对白与浮窗表.csv)　[试读核查](制片记录/计时核查.md)　[声画验收表](口型与语音验收表.csv)　[检查规则](../../../../xiyou-postproduction/07_人物建档与声画同步.md)','',
  '## 包装','', '[片头](包装/intro.mp4) 147 帧，4.9 秒。 [片尾](包装/outro.mp4) 390 帧，13 秒。复用木子片头音乐，真经 150 帧，提醒页 240 帧，提醒文字动态出现，保留原音乐，无人声朗读。','',
  '按行读真经，左上至右上再到下一行。','', '| 左 | 右 |','|---|---|','| '+cfg['verse'][0]+' | '+cfg['verse'][1]+' |','| '+cfg['verse'][2]+' | '+cfg['verse'][3]+' |','','平安交大提醒您：  ',*[s+'  ' for s in cfg['warning']],'','本视频含AI生成内容｜制作：'+cfg['credit'],'','[帧数、画幅和字距验收](制片记录/包装质检/验收.md)　[翻页抽检](制片记录/包装质检/翻页抽检.jpg)']
- md+=['','## 核价与开拍条件','',f'按 A 版 Seedance 2.0 Fast VIP、9∶16、720p、每镜单条估算。现有同规格多参考节点 4–7 秒为每秒 6 即梦积分。正戏逐镜向上取整，最低 4 秒，计 {sums["plannedSeconds"]} 秒，首拍 {base} 分。建议预留 {sums["reserveSeconds"]} 秒即 {res} 分，共申请 {cap} 分。预留只用于本集，未留用的 {1000-cap} 分不自动授权。当前动画支出和在途均为 0。','', '已使用内置 Image 生成静图，单图价格未返回。包装、试读、图层和校验均在本地处理。未调用其他付费渠道。生成任何视频前先请用户确认本批重要帧、人物形象和可听样音，复用项也包括在内。按真实图音参考、模型和时长另核费用。未获批的造型、声线和付费节点分别保留状态。','', '[逐镜预算](费用表.csv)　[图像、动画、微调单价与可用性](制片记录/核价/核价说明.md)　[同规格询价](制片记录/核价/同规格只读询价.json)','', '## 前期取材依据','',data['sources']]
+ md+=['','## 核价与开拍条件','',f'按 A 版 Seedance 2.0 Fast VIP、9∶16、720p、每镜单条估算。现有同规格多参考节点 4–7 秒为每秒 6 即梦积分。正戏逐镜向上取整，最低 4 秒，计 {sums["plannedSeconds"]} 秒，首拍 {base} 分。建议预留 {sums["reserveSeconds"]} 秒即 {res} 分，共申请 {cap} 分。预留只用于本集，未留用的 {1000-cap} 分不自动授权。当前动画支出和在途均为 0。','', '已使用内置 Image 生成静图，单图价格未返回。包装、试读和校验均在本地处理。画内文字由即梦直接拍清。未调用其他付费渠道。生成任何视频前先请用户确认本批重要帧、人物形象和可听样音，复用项也包括在内。按真实图音参考、模型和时长另核费用。未获批的造型、声线和付费节点分别保留状态。','', '[逐镜预算](费用表.csv)　[图像、动画、微调单价与可用性](制片记录/核价/核价说明.md)　[同规格询价](制片记录/核价/同规格只读询价.json)','', '## 前期取材依据','',data['sources']]
  (root/'工作单.md').write_text('\n'.join(md)+'\n')
  presentation={k:v for k,v in data.items() if k!='actors'}
  presentation.update(name=name,label=label,ep=ep,chapter=cfg,lines=lines,popups=layers,n=n,body=body,duration=dur,base=base,res=res,cap=cap,items=[{k:v for k,v in z.items() if k not in ('prompt','sha256','source')} for z in items],pending=labelroles,shots=[dict(id=z['id'],title=z['title'],time=z['src']['时长'],actor=z['actor'],off=z['off'],line=z['line'],voice=z['voice_id'],mark=z['guard'],f=z['first'],after=z['late'],ui=z['popups'],cam=z['src']['景别/机位'],action=z['src']['动作'],sfx=z['fx'],cost=next(t['首拍预算积分'] for t in money if t['镜号']==z['id'])) for z in rows],assets=paths)

@@ -51,7 +51,7 @@ def build(*,html=True):
   ids=re.findall(r'(?m)^## (SHOT-EP[0-9]+-[0-9]+) ',(src/'分镜.md').read_text())
   sh=table(p/'镜头表.csv'); cues=table(p/'对白与浮窗表.csv')
   check(ids==[s['镜号'] for s in sh] and len(set(ids))==count==len(ids),key+' 播放序与定稿不同')
-  check(all(c['镜号'] in ids for c in cues),key+' 对白或浮窗找不到镜号')
+  check(all(c['镜号'] in ids for c in cues),key+' 对白或画内证据找不到镜号')
   byshot=defaultdict(list)
   for c in cues:byshot[c['镜号']].append(c)
   idx=[x for x in voices if x['集']==key]
@@ -93,7 +93,7 @@ def build(*,html=True):
    movements[sid]=s['动作过程与方向']
    check(int(s['成片序位'])==n and int(s['入帧含'])==start and end-start==int(s['帧数'])>0,sid+' 帧不连续')
    v=[x for x in idx if x['镜号']==sid]
-   tags=[c for c in byshot[sid] if c['类型'] in ('浮窗','追踪图','石壁刻字','图标')]
+   tags=[c for c in byshot[sid] if c['类型'] in ('画内证据','浮窗','追踪图','石壁刻字','图标')]
    extra=s.get('首帧隔离和连戏','')
    for x in v:
     role=actors[x['角色']];off=x['声源']!='对白'
@@ -107,18 +107,18 @@ def build(*,html=True):
    if sid=='SHOT-EP005-007':
     sched=js(p/'制片记录/007_浮窗时序.json')
     check((start,end)==(sched['start'],sched['end']) and [s['frames'] for s in sched['schedule']]==[12,12,12,54,72],sid+' 预排有变')
-    extra+=' 三次点击各 12 帧，落锁在镜内 8、20、32 帧。随后两窗各 54、72 帧。'
+    extra+=' 三次点击各 12 帧，落锁在镜内 8、20、32 帧。旧版两窗各 54、72 帧，仅供查档。新拍在即梦原段内依次呈现结果。'
    if prev:
     r=prev[sid];f=W/r['cleanClip'];local=sid in entry['本地合成']
     check(r['cleanDecoded'] and f.exists() and digest(f)==r['cleanClipSha256'] and r['cleanFrames']==end-start and
           r['frameStartIncluded']==start and r['frameEndExcluded']==end,sid+' 净片与复查记录不符')
     if not local:check((W/r['preferredDownload']).is_file(),sid+' 缺原片')
-    work='复验本地合成与上下镜' if local else '复用原片及净片'
+    work='复验历史净片与上下镜，不新增合成' if local else '复用原片及净片'
     action='本轮无新增付费授权';path=r['cleanClip'];quote=''
     if local:flags.append(sid)
    else:
-    work='准备参考图和动作时序，核对批复'
-    action='待确认后按镜核价并生成连续表演';quote=prices[sid]['首拍预算积分'];path=''
+    work='核对逐秒分镜批复，再准备和送审图音'
+    action='按镜核价，分镜和三项材料确认后按授权拍连续表演和画内证据';quote=prices[sid]['首拍预算积分'];path=''
     if entry.get('提交数'):
      action='已提交，按各镜记录核对状态及选片'
      work='检查原片与实拍时码'
@@ -129,13 +129,13 @@ def build(*,html=True):
       check(used['镜号']==sid and used['总帧']==end-start and used['入帧含']==start and used['出帧不含']==end,sid+' 选片时码不符')
       action='已回片，选用 '+prices[sid].get('选用','见费用表')
       path=str(video.relative_to(W))
-      work='按实拍动作剪辑并复验'
+      work='选完整原段、裁首尾、顺接并复验'
    if v:work+='，核对'+('、'.join(dict.fromkeys(x['角色'] for x in v)))+'的声画'
-   if tags:work+='，独立合成文字或界面'
+   if tags:work+='，原速核读画内文字，检查触点和遮挡'
    shots.append(dict(集号=key,前期版=ver,播放序=n,原镜号=sid,镜名=s['镜名'],入帧含=start,出帧不含=end,
        Codex=work,即梦CLI=action,首拍估算积分=quote,已验净片路径=path,首帧及连戏注意=extra,
        声线ID=' / '.join(x['声线ID'] for x in v),发声=' / '.join(x['声源'] for x in v),
-       后期界面或字层=' / '.join(c['类型']+' '+c['原稿'] for c in tags),工作单=ep['dir']+'/工作单.md'))
+       画内证据原文=' / '.join(c['原稿'] for c in tags),工作单=ep['dir']+'/工作单.md'))
    start=end
   check(start==147+frames,key+' 正戏长度有变')
   episodes.append(entry)
@@ -160,8 +160,8 @@ def build(*,html=True):
   md.append('| ['+e['名称']+']('+e['集号']+'_声画预排.csv) | '+e['定稿版']+' | '+str(e['镜数'])+' | '+str(e['对白'])+' | '+('、'.join(e['待选']) or '无')+' | '+e['工作']+' | '+finance+' |')
  md+=['','## 谁接手','',
    '1. 主会话核对当前批复、参考输入、报价和在途记录。第三回与第四十回的 648、804 分各含补拍预留，不能跨集挪用。此前三集的历史报价不计入本批，也不能转为新授权。',
-   '2. 即梦按已批镜头做走位、表情、手部与嘴部表演。第三回 007 镜先做完整三次点击和三次落锁，Codex 后置[两窗时序](../../../剧集/第三回_地府注销校园贷/制作/v01/制片记录/007_浮窗时序.md)。第四十回只用红孩儿二稿，按镜隔离造型与特效。',
-   '3. Codex 保留[前三集已有净片](既有三集复查.md)，单独复验 '+'、'.join(flags)+' 的本地合成和相邻镜。按已选声线逐句对齐，统一处理字层、音效、包装和最终复验。',
+   '2. 即梦按已批镜头做走位、表情、手部与嘴部表演。第三回 007 镜先做完整三次点击和三次落锁，在原段内清晰交代结果。旧版[两窗时序](../../../剧集/第三回_地府注销校园贷/制作/v01/制片记录/007_浮窗时序.md)只供追溯。第四十回只用红孩儿二稿，按镜隔离造型与特效。',
+   '3. Codex 保留[前三集已有净片](既有三集复查.md)，单独复验 '+'、'.join(flags)+' 的本地合成和相邻镜。按已选声线逐句对齐，统一处理对白字幕、音效、包装和最终复验。',
    '4. 对照原句查看开口、停顿、收口和字幕。起止任一项绝对偏差超过 2 帧进入复查。声线串角、错嘴、漏词、乱码和抢跑都须返修。缺少关键表演才评估同镜补拍。','',
    '这里的预排和逐镜分工是可重建索引。各集实测值、修复证据、实际账目只写到相应制作版本，不写入本页或前期文件。']
  if (H/'五集交付.md').is_file():

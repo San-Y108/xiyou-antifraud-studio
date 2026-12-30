@@ -1,4 +1,4 @@
 interface:
   display_name: "真假西游记 · 动画制作与后期"
-  short_description: "Codex 统筹西游动画制作，逐人配对图音，沿用全系列角色并复验声画"
-  default_prompt: "使用 $xiyou-postproduction，先查系列定型定声，出图即留档。只将缺少的分镜与片中语言交给 Jcode Neon，最高 High。先展示重要帧，再逐人展示本人图和独立试听，等我确认三项后再生成视频。"
+  short_description: "即梦拍连续表演，Codex 统筹逐秒分镜送审、系列定声与验片"
+  default_prompt: "使用 $xiyou-postproduction，先查系列定型定声，出图即留档。只将缺少的分镜与片中语言交给 Jcode Neon，最高 High。先审逐秒分镜，再展示重要帧，逐人配对本人图与独立试听。三项确认后按授权交即梦拍完整表演。Codex 只做必要剪接、声音、字幕、包装和验收，不自行贴图改戏。"

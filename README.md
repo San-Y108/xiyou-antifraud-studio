@@ -1,5 +1,9 @@
 # 《真假西游记》校园反诈动画工作区
 
+[先审逐秒分镜，再让即梦拍连续动作](xiyou-postproduction/08_Codex与即梦职责及验收.md)。剧本、分镜和开拍前图音分别确认。
+
+即梦负责正戏画面，直接拍清表演、动作和屏幕文字。Codex 选完整原段、裁首尾、顺接，负责声音、字幕、片头片尾和验收。画面有误先换同镜合格原段，仍缺再按授权让即梦补拍，不自行贴图改戏。
+
 [项目指令](AGENTS.md) · [系列工作流](系列工作流.md) · [人物图与配音试听](xiyou-postproduction/assets/角色库/复用清单.md) · [片头片尾](xiyou-postproduction/01_片头与片尾.md) · [声画验收](xiyou-postproduction/07_人物建档与声画同步.md)
 
 本仓库提供《真假西游记》的前期、制片、剪辑与角色素材。打开项目根目录，Codex 按 [AGENTS.md](AGENTS.md) 统筹并执行制作，Jcode 从 [GEMINI.md](GEMINI.md) 接收分镜与视频内容语言委托。只需要独立安装的工作流时，可用[西游反诈短剧 Skill](https://github.com/San-Y108/xiyou-antifraud-short-drama-skill)。
@@ -14,7 +18,7 @@
 
 - **分镜与视频内容语言**是 [Jcode](.jcode/skills/xiyou-preproduction/SKILL.md) 的全部职责。有定稿就沿用。Gemini 4 Neon [思考档位](xiyou-postproduction/04_每集技能与生产流程.md#jcode-neon-思考档位)最高 High（高深度推理），禁用极限深度。Codex 保持当前模型，负责资料、审查、排期、技术提示词、制作与后期。
 - **定稿制作**按[制作技能](xiyou-postproduction/SKILL.md)保留原镜号、播放序、台词及反转，交接材料用 Markdown。确认内容、费用和发布各自核实。
-- **剪辑与局修**读[项目剪辑技能](skills/codex-video-edit/SKILL.md)和[返修与连戏](xiyou-postproduction/10_返修与连戏.md)。同角跨集连听，逐句核嘴部开合和字幕换条。亮屏后期贴入清晰中文，翻背收字，手指遮挡随动作变化。按[声线、口型与屏幕复验](xiyou-postproduction/11_声线口型与屏幕复验.md)从导出片检查。
+- **剪辑与局修**读[项目剪辑技能](skills/codex-video-edit/SKILL.md)和[返修与连戏](xiyou-postproduction/10_返修与连戏.md)。同角跨集连听，逐句核嘴部开合和字幕换条。核对即梦原片亮屏短字、触点与遮挡，避免运动贴图。按[声线、口型与屏幕复验](xiyou-postproduction/11_声线口型与屏幕复验.md)从导出片检查。
 
 ## 查图和试听
 
