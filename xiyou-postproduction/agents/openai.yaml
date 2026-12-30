@@ -1,4 +1,4 @@
 interface:
   display_name: "真假西游记 · 动画制作与后期"
-  short_description: "按 Jcode Neon 定稿制作西游动画，核对开拍素材、声线、口型、手机界面与成片"
-  default_prompt: "使用 $xiyou-postproduction，按定稿和原镜号完成制片或局部返修。需要生成视频时先给我看重要帧、人物形象并试听声音，等我确认这三项再生成。"
+  short_description: "Codex 统筹西游动画制作，逐人配对图音，沿用全系列角色并复验声画"
+  default_prompt: "使用 $xiyou-postproduction，先查系列定型定声，出图即留档。只将缺少的分镜与片中语言交给 Jcode Neon，最高 High。先展示重要帧，再逐人展示本人图和独立试听，等我确认三项后再生成视频。"

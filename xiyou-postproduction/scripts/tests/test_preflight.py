@@ -26,16 +26,18 @@ class PreflightTests(unittest.TestCase):
         self.role = self.root / "角色.png"
         self.img = self.root / "动作.png"
         shutil.copyfile(self.assets / "BJ_八戒/定声/定音_01D_八戒.wav", self.a)
-        shutil.copyfile(self.assets / "WK_悟空/造型/悟空.png", self.role)
-        shutil.copyfile(self.assets / "BJ_八戒/造型/八戒.png", self.img)
+        shutil.copyfile(self.assets / "BJ_八戒/造型/八戒.png", self.role)
+        shutil.copyfile(self.assets / "WK_悟空/造型/悟空.png", self.img)
         self.original = """# 仅测试
 测试批次一 v01 镜头 T001
 ## 重要帧
 ![开场](动作.png)
-## 人物形象
-![人物](角色.png)
-## 声音
-[试听](<角色 A.wav>)
+## 人物与声音
+### 八戒
+**形象** 沿用
+![八戒 · 正面](角色.png)
+**声音** 复试02-01D_八戒
+[试听八戒 · 代表原句](<角色 A.wav>)
 ---
 仅测试
 """
@@ -70,9 +72,9 @@ class PreflightTests(unittest.TestCase):
         sent = inspect(self.sheet)
         for item in sent.values():
             item.update(状态="已确认", 确认依据="仅单测使用")
-        shutil.copyfile(self.assets / "WK_悟空/成片干声/SHOT-EP005-012.wav", self.a)
+        shutil.copyfile(self.assets / "BJ_八戒/定声/确认试听01_01D_八戒_抢功.wav", self.a)
         self.assertEqual(set(compare(inspect(self.sheet), sent)), {"声音"})
-        shutil.copyfile(self.img, self.role)
+        shutil.copyfile(self.assets / "BJ_八戒/仅作参考/02_八戒表情.png", self.role)
         self.assertEqual(set(compare(inspect(self.sheet), sent)), {"声音", "人物形象"})
         self.sheet.write_text(self.original.replace("开场", "改动开场"))
         self.assertEqual(set(compare(inspect(self.sheet), sent)), set(SECTIONS))
@@ -95,14 +97,49 @@ class PreflightTests(unittest.TestCase):
             inspect(self.sheet)
 
     def test_no_speaker_or_cast_is_explicit(self):
-        self.sheet.write_text(self.original.replace("![人物](角色.png)", "本批无出镜人物")
-                              .replace("[试听](<角色 A.wav>)", "本批无人声"))
+        self.sheet.write_text(self.original.split("### 八戒")[0] + "本批无出镜人物且无人声\n")
         current = inspect(self.sheet)
         self.assertEqual([v["文件数"] for v in current.values()], [1, 0, 0])
         self.assertEqual(set(compare(current, current)), set(SECTIONS))
         self.sheet.write_text(self.original.replace("![开场](动作.png)", ""))
         with self.assertRaises(ValueError):
             inspect(self.sheet)
+
+    def test_known_wrong_actor_even_if_renamed(self):
+        for file, dest in (("WK_悟空/造型/悟空.png", self.role),
+                           ("WK_悟空/定声/确认试听01_02_悟空_B_喝止.wav", self.a)):
+            orig = dest.read_bytes()
+            shutil.copyfile(self.assets / file, dest)
+            with self.assertRaisesRegex(ValueError, "档案"):
+                inspect(self.sheet)
+            dest.write_bytes(orig)
+        self.sheet.write_text(self.original.replace("复试02-01D_八戒", "错误声线"))
+        with self.assertRaisesRegex(ValueError, "已定声线"):
+            inspect(self.sheet)
+
+    def test_pairing_layout_and_cast(self):
+        for replacement in (
+            self.original.replace("### 八戒", "### 悟空"),
+            self.original.replace("试听八戒", "试听悟空"),
+            self.original.replace("### 八戒", "### 八戒、悟空"),
+            self.original.replace("**声音**", "## 声音"),
+            self.original.replace("![八戒 · 正面](角色.png)", ""),
+            self.original.replace("## 人物与声音", "## 人物形象"),
+            self.original + "[试听另一个人](<角色 A.wav>)",
+            self.original.replace("## 人物与声音", "## 人物与声音\n### 猪八戒\n**形象** 仅出声\n**声音** 复试02-01D_八戒\n[试听猪八戒](<角色 A.wav>)"),
+        ):
+            self.sheet.write_text(replacement)
+            with self.assertRaises(ValueError, msg=replacement):
+                inspect(self.sheet)
+
+    def test_two_people_and_one_sided_roles(self):
+        wk = self.assets / "WK_悟空/定声/确认试听01_02_悟空_B_喝止.wav"
+        second = f"### 孙悟空\n**形象**\n![孙悟空](动作.png)\n**声音** 选角01-02B\n[试听孙悟空](<{wk}>)\n"
+        for card, expected in ((second, [1, 2, 2]),
+                               (second.replace("![孙悟空](动作.png)", "仅出声"), [1, 1, 2]),
+                               (second.split("**声音**")[0]+"**声音** 不发声\n", [1, 2, 1])):
+            self.sheet.write_text(self.original.replace("---", card+"---"))
+            self.assertEqual([v["文件数"] for v in inspect(self.sheet).values()], expected)
 
 
 if __name__ == "__main__":

@@ -2,6 +2,7 @@
 import argparse, collections, csv, json, os, shutil, sys, tempfile
 from pathlib import Path
 from cast_registry import D, L, W, js, sha, save
+from cast_archive import DEFAULT, PREVIEW, records
 
 INDEX = D / '复用清单.json'
 # 每位主角优先展示能体现情绪区别的演出，不改变实际镜号或其余台词的顺序。
@@ -152,6 +153,9 @@ def lookup(name):
          and data['baselineRevision']==sha(D/'成片基准.json'),'索引与来源版本不同，请运行 python3 scripts/cast_registry.py --no-html')
     role=data['alias'].get(name.strip())
     if not role:
+        # 未选定角色只返回留档线索，绝不能给其补造一个正式声线编号。
+        if name.strip() and any(records(DEFAULT, name.strip())):
+            return name.strip(),dict(voice_id=None, direct='本机留档，未定为系列基准。先核实本回身份、造型和声线。')
         old=W/data['legacy']
         if old.is_file():
             ref=js(old)
@@ -181,6 +185,8 @@ def verify():
             v=js(L/'已确认.json')['roles'][name]
             must(v['id']==a['voice_id'] and v['confirmed'] is True,name+' 编号未确认')
             counts['voices']+=1
+    if DEFAULT.is_dir():
+        counts['archive']=sum(1 for _ in records(DEFAULT,verify=True))
     print(dict(counts),'来源与归档一致')
 
 if __name__=='__main__':
@@ -194,8 +200,15 @@ if __name__=='__main__':
             print(name,a.get('voice_id') or '无独立定声',a.get('voice_label',''))
             print(a.get('direct',a.get('acting','')))
             for q in a.get('images',[]):print(q['use'],q['note'],q['path'])
+            for sample in a.get('samples', []):
+                print('本人试听',sample['path'],sample.get('text',''))
             for k in ('detail','example','settings','path'):
                 if a.get(k):print(k,a[k])
-        else:print(INDEX.with_name('复用清单.md'))
+            for item in records(DEFAULT, name):
+                print('留档', item['形态'],item['来源'],item['类别'],'仅作对照')
+                for field in ('图','音'):
+                    if field in item:
+                        print(field, item[field].get('编号',''), rel(DEFAULT/item[field]['文件']))
+        else:print(DEFAULT/PREVIEW if (DEFAULT/PREVIEW).is_file() else INDEX.with_name('复用清单.md'))
     except (KeyError,ValueError,OSError) as err:
         sys.exit(str(err))

@@ -2,13 +2,17 @@
 
 [项目指令](AGENTS.md) · [系列工作流](系列工作流.md) · [人物图与配音试听](xiyou-postproduction/assets/角色库/复用清单.md) · [片头片尾](xiyou-postproduction/01_片头与片尾.md) · [声画验收](xiyou-postproduction/07_人物建档与声画同步.md)
 
-本仓库提供《真假西游记》的前期、制片、剪辑与角色素材。打开项目根目录，Jcode 从 [GEMINI.md](GEMINI.md) 接手文字和分镜，Codex 按 [AGENTS.md](AGENTS.md) 执行制作。只需要独立安装的工作流时，可用[西游反诈短剧 Skill](https://github.com/San-Y108/xiyou-antifraud-short-drama-skill)。
+本仓库提供《真假西游记》的前期、制片、剪辑与角色素材。打开项目根目录，Codex 按 [AGENTS.md](AGENTS.md) 统筹并执行制作，Jcode 从 [GEMINI.md](GEMINI.md) 接收分镜与视频内容语言委托。只需要独立安装的工作流时，可用[西游反诈短剧 Skill](https://github.com/San-Y108/xiyou-antifraud-short-drama-skill)。
 
 ## 下次开工
 
 **任何视频生成前都要先给用户看重要帧、人物形象，听实际样音。** 用一份 [Markdown 确认单](xiyou-postproduction/模板/开拍前确认.md)展示本批图音，包含复用项。三项明确确认后才可在授权内试拍、生成正片或补拍。改动只复核受影响项。详见[生效范围](xiyou-postproduction/04_每集技能与生产流程.md#开拍前确认)和[送审文件核对方法](xiyou-postproduction/references/声画复验工具.md#开拍前核对送审材料)。
 
-- **剧本与分镜**由 [Jcode 前期技能](.jcode/skills/xiyou-preproduction/SKILL.md)负责。Gemini 4 Neon [按任务选择思考档位](xiyou-postproduction/04_每集技能与生产流程.md#jcode-neon-思考档位)，校字用快速推理，常规改稿用深度推理，复杂因果用高深度推理，多轮难解时用极限深度。Codex 保持当前模型。
+**人物图和样音逐人对应。** 先按播放序展示重要帧，接着每人一组，姓名和形态下放本人单人图，图下紧跟本人的独立试听、完整声线编号及选用状态，再换下一人。已定角色也这样展示。候选逐条可听，不混播多人，不把所有图和所有声音分成两份。只出声或不发声的角色按实标注。
+
+**系列角色随做随存。** Codex 每次出图就保存原件、来源、形态和版本，样音到手即关联同一身份。候选、历史剧照和正式基准分开。每回先按角色和确切别名查库，跨集沿用已定面貌、服饰特征、体型与音色。新造型或改声须经用户明确确认，保留旧版。 详见[逐人留档与复用](xiyou-postproduction/07_人物建档与声画同步.md#逐人留档与复用)。
+
+- **分镜与视频内容语言**是 [Jcode](.jcode/skills/xiyou-preproduction/SKILL.md) 的全部职责。有定稿就沿用。Gemini 4 Neon [思考档位](xiyou-postproduction/04_每集技能与生产流程.md#jcode-neon-思考档位)最高 High（高深度推理），禁用极限深度。Codex 保持当前模型，负责资料、审查、排期、技术提示词、制作与后期。
 - **定稿制作**按[制作技能](xiyou-postproduction/SKILL.md)保留原镜号、播放序、台词及反转，交接材料用 Markdown。确认内容、费用和发布各自核实。
 - **剪辑与局修**读[项目剪辑技能](skills/codex-video-edit/SKILL.md)和[返修与连戏](xiyou-postproduction/10_返修与连戏.md)。同角跨集连听，逐句核嘴部开合和字幕换条。亮屏后期贴入清晰中文，翻背收字，手指遮挡随动作变化。按[声线、口型与屏幕复验](xiyou-postproduction/11_声线口型与屏幕复验.md)从导出片检查。
 
