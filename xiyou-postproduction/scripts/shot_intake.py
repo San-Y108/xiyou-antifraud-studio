@@ -152,7 +152,7 @@ def run(dest,conf):
    sync.append({'镜号':sid,'角色':actor,'声线ID':vid,'发声位置':vis,'原句':r['line'],'镜入帧含':st*30//1000,'镜出帧不含':en*30//1000,'镜长秒':r['d'],'试读有声秒':trial.get('active',''),'试读备注':trial.get('note','待试读' if not profile else '待核对'),'口部首帧':'','口部结束帧不含':'','首音毫秒':'','尾音毫秒不含':'','字幕入毫秒':'','字幕出毫秒不含':'','音轨声线ID':'','逐字复听':'','唇形与停顿':'','听者未代说':'','输出复验':'','状态':'待动画与混音','检查要求':check})
    sync[-1].update(dict.fromkeys(REVIEW_FIELDS,''))
   for x in r['popups']:
-   cue('画内证据','第'+str(x['index'])+'拍',x['text'],cfg['events'][n][x['index']-1],'即梦原段内核读','按已审分镜核机位与遮挡',ref=x['cell']+' ▸ '+q['画面文字'])
+   cue('画内证据','第'+str(x['index'])+'拍',x['text'],cfg['events'][n][x['index']-1],'即梦原段内核读','按已审分镜核机位与遮挡，关键内容完整后连续可读至少 1 秒，换页重计',ref=x['cell']+' ▸ '+q['画面文字'])
  assert len(sync)==cfg['nlines'] and sum(len(r['popups']) for r in rows)==cfg['npop']
  tab(root/'镜头表.csv',shotout);tab(root/'对白与浮窗表.csv',voices);tab(root/'首帧隔离表.csv',isolate)
  syncout=root/'口型与语音验收表.csv'
